@@ -5,6 +5,8 @@ import json
 import os
 import sys
 
+from recount_from_sums import falling, worth as number_at
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 STUDIES = {"gbif, asked": "gbif", "gbif, asked before": "before", "stack, asked": "stack", "stack, asked with values": "waiting"}
 SAY = {"best recipe": "best of nine recipes with 35 settings, every query limits the same four attributes, chosen with hindsight", "best without queries": "no query: best of 62 layouts, chosen with hindsight", "median tree": "no query: k-d tree with cuts at the medians", "default order": "no query: Hilbert curve", "templates: manual": "ten example filters of the manual, values from records",
@@ -65,13 +67,73 @@ def main(folder):
     recipes = sorted((s for s in B["gbif"]["sources"] if s.startswith("recipe: ")), key=lambda s: B["gbif"]["sources"][s]["cost"][0])
     put(folder, "recipes", ["recipe", *(f"{q}_{k}" for k in names for q in ("setting", "worth"))], [[s[8:], *(x for k in names for x in (setting(B[k]["sources"][s]["setting"]), worth(B[k]["sources"][s]["worth"], most[k])))] for s in recipes])
     ks = sorted({k for b in B.values() for k in b["k"]})
-    put(folder, "curve", ["k", *names], [[k, *(B[n]["curve"][B[n]["k"].index(k)][0] if k in B[n]["k"] else "" for n in names)] for k in ks] + [["records that are asked for", *(f"{P[s]['answers']:.4g}" for s in STUDIES)]])
+    with open(os.path.join(HERE, "results", "sky.json"), encoding="utf-8") as f:
+        third = json.load(f)["curve"]
+    with open(os.path.join(HERE, "results", "sums", "sky", "rows.json"), encoding="utf-8") as f:
+        J = json.load(f)
+    put(folder, "curve", ["k", *names, "sky"], [[k, *(B[n]["curve"][B[n]["k"].index(k)][0] if k in B[n]["k"] else "" for n in names), third.get(str(k), "")] for k in ks] + [["records that are asked for", *(f"{P[s]['answers']:.4g}" for s in STUDIES), f"{sum(J['answers']['asked']['all']) / sum(J['periods']['asked']):.4g}"]])
+    # the third log: one planned test (its best recipe), what was counted beside it, and what was counted after its result
+    K, E = rows("tables", "sky.csv"), rows("tables", "sky_after.csv")
+    with open(os.path.join(HERE, "results", "sums", "sky", "rows.json"), encoding="utf-8") as f:
+        M = json.load(f)
+    top = int(K[0]["largest_k"])
+    sky = {(r["later queries"], r["unit"], r["source"], r["setting"] if r["source"] == "logged queries" else ""): r for r in K}
+    back = {(r["source"], r["setting"] if r["source"] == "logged queries" else ""): r for r in E if r["later queries"] == "box in the log"}
+
+    def blocks(r, *c):
+        v = [float(r[x]) for x in c or ("cost", "cost_low", "cost_high")]
+        w = [f"{x:,.0f}" if v[0] >= 100 else f"{x:.1f}" for x in v]
+        return w[0] if len(w) == 1 else f"{w[0]} [{w[1]}, {w[2]}]"
+
+    def price(r):
+        return worth((r["worth"], r["worth_low"], r["worth_high"]), top) if r["worth"] else ""
+
+    def both(source, k=""):
+        return [x for asked in ("asked", "all asked") for x in (blocks(sky[asked, "read", source, k]), price(sky[asked, "read", source, k]))]
+
+    def chosen(source):
+        a, _, b = sky["asked", "read", source, ""]["setting"].partition(" [")
+        a = a.split(";")[0].strip()
+        return f"{a}, {setting('[' + b)}" if b else a.removeprefix("samples ")
+    nine = sorted((s for asked, unit, s, k in sky if (asked, unit) == ("asked", "read") and s.startswith("recipe: ")), key=lambda s: float(sky["asked", "read", s, ""]["cost"]))
+    ks = [int(k) for asked, unit, s, k in sky if (asked, unit, s) == ("asked", "read", "logged queries")]
+    MADE, NONE = "1,000 made-up queries, the same four attributes in each", "no query"
+    out = [["best", MADE, "best of nine recipes with 35 settings (the planned test: at most 50?)", chosen("best recipe"), *both("best recipe")]]
+    out += [[s, MADE, s[8:], chosen(s).split(", ", 1)[1], *both(s)] for s in nine]
+    out += [["single", "1,000 made-up queries, one to four single attributes", "best of these nine recipes", chosen("best recipe, 1 to 4 attributes at random"), *both("best recipe, 1 to 4 attributes at random")],
+            ["samples", "1,000 queries after sample statements", "attribute sets of 13 sample statements, values from records", chosen("attribute sets of the sample queries"), *both("attribute sets of the sample queries")],
+            ["order", NONE, "best of 60 general orders", chosen("best general order"), *both("best general order")], ["tree", NONE, "k-d tree with cuts at the medians", "", *both("k-d tree")], ["hilbert", NONE, "Hilbert curve", "", *both("Hilbert curve")]]
+    out += [[f"k {k}", "logged queries", f"{k:,}", "", *both("logged queries", str(k))] for k in ks]
+    put(folder, "third_log", ["id", "group", "source", "setting", "cost", "worth", "cost_all", "worth_all"], out)
+    parts = [("read", "all later queries, data read (the planned test)", "asked", "read"), ("blocks", "the same, blocks counted", "asked", "blocks"), ("runs", "the same, runs of neighboring blocks counted", "asked", "runs"), ("new", "queries whose box is not in the log, data read", "asked", "read, box not logged"), ("back", "queries whose box is in the log, data read (counted after the result)", "asked", "box in the log"),
+             ("place", "queries that limit the place and nothing else, data read", "asked", "read, place only"), ("all", "with the two boxes that programs send at all hours, data read", "all asked", "read")]
+    out = []
+    for key, words, asked, unit in parts:
+        def at(source, k=""):
+            return back[source, k] if key == "back" else sky[asked, unit, source, k]
+        n = sum(M["periods"][asked])
+        if key == "back":
+            n -= sum(M["classes"][asked]["box not logged"])
+        elif ", " in unit:
+            n = sum(M["classes"][asked][unit.split(", ", 1)[1]])
+        out.append([key, words, n, *(blocks(at(s, k), "cost") for s, k in (("logged queries", "1"), ("logged queries", str(top)), ("best recipe", ""), ("best general order", ""))), price(at("best recipe")), price(at("best general order"))])
+    put(folder, "third_log_parts", ["id", "part", "queries", "one", "top", "recipe", "order", "recipe_worth", "order_worth"], out)
+
+    def share(v, q):
+        i = (len(v) - 1) * q
+        return v[int(i)] + (i - int(i)) * (v[min(int(i) + 1, len(v) - 1)] - v[int(i)])
+    curve, hilbert, sky_settings = falling([float(sky["asked", "read", "logged queries", str(k)]["cost"]) for k in ks]), float(sky["asked", "read", "Hilbert curve", ""]["cost"]), []
+    for word, key in (("nine recipes with 35 settings", "every recipe"), ("60 general orders", "every order")):
+        v = sorted(float(r["cost"]) for r in E if r["later queries"] == key)
+        sky_settings.append(["sky", word, len(v), *(f"{share(v, q):.4g}" for q in (0, .25, .5, .75)), one(number_at(ks, curve, v[0]), top), one(number_at(ks, curve, share(v, .5)), top), sum(x > hilbert + .01 for x in v)])
     # how much the choice of the setting matters
     log = {"gbif, asked": "gbif", "gbif, asked before": "before", "stack, asked": "stack"}
-    put(folder, "settings", ["log", "what", "number", "best", "lower", "middle", "upper", "worth_best", "worth_middle", "worse"], [[r["log"], {"recipes and settings": "nine recipes with 35 settings", "general orders": "60 general orders"}[r["what"]], r["how many"], r["best"], r["lower quarter"], r["middle"], r["upper quarter"], one(float(r["worth of the best"]), most[log[r["log"]]]), one(float(r["worth of the middle"]), most[log[r["log"]]]), r["worse than the Hilbert curve"]] for r in rows("tables", "blind.csv") if r["log"] in log])
+    put(folder, "settings", ["log", "what", "number", "best", "lower", "middle", "upper", "worth_best", "worth_middle", "worse"], [[r["log"], {"recipes and settings": "nine recipes with 35 settings", "general orders": "60 general orders"}[r["what"]], r["how many"], r["best"], r["lower quarter"], r["middle"], r["upper quarter"], one(float(r["worth of the best"]), most[log[r["log"]]]), one(float(r["worth of the middle"]), most[log[r["log"]]]), r["worse than the Hilbert curve"]] for r in rows("tables", "blind.csv") if r["log"] in log] + sky_settings)
     # other ways to learn a layout, other units
     lists = [("way A: the general order that reads least for the workload", lambda p: p["ways"]["A"]), ("way B: cuts at the ends of the queries, records counted", lambda p: p["ways"]["B"]), ("way C: B with the order of A inside", lambda p: p["ways"]["C"]), ("way B, blocks counted", lambda p: p["measures"]["blocks"]), ("way B, runs of neighboring blocks counted", lambda p: p["measures"]["runs"])]
-    put(folder, "ways", ["way", *(f"{q}_{k}" for k in names for q in ("recipe", "order"))], [[n, *(x for s, k in STUDIES.items() for x in (worth(f(P[s])["sources"][q]["worth"], most[k]) for q in ("best recipe", "best without queries")))] for n, f in lists])
+    S3 = {(r["way"], r["source"]): r for r in rows("tables", "sky_ways.csv")}
+    third = [[price(S3[w, s]) if len(w) == 1 else price(sky["asked", w, s, ""]) for s in ("best recipe", "best general order")] for w in ("A", "B", "C", "blocks", "runs")]
+    put(folder, "ways", ["way", *(f"{q}_{k}" for k in (*names, "sky") for q in ("recipe", "order"))], [[n, *(x for s, k in STUDIES.items() for x in (worth(f(P[s])["sources"][q]["worth"], most[k]) for q in ("best recipe", "best without queries"))), *t] for (n, f), t in zip(lists, third)])
     W = rows("tables", "seconds_worth.csv")
     host = {"eu-central-1": "copy in Frankfurt", "us-east-1": "copy in Virginia"}
     put(folder, "seconds", ["copy", "source", "worth"], [[next(v for h, v in host.items() if h in r["host"]), {"recipe: windows on records": "windows on records, 0.01"}.get(r["source"], SAY.get(r["source"], r["source"])), worth((r["worth"], r["low"], r["high"]), 2000)] for r in W])

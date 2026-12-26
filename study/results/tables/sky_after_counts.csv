@@ -1,0 +1,10 @@
+measure,value
+later queries,5993
+later queries whose box stands in the log,158
+different boxes of these,12
+"of these queries, without a limit on the place, the run, the camera column or the field",147
+"of them, type or quality only",95
+"of them, a magnitude or a color",52
+"later queries whose box is not in the log, without a limit on the place, the run, the camera column or the field",16
+logged queries,6499
+"logged queries without a limit on the place, the run, the camera column or the field",112

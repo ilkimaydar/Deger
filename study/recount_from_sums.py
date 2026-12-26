@@ -1,10 +1,12 @@
 """Every price of the experiments once more, from the stored sums: what a later query reads under each layout, and how many logged queries lead to the same. Some seconds.
 The sums (results/sums): records that the later queries read under one layout, added up for each week or month; rows.json names the layouts: what it was learned from, the setting, the size, the number of the draw.
-Then the same for the counts that were added after the tests (results/tables/reader.csv).
-numpy opens the files; everything else is plain Python and shares no code with evaluate.py and evaluate_reader.py. The intervals come from random resamples: these two programs make the same ones again (README.md).
+Then the same for the counts that were added after the tests (results/tables/reader.csv) and for the third log (sky.csv, sky_after.csv, sky_after_counts.csv and sky_ways.csv of the same folder).
+numpy opens the files; everything else is plain Python and shares no code with evaluate.py, evaluate_reader.py and evaluate_sky.py. The intervals come from random resamples: these programs make the same ones again (README.md).
 Usage: python recount_from_sums.py [--quiet]"""
+import collections
 import csv
 import json
+import lzma
 import math
 import os
 import statistics
@@ -184,6 +186,86 @@ def added(D):
         yield f"{count} {log}, {what}", float(r["cost"]), cost, float(r["worth"]), worth(ks, C, cost), word.strip() == r["setting"].strip()
 
 
+def third():
+    """every line of the third log once more, from its sums and its list of boxes: (name, [(stored, here), ...], is the setting the same)"""
+    L, pool = Log(["sky"]), {"asked": "logged", "all asked": "all logged"}
+
+    def settings(kind, ok=lambda name: True, way="B"):
+        return {f"{a} {b}": list(v.values()) for (a, b), v in L.at[(kind, "none" if kind in ("order", "default order", "median tree") else way)].items() if ok(a)}
+    recipe = settings("recipe", lambda a: ";" not in a)
+    S = {"best recipe": recipe, "best recipe, 1 to 4 attributes at random": settings("recipe", lambda a: a.endswith("; 1 to 4 attributes")), "best general order": settings("order"), "attribute sets of the sample queries": settings("templates"), "Hilbert curve": settings("default order"), "k-d tree": settings("median tree")}
+    S.update({"recipe: " + r: {k: v for k, v in recipe.items() if k.startswith(r + " [")} for r in {k.split(" [")[0] for k in recipe}})
+    known = {}
+
+    def part(asked, unit):
+        """for some of the later queries: cost of a list of rows, numbers of logged queries, costs after them, falling curve, size of the answers"""
+        if (asked, unit) not in known:
+            n, kinds, a, X = L.meta["periods"][asked], L.meta["classes"][asked], L.meta["answers"][asked], None
+            if unit == "box in the log":                                      # all later queries without those whose box is not in the log
+                X = [[x - y for x, y in zip(p, q)] for p, q in zip(L.S[asked + "|read"], L.S[asked + "|read, box not logged"])]
+                size, least = sum(n) - sum(kinds["box not logged"]), sum(a["all"]) - sum(a["box not logged"])
+            else:
+                kind = unit.split(", ", 1)[1] if ", " in unit else None
+                X, size, least = L.S[f"{asked}|{unit}"], sum(kinds[kind] if kind else n), sum(a[kind or "all"])
+
+            def cost(v):
+                return math.fsum(math.fsum(X[i]) for i in v) / len(v) / size
+            fresh = {int(k): list(v.values()) for (p, k), v in L.at[("fresh", "B")].items() if p == pool[asked]}
+            ks = sorted(fresh)
+            raw = [cost(fresh[k]) for k in ks]
+            known[asked, unit] = cost, ks, raw, falling(raw), least / size
+        return known[asked, unit]
+    for name in ("sky.csv", "sky_after.csv"):
+        with open(os.path.join(HERE, "results", "tables", name), encoding="utf-8", newline="") as f:
+            lines = list(csv.DictReader(f))
+        for r in lines:
+            who, source, best = r["later queries"], r["source"], None
+            asked, unit = (who, r["unit"]) if name == "sky.csv" else ("asked", "box in the log" if who == "box in the log" else "read")
+            cost, ks, raw, curve, least = part(asked, unit)
+            if source == "logged queries":
+                c = raw[ks.index(int(r["setting"]))]
+            elif source.startswith("best recipe over"):
+                c = min(map(cost, recipe.values())) / min(map(cost, S["best general order"].values()))
+            elif who in ("every recipe", "every order"):
+                c = cost(recipe[source] if who == "every recipe" else next(v for k, v in {**S["best general order"], "Hilbert curve": S["Hilbert curve"][" "]}.items() if k.strip() == source))
+            else:
+                c, best = min((cost(v), k) for k, v in S[source].items())
+            pairs = [(r["cost"], c)] + ([(r["worth"], worth(ks, curve, c))] if r["worth"] else []) + ([(r["beyond"], c - least)] if r.get("beyond") else [])
+            yield f"third log, {who}, {unit}, {source}" + (f" {r['setting']}" if source == "logged queries" else ""), [(float(x), y) for x, y in pairs], best is None or any(cost(v) <= c * (1 + 1e-7) for k, v in S[source].items() if k.strip() == r["setting"].strip())      # two orders can read the same
+    # the two other ways to learn a layout; costs that differ in the last digits alone are equal
+    X, size = L.S["asked|read"], sum(L.meta["periods"]["asked"])
+
+    def cost(v):
+        return math.fsum(math.fsum(X[i]) for i in v) / len(v) / size
+    with open(os.path.join(HERE, "results", "tables", "sky_ways.csv"), encoding="utf-8", newline="") as f:
+        lines = list(csv.DictReader(f))
+    for r in lines:
+        fresh = {int(k): list(v.values()) for (p, k), v in L.at[("fresh", r["way"])].items() if p == "logged"}
+        ks, among = sorted(fresh), settings("order") if r["source"] == "best general order" else settings("recipe", (lambda a: a.endswith("; 1 to 4 attributes")) if "1 to 4" in r["source"] else (lambda a: ";" not in a), r["way"])
+        c = min(map(cost, among.values()))
+        even = [k for k in ks if all(abs(cost([i]) - c) <= 1e-9 * c for q in ks if q >= k for i in fresh[q])]
+        yield f"third log, way {r['way']}, {r['source']}", [(float(r["cost"]), c), (float(r["worth"]), worth(ks, falling([cost(fresh[k]) for k in ks]), c * (1 + 1e-9))), (float(r["same_from"] or 0), even[0] if even else 0)], any(cost(v) <= c * (1 + 1e-7) for k, v in among.items() if k.strip() == r["setting"].strip())
+    # what the boxes of the list limit
+    with lzma.open(os.path.join(HERE, "facts", "sky_queries.json.xz")) as f:
+        Q = json.loads(f.read())["queries"]
+    names, place = {"ra", "dec", "run", "field", "camcol", "type", "clean", "u", "g", "r", "i", "z", "u-g", "g-r", "r-i", "i-z", "dered_r"}, {"ra", "dec", "run", "field", "camcol"}
+
+    def key(box):
+        return tuple((c, *(None if x is None else round(float(x), 5) for x in box[c])) for c in sorted(box))
+    number = {w: collections.Counter(key(q[3]) for q in Q if q[0] == w) for w in ("asked", "logged")}
+    often = {b for v in number.values() for b, n in v.items() if n > .05 * sum(v.values())}                      # boxes that programs send at all hours
+    asked, logged = ([{c: v for c, v in q[3].items() if c in names} for q in Q if q[0] == w and key(q[3]) not in often and names & set(q[3])] for w in ("asked", "logged"))
+    seen = {key(b) for b in logged}
+    back, fresh = [b for b in asked if key(b) in seen], [b for b in asked if key(b) not in seen]
+    far = [b for b in back if not place & set(b)]
+    here = [len(asked), len(back), len({key(b) for b in back}), len(far), sum(set(b) <= {"type", "clean"} for b in far), sum(not set(b) <= {"type", "clean"} for b in far), sum(not place & set(b) for b in fresh), len(logged), sum(not place & set(b) for b in logged)]
+    with open(os.path.join(HERE, "results", "tables", "sky_after_counts.csv"), encoding="utf-8", newline="") as f:
+        lines = list(csv.DictReader(f))
+    assert len(lines) == len(here)
+    for r, n in zip(lines, here):
+        yield f"third log, {r['measure']}", [(float(r["value"]), n)], True
+
+
 def main():
     D, R, quiet, n, bad = load("plans", "design.json"), load("results", "results.json")["prices"], "--quiet" in sys.argv, 0, []
 
@@ -215,7 +297,10 @@ def main():
     for name, c0, c, w0, w, setting in added(D):
         good = same(c, c0) and same(w, w0) and setting
         say(name, good, f"cost {c0}, worth {w0}" + ("" if good else f" here {c:.5g}, {w:.5g}"))
-    print(f"{n - len(bad)} of {n} agree: {m:,} prices and points of the plan, {n - m} counts made after the tests" + (": FAIL " + "; ".join(bad[:5]) if bad else ""))
+    k = n
+    for name, pairs, setting in third():
+        say(name, setting and all(same(here, stored) for stored, here in pairs), ", ".join(f"{stored:g}" + ("" if same(here, stored) else f" here {here:.6g}") for stored, here in pairs))
+    print(f"{n - len(bad)} of {n} agree: {m:,} prices and points of the plan, {k - m} counts made after the tests, {n - k} lines of the third log" + (": FAIL " + "; ".join(bad[:5]) if bad else ""))
     return 1 if bad else 0
 
 

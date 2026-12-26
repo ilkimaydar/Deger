@@ -1,4 +1,4 @@
-"""The picture of the front page, from study/results/results.json and, for the recipes with made-up sets, study/results/tables/reader_unrounded.csv. Started by plot_deger_figures.py, which names the folder in FIGURE_FOLDER."""
+"""The picture of the front page, from study/results/results.json, for the recipes with made-up sets study/results/tables/reader_unrounded.csv, and for the third log study/results/sky.json. Started by plot_deger_figures.py, which names the folder in FIGURE_FOLDER."""
 import csv
 import json
 import os
@@ -18,9 +18,11 @@ def main(folder):
         P = json.load(f)["prices"]
     with open(os.path.join(HERE, "..", "study", "results", "tables", "reader_unrounded.csv"), encoding="utf-8", newline="") as f:
         sets = next(r for r in csv.DictReader(f) if (r["count"], r["log"], r["what"]) == ("C1", "gbif, last year", "best recipe, groups at random, three draws"))
+    with open(os.path.join(HERE, "..", "study", "results", "sky.json"), encoding="utf-8") as f:
+        sky = json.load(f)["worth"]
     B, U = P["gbif, asked"]["ways"]["B"], P["recipes as users"]
     k, c = np.array(B["k"]), np.array(B["curve"])
-    fig, (a, b) = plt.subplots(1, 2, figsize=(9.2, 3.5), gridspec_kw={"width_ratios": [1.3, 1], "wspace": .72})
+    fig, (a, b) = plt.subplots(1, 2, figsize=(9.2, 3.9), gridspec_kw={"width_ratios": [1.3, 1], "wspace": .72})
     a.fill_between(k, c[:, 1], c[:, 2], color=LOG, alpha=.14, lw=0)
     a.plot(k, c[:, 0], color=LOG, lw=2)
     dots = [(*(B["sources"][s][q][0] for q in ("worth", "cost")), *rest) for s, *rest in (("best recipe", MADE, "best recipe, the same four\nattributes in every query: {:.0f}", (14, 20)), ("best without queries", NONE, "best order without\nany query: {:.1f}", (18, 7)))]
@@ -32,17 +34,20 @@ def main(folder):
     a.set(xscale="log", xlim=(1, 2000), ylim=(90, 225), yticks=(100, 150, 200), xticks=(1, 10, 100, 1000), xlabel="logged requests after which the blocks were cut")
     a.set_xticklabels(["1", "10", "100", "1,000"])
     a.minorticks_off()
-    a.set_title("Blocks that a later request reads, of 2,441", loc="left", fontsize=10.5, fontweight="bold")
-    who = [("people (GBIF, 2026)", B["sources"]["best recipe"]["worth"][0], MADE), ("people, with made-up sets", float(sets["worth"]), MADE)] + [(f"{u} *", min(1000, v["best of the others"]["worth"][0]), "#9aa5ad") for u, v in U.items()]
-    for y, (n, w, col) in enumerate(who):
+    a.set_title("GBIF: blocks that a later request reads, of 2,441", loc="left", fontsize=10.5, fontweight="bold")
+    real = [("GBIF, 2026", B["sources"]["best recipe"]["worth"]), ("GBIF, made-up sets", [float(sets[q]) for q in ("worth", "worth_low", "worth_high")]), ("Stack Exchange", P["stack, asked"]["ways"]["B"]["sources"]["best recipe"]["worth"]), ("SkyServer, 2026", sky)]
+    who = [(n, *v, MADE) for n, v in real] + [(f"{u} *", *[min(1000, v["best of the others"]["worth"][0])] * 3, "#9aa5ad") for u, v in U.items()]
+    for y, (n, w, low, high, col) in enumerate(who):
         b.barh(y, w - 1, .62, left=1, color=col)
-        b.text(w * 1.12, y, f"{w:,.0f}" if w < 1000 else "1,000 or more", va="center", fontsize=9)
+        if high > low:
+            b.plot([max(1, low), min(1000, high)], [y, y], color=INK, lw=1.3)
+        b.text(max(w, high) * 1.12, y, f"{w:,.0f}" if w < 1000 else "1,000 or more", va="center", fontsize=9)
         b.text(.85, y, n, ha="right", va="center", fontsize=9)
-    b.set(xscale="log", xlim=(1, 1000), ylim=(len(who) - .5, -.6), yticks=[], xticks=(1, 10, 100, 1000), xlabel="worth in queries of these users (* made-up users)")
+    b.set(xscale="log", xlim=(1, 1000), ylim=(len(who) - .5, -.6), yticks=[], xticks=(1, 10, 100, 1000), xlabel="worth in queries of these users\n(line: 95 percent interval; * made-up users)")
     b.set_xticklabels(["1", "10", "100", "1,000"])
     b.minorticks_off()
     b.spines["left"].set_visible(False)
-    b.set_title("Worth of the best recipe, if the users are", loc="right", fontsize=10.5, fontweight="bold")
+    b.set_title("Worth of the best recipe, by users", loc="right", fontsize=10.5, fontweight="bold")
     for e in ("pdf", "png"):
         fig.savefig(os.path.join(folder, "worth." + e), dpi=200, bbox_inches="tight", pad_inches=.06, metadata={"CreationDate": None, "ModDate": None} if e == "pdf" else {"Software": None})
     plt.close(fig)

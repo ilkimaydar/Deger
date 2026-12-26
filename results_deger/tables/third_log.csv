@@ -1,0 +1,30 @@
+id,group,source,setting,cost,worth,cost_all,worth_all
+best,"1,000 made-up queries, the same four attributes in each",best of nine recipes with 35 settings (the planned test: at most 50?),"fixed volume, 0.01","72.3 [42.6, 128.8]","72 [36, 234]","61.0 [37.6, 100.9]","82 [48, 381]"
+recipe: fixed volume,"1,000 made-up queries, the same four attributes in each",fixed volume,0.01,"72.3 [42.8, 128.8]","72 [36, 234]","61.0 [37.7, 101.0]","82 [47, 390]"
+recipe: log-uniform sides,"1,000 made-up queries, the same four attributes in each",log-uniform sides,10^-2 to 1,"72.7 [43.4, 129.1]","68 [35, 225]","61.2 [38.0, 101.0]","81 [46, 361]"
+recipe: windows anywhere,"1,000 made-up queries, the same four attributes in each",windows anywhere,0.4,"73.4 [43.8, 129.5]","62 [34, 213]","61.9 [38.5, 102.2]","77 [39, 307]"
+recipe: nine tenths on records,"1,000 made-up queries, the same four attributes in each",nine tenths on records,0.2,"74.7 [45.2, 130.9]","52 [30, 191]","63.4 [40.1, 103.6]","68 [22, 208]"
+recipe: windows on records,"1,000 made-up queries, the same four attributes in each",windows on records,0.1,"74.9 [45.8, 131.0]","51 [28, 188]","63.2 [40.3, 103.1]","69 [26, 216]"
+recipe: records as corners,"1,000 made-up queries, the same four attributes in each",records as corners,0.2,"75.1 [45.4, 131.5]","50 [28, 166]","63.6 [40.4, 103.8]","67 [22, 178]"
+recipe: Gaussian clusters,"1,000 made-up queries, the same four attributes in each",Gaussian clusters,0.2,"77.2 [47.7, 133.5]","40 [13.8, 98]","65.9 [42.3, 106.0]","56 [8.3, 95]"
+recipe: random pairs,"1,000 made-up queries, the same four attributes in each",random pairs,values,"79.0 [49.5, 135.2]","33 [8.2, 75]","67.1 [44.0, 106.3]","51 [7.8, 82]"
+recipe: fixed share of records,"1,000 made-up queries, the same four attributes in each",fixed share of records,0.001,"79.7 [49.5, 135.8]","30 [7.5, 60]","68.8 [45.0, 108.9]","11.2 [6.3, 64]"
+single,"1,000 made-up queries, one to four single attributes",best of these nine recipes,"windows anywhere, 0.4","72.6 [42.9, 128.7]","69 [36, 232]","61.3 [37.9, 101.0]","80 [46, 382]"
+samples,"1,000 queries after sample statements","attribute sets of 13 sample statements, values from records",0.01,"214 [171, 279]",below 1,"206 [171, 260]",below 1
+order,no query,best of 60 general orders,hilbert ra+dec+run,"74.0 [44.1, 129.7]","57 [32, 200]","63.1 [39.4, 103.5]","70 [26, 207]"
+tree,no query,k-d tree with cuts at the medians,,"78.0 [48.3, 134.7]","36 [12.7, 82]","65.6 [42.4, 105.4]","57 [9.6, 94]"
+hilbert,no query,Hilbert curve,,"86.2 [56.9, 141.8]",below 1,"75.6 [52.4, 115.8]","below 1 [below 1, 1.47]"
+k 1,logged queries,1,,"85.5 [56.3, 141.2]",,"75.5 [52.3, 115.0]",
+k 2,logged queries,2,,"84.6 [55.2, 139.8]",,"73.2 [49.7, 113.6]",
+k 3,logged queries,3,,"84.3 [54.4, 139.2]",,"72.2 [48.9, 111.7]",
+k 5,logged queries,5,,"83.2 [54.0, 138.2]",,"73.0 [50.1, 112.2]",
+k 10,logged queries,10,,"82.0 [52.6, 136.8]",,"69.1 [46.8, 105.4]",
+k 20,logged queries,20,,"79.8 [50.3, 133.6]",,"66.5 [43.1, 105.2]",
+k 30,logged queries,30,,"79.8 [50.4, 133.6]",,"68.3 [46.7, 103.3]",
+k 50,logged queries,50,,"75.0 [48.0, 125.8]",,"67.5 [46.0, 103.4]",
+k 100,logged queries,100,,"69.8 [44.5, 115.7]",,"58.5 [38.7, 91.1]",
+k 200,logged queries,200,,"65.4 [41.9, 107.5]",,"56.3 [37.5, 88.6]",
+k 300,logged queries,300,,"58.5 [38.1, 95.9]",,"53.3 [36.0, 81.0]",
+k 500,logged queries,500,,"52.9 [35.0, 83.5]",,"50.3 [34.5, 75.8]",
+k 1000,logged queries,"1,000",,"46.0 [29.8, 73.7]",,"41.7 [28.1, 62.8]",
+k 2000,logged queries,"2,000",,"45.1 [29.1, 73.3]",,"39.2 [26.3, 59.0]",

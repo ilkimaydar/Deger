@@ -84,6 +84,27 @@
    "minutes": 36.3,
    "what": "added after the tests: made-up sets, single attributes and small answers, second log",
    "command": "PYTHONPATH=. python study_reader.py stack sources+second plans_reader/stack_recipes.json out/stack logged"
+  },
+  {
+   "name": "sky queries",
+   "minutes": 46,
+   "what": "third log: every statement of 1,600 random slices of ten seconds, one question at a time; the boxes are stored in facts, so this is not needed again",
+   "command": "PYTHONPATH=. python requests_sky.py plans_sky/queries.json out/sky_queries.json.xz",
+   "alone": false
+  },
+  {
+   "name": "sky table",
+   "minutes": 477,
+   "what": "third log: ten million objects in 500 parts, one question at a time; the minutes are those of the last 283 parts, because the server left many questions unanswered",
+   "command": "RAW=raw PYTHONPATH=. python load_sky_gently.py plans_sky/study.json",
+   "alone": false
+  },
+  {
+   "name": "sky",
+   "minutes": 17,
+   "what": "third log: all sources, 2,788 rows, eight layouts cut again by the independent engine (after the table)",
+   "command": "RAW=raw PYTHONPATH=. python study_sky.py sky sources+second plans_sky/study.json out/study",
+   "alone": false
   }
  ]
 }

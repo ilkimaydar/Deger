@@ -1,0 +1,185 @@
+--- asked, read: 5993 queries
+same  best recipe: cost 72.2659 72.2660
+same  best recipe: worth 72.0321 72.0300
+same  best recipe: lower end of the worth 37.6623 36.1900
+same  best recipe: upper end of the worth 233.5172 234.0000
+same  best recipe, 1 to 4 attributes at random: cost 72.5687 72.5690
+same  best recipe, 1 to 4 attributes at random: worth 69.2189 69.2200
+same  best recipe, 1 to 4 attributes at random: lower end of the worth 37.3504 35.6400
+same  best recipe, 1 to 4 attributes at random: upper end of the worth 229.5363 231.7000
+same  best general order: cost 74.0414 74.0410
+same  best general order: worth 57.0274 57.0300
+same  best general order: lower end of the worth 33.0320 32.3100
+same  best general order: upper end of the worth 186.4259 200.0000
+same  k-d tree: cost 78.0233 78.0230
+same  k-d tree: worth 36.2036 36.2000
+same  k-d tree: lower end of the worth 13.3346 12.7100
+same  k-d tree: upper end of the worth 73.4878 81.8000
+same  Hilbert curve: cost 86.1910 86.1910
+same  Hilbert curve: worth 0.5000 0.5000
+same  Hilbert curve: lower end of the worth 0.5000 0.5000
+same  Hilbert curve: upper end of the worth 0.5000 0.5000
+same  attribute sets of the sample queries: cost 214.4584 214.4600
+same  attribute sets of the sample queries: worth 0.5000 0.5000
+same  attribute sets of the sample queries: lower end of the worth 0.5000 0.5000
+same  attribute sets of the sample queries: upper end of the worth 0.5000 0.5000
+--- asked, blocks: 5993 queries
+same  best recipe: cost 71.6204 71.6200
+same  best recipe: worth 77.2540 77.2500
+same  best recipe: lower end of the worth 38.8435 38.1300
+same  best recipe: upper end of the worth 242.2966 239.7000
+same  best recipe, 1 to 4 attributes at random: cost 71.9527 71.9530
+same  best recipe, 1 to 4 attributes at random: worth 73.9840 73.9800
+same  best recipe, 1 to 4 attributes at random: lower end of the worth 38.9989 37.7900
+same  best recipe, 1 to 4 attributes at random: upper end of the worth 238.4166 236.9000
+same  best general order: cost 74.0414 74.0410
+same  best general order: worth 56.3692 56.3700
+same  best general order: lower end of the worth 32.7791 32.2600
+same  best general order: upper end of the worth 180.8405 192.4000
+same  k-d tree: cost 78.0232 78.0230
+same  k-d tree: worth 36.0168 36.0200
+same  k-d tree: lower end of the worth 12.4156 12.4600
+same  k-d tree: upper end of the worth 77.1389 79.7000
+same  Hilbert curve: cost 86.1911 86.1910
+same  Hilbert curve: worth 0.5000 0.5000
+same  Hilbert curve: lower end of the worth 0.5000 0.5000
+same  Hilbert curve: upper end of the worth 0.5000 0.5000
+same  attribute sets of the sample queries: cost 212.6328 212.6300
+same  attribute sets of the sample queries: worth 0.5000 0.5000
+same  attribute sets of the sample queries: lower end of the worth 0.5000 0.5000
+same  attribute sets of the sample queries: upper end of the worth 0.5000 0.5000
+--- asked, runs: 5993 queries
+same  best recipe: cost 4.3396 4.3396
+same  best recipe: worth 4000.0000 4000.0000
+same  best recipe: lower end of the worth 4000.0000 4000.0000
+same  best recipe: upper end of the worth 4000.0000 4000.0000
+same  best recipe, 1 to 4 attributes at random: cost 4.8281 4.8281
+same  best recipe, 1 to 4 attributes at random: worth 4000.0000 4000.0000
+same  best recipe, 1 to 4 attributes at random: lower end of the worth 4000.0000 4000.0000
+same  best recipe, 1 to 4 attributes at random: upper end of the worth 4000.0000 4000.0000
+same  best general order: cost 5.1742 5.1742
+same  best general order: worth 4000.0000 4000.0000
+same  best general order: lower end of the worth 4000.0000 4000.0000
+same  best general order: upper end of the worth 4000.0000 4000.0000
+same  k-d tree: cost 7.8079 7.8079
+same  k-d tree: worth 4000.0000 4000.0000
+same  k-d tree: lower end of the worth 4000.0000 4000.0000
+same  k-d tree: upper end of the worth 4000.0000 4000.0000
+same  Hilbert curve: cost 12.1390 12.1390
+same  Hilbert curve: worth 0.5000 0.5000
+same  Hilbert curve: lower end of the worth 0.5000 0.5000
+same  Hilbert curve: upper end of the worth 4000.0000 4000.0000
+same  attribute sets of the sample queries: cost 73.4275 73.4270
+same  attribute sets of the sample queries: worth 0.5000 0.5000
+same  attribute sets of the sample queries: lower end of the worth 0.5000 0.5000
+same  attribute sets of the sample queries: upper end of the worth 0.5000 0.5000
+--- asked, read, box not logged: 5835 queries
+same  best recipe: cost 13.3397 13.3400
+same  best recipe: worth 4000.0000 4000.0000
+same  best recipe: lower end of the worth 4000.0000 4000.0000
+same  best recipe: upper end of the worth 4000.0000 4000.0000
+same  best recipe, 1 to 4 attributes at random: cost 13.6469 13.6470
+same  best recipe, 1 to 4 attributes at random: worth 4000.0000 4000.0000
+same  best recipe, 1 to 4 attributes at random: lower end of the worth 3949.8380 4000.0000
+same  best recipe, 1 to 4 attributes at random: upper end of the worth 4000.0000 4000.0000
+same  best general order: cost 15.1558 15.1560
+same  best general order: worth 4000.0000 4000.0000
+same  best general order: lower end of the worth 1592.6883 1690.0000
+same  best general order: upper end of the worth 4000.0000 4000.0000
+same  k-d tree: cost 19.2340 19.2340
+same  k-d tree: worth 4000.0000 4000.0000
+same  k-d tree: lower end of the worth 448.3646 422.0000
+same  k-d tree: upper end of the worth 4000.0000 4000.0000
+same  Hilbert curve: cost 27.6032 27.6030
+same  Hilbert curve: worth 0.5000 0.5000
+same  Hilbert curve: lower end of the worth 0.5000 0.5000
+same  Hilbert curve: upper end of the worth 1316.7243 1322.0000
+same  attribute sets of the sample queries: cost 200.5572 200.5600
+same  attribute sets of the sample queries: worth 0.5000 0.5000
+same  attribute sets of the sample queries: lower end of the worth 0.5000 0.5000
+same  attribute sets of the sample queries: upper end of the worth 0.5000 0.5000
+--- asked, read, place only: 3946 queries
+same  best recipe: cost 5.8608 5.8608
+same  best recipe: worth 4000.0000 4000.0000
+same  best recipe: lower end of the worth 4000.0000 4000.0000
+same  best recipe: upper end of the worth 4000.0000 4000.0000
+same  best recipe, 1 to 4 attributes at random: cost 6.1673 6.1673
+same  best recipe, 1 to 4 attributes at random: worth 4000.0000 4000.0000
+same  best recipe, 1 to 4 attributes at random: lower end of the worth 4000.0000 4000.0000
+same  best recipe, 1 to 4 attributes at random: upper end of the worth 4000.0000 4000.0000
+same  best general order: cost 2.8372 2.8372
+same  best general order: worth 4000.0000 4000.0000
+same  best general order: lower end of the worth 4000.0000 4000.0000
+same  best general order: upper end of the worth 4000.0000 4000.0000
+same  k-d tree: cost 11.4126 11.4130
+same  k-d tree: worth 4000.0000 4000.0000
+same  k-d tree: lower end of the worth 962.7432 965.0000
+same  k-d tree: upper end of the worth 4000.0000 4000.0000
+same  Hilbert curve: cost 21.2122 21.2120
+same  Hilbert curve: worth 0.5000 0.5000
+same  Hilbert curve: lower end of the worth 0.5000 0.5000
+same  Hilbert curve: upper end of the worth 719.2492 720.9000
+same  attribute sets of the sample queries: cost 172.4113 172.4100
+same  attribute sets of the sample queries: worth 0.5000 0.5000
+same  attribute sets of the sample queries: lower end of the worth 0.5000 0.5000
+same  attribute sets of the sample queries: upper end of the worth 0.5000 0.5000
+--- all asked, read: 7211 queries
+same  best recipe: cost 60.9812 60.9810
+same  best recipe: worth 82.3665 82.3700
+same  best recipe: lower end of the worth 48.2851 47.8800
+same  best recipe: upper end of the worth 377.5753 381.3000
+same  best recipe, 1 to 4 attributes at random: cost 61.2950 61.2950
+same  best recipe, 1 to 4 attributes at random: worth 80.3833 80.3800
+same  best recipe, 1 to 4 attributes at random: lower end of the worth 47.9339 46.2400
+same  best recipe, 1 to 4 attributes at random: upper end of the worth 365.8570 382.5000
+same  best general order: cost 63.0551 63.0550
+same  best general order: worth 70.1115 70.1100
+same  best general order: lower end of the worth 26.9936 26.1100
+same  best general order: upper end of the worth 218.6384 207.1000
+same  k-d tree: cost 65.6256 65.6260
+same  k-d tree: worth 57.4211 57.4200
+same  k-d tree: lower end of the worth 9.7035 9.6420
+same  k-d tree: upper end of the worth 96.1310 94.3700
+same  Hilbert curve: cost 75.6014 75.6010
+same  Hilbert curve: worth 0.5000 0.5000
+same  Hilbert curve: lower end of the worth 0.5000 0.5000
+same  Hilbert curve: upper end of the worth 1.4806 1.4740
+same  attribute sets of the sample queries: cost 206.3941 206.3900
+same  attribute sets of the sample queries: worth 0.5000 0.5000
+same  attribute sets of the sample queries: lower end of the worth 0.5000 0.5000
+same  attribute sets of the sample queries: upper end of the worth 0.5000 0.5000
+--- asked, read, box in the log: 158 queries
+same  best recipe: cost 2248.4321 2248.4000
+same  best recipe: worth 1.0306 1.0310
+same  best recipe: lower end of the worth 0.5000 0.5000
+same  best recipe: upper end of the worth 2.0663 2.0730
+same  best recipe, 1 to 4 attributes at random: cost 2248.4141 2248.4000
+same  best recipe, 1 to 4 attributes at random: worth 1.0310 1.0310
+same  best recipe, 1 to 4 attributes at random: lower end of the worth 1.0013 1.0010
+same  best recipe, 1 to 4 attributes at random: upper end of the worth 2.0703 2.0710
+same  best general order: cost 2172.3104 2172.3000
+same  best general order: worth 4.2383 4.2380
+same  best general order: lower end of the worth 2.7068 2.6630
+same  best general order: upper end of the worth 10.7778 10.5200
+same  k-d tree: cost 2249.1329 2249.1000
+same  k-d tree: worth 1.0146 1.0150
+same  k-d tree: lower end of the worth 0.5000 0.5000
+same  k-d tree: upper end of the worth 2.0277 2.0300
+same  Hilbert curve: cost 2249.8607 2249.9000
+same  Hilbert curve: worth 0.5000 0.5000
+same  Hilbert curve: lower end of the worth 0.5000 0.5000
+same  Hilbert curve: upper end of the worth 1.0068 1.0250
+same  attribute sets of the sample queries: cost 712.0760 712.0800
+same  attribute sets of the sample queries: worth 4000.0000 4000.0000
+same  attribute sets of the sample queries: lower end of the worth 4000.0000 4000.0000
+same  attribute sets of the sample queries: upper end of the worth 4000.0000 4000.0000
+same  weeks of the later queries that differ 0.0000 0.0000
+same  later queries 5993.0000 5993.0000
+same  logged queries 6499.0000 6499.0000
+same  later queries whose box stands in the log 158.0000 158.0000
+same  different boxes of these 12.0000 12.0000
+same  of these queries, without a limit on the place, the run, the camera column or the field 147.0000 147.0000
+same  of them, type or quality only 95.0000 95.0000
+same  settings that read more than the Hilbert curve, every recipe 7.0000 7.0000
+same  settings that read more than the Hilbert curve, every order 19.0000 19.0000
+all the same

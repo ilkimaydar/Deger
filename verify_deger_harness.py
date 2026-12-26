@@ -76,6 +76,9 @@ def main():
     import lzma
     lists = [json.loads(lzma.open(os.path.join(study, "facts", f"requests_{i}.json.xz")).read())["requests"] for i in (1, 2)]
     check("the stored requests carry no number and no minute", all(q[1] == "" and q[3].endswith("T00:00") and q[4] is None for x in lists for q in x) and not re.search(r"\d{7}-\d{12}", json.dumps(lists)), f"{sum(map(len, lists)):,} boxes")
+    begin = {"asked": "2025-12-01T00:00", "logged": "2024-12-01T00:00"}
+    boxes = json.loads(lzma.open(os.path.join(study, "facts", "sky_queries.json.xz")).read())["queries"]
+    check("the stored queries of the third log are boxes alone: no time, no tool, no order of time", all(q[1] == begin[q[0]] and q[2] == "" and q[4] is None and len(q) == 5 for q in boxes) and boxes == sorted(boxes, key=lambda q: (q[0], json.dumps(q[3], sort_keys=True))), f"{len(boxes):,} boxes")
     with tempfile.TemporaryDirectory() as d:
         r = run("tables_from_results.py", d, cwd=study)
         here = sorted(f for f in os.listdir(d) if f.endswith(".csv"))
@@ -101,8 +104,22 @@ def main():
             old, new = rows("study", "results", "tables", "reader.csv"), rows(d, "after", "reader.csv") if r.returncode == 0 else []
             good = len(old) == len(new) and all(x == y or isinstance(x, float) and isinstance(y, float) and abs(x - y) <= 1.1e-3 * abs(y) for a, b in zip(old, new) for x, y in zip(a, b))      # stored with four digits
             check("the counts that were added after the tests, with their intervals, by the program that made them", good, f"{len(old) - 1} lines equal" if good else last(r))
+
+
+            def equal(name, folder):
+                old, new = rows("study", "results", "tables", name), rows(folder, name) if os.path.exists(os.path.join(folder, name)) else []
+                return len(old) if len(old) == len(new) and all(len(a) == len(b) and all(x == y or isinstance(x, float) and isinstance(y, float) and abs(x - y) <= 1.1e-3 * abs(y) for x, y in zip(a, b)) for a, b in zip(old, new)) else 0
+            r = run("evaluate_sky.py", "plans_sky/design.json", os.path.join(d, "sky"), S + "sky", cwd=study, **env)
+            n = equal("sky.csv", os.path.join(d, "sky"))
+            check("the third log: its planned test and every worth, with their intervals, by the program of its plan", r.returncode == 0 and n and '"outcome": "open"' in text("study", "results", "sky.json") and '"outcome": "open"' in r.stdout, f"{n - 1} lines equal, the test is open" if n else last(r))
+            r = run("sky_after.py", S + "sky", "results/tables/sky.csv", os.path.join(d, "sky_after.csv"), cwd=study, **env)
+            w = run("sky_ways.py", S + "sky", "results/tables/sky.csv", os.path.join(d, "sky_ways.csv"), cwd=study, **env)
+            n = [equal(f, d) for f in ("sky_after.csv", "sky_after_counts.csv", "sky_ways.csv")]
+            check("the third log: what was counted after its result", r.returncode == w.returncode == 0 and all(n), f"{sum(n) - 3} lines equal" if all(n) else last(r) + last(w))
+            r = run("recount_sky.py", "plans_sky/design.json", "results/tables/sky.csv", S + "sky", cwd=study, **env)
+            check("the third log: the main numbers by other code", r.returncode == 0, last(r))
             if all(importlib.util.find_spec(x) for x in ("pyarrow", "sqlglot")):
-                for t in ("engine", "workloads", "measure", "second", "seconds"):
+                for t in ("engine", "workloads", "measure", "second", "seconds", "sky", "sky_chain"):
                     r = run(f"tests/test_{t}.py", cwd=study, **env)
                     check(f"programs of the experiments: {t}", r.returncode == 0, last(r)[:900])
             else:

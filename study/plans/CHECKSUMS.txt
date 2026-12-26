@@ -1,7 +1,8 @@
-SHA-256 of the plan, of the settings and of the programs, copied from the list that was written at each time (PLAN.md is DESIGN_v2.md in the first list). The files of this folder that differ from them stand in ../PROVENANCE.txt.
+SHA-256 of the plan, of the settings and of the programs, copied from the list that was written at each time (PLAN.md is DESIGN_v2.md in the first list; the third log has the last three lists). The files of this folder that differ from them stand in ../PROVENANCE.txt.
 
 # SEAL of the study: hashes taken 2026-12-25T14:08:52Z, before any request of the study was read from GBIF and before any asked or logged query of the second log was used for a layout
 4756b6ef4e91332f754be14cbe915f6b4bdf318e18a1cadb79b169ec871d052f  PLAN.md
+efb1cee3091a5c8b8f31f9ee76c58f708a185c73d80306c837dff0c4ef42b76d  REHEARSAL.md
 4b93054d6455763d98b283fab89d2a4e82601753b84b7147f15c2d26afb96711  package/ask_model.py
 593cf49589c161a1aafe6943c759fabf334a72b436c4b48340c67cae70983aec  package/count_stack.py
 36ddae9d3cc045c1675819950f12389b8c810866746a625ac0fe42949425df17  package/evaluate.py
@@ -137,3 +138,25 @@ ffd13ccf42b245a431dfcb7aa624fff9bb28fd0e299093c3cf1070d6c916be69  package/plans_
 7323bf95b43634b62d16a55550236c542bedf420f7939612c17f27fd0c94724e  package/tests/test_varied.py
 c2ffd4a6417398cc50d493b6da7c4e532347d644f0061b114010063bc504ce7c  package/tests/test_reader.py
 2ceb66cc1fd6f61e800dee5d3e0b1a69881928cc1730d5f8a2e10409ee4e329e  package/tests/test_evaluate_reader.py
+
+# THIRD LOG: hashes taken 2026-12-25T23:55:31Z, before any query of December 2024 to November 2026 of this log was read
+4c1dda33935f3e1780a27abbbc40ecb3d1b9a0a2d08354d5e229296e31dd32c9  PLAN_THIRD_LOG.md
+b1271dcd7402362c62f279f3ae8a4112421b8c57099847862aef400a7b0d185d  package/worth/sky.py
+2166b4c816f87bccec4cd8384c8ff49901790f14066a6c318d768c9b64334ff5  package/worth/sky_data.py
+012da2edeb368eb52578b3f7174c000a8f40a61039735a9625ecd6c4c4fb4f4e  package/requests_sky.py
+c20cf4a7bf5e321d12098ee333641fd3ba7aa6f80bfff4b8d3c063cbfb35115d  package/study_sky.py
+e8a75590e197e44e04b84c2918e62a67ca1c3cf0e58c5156ce6d7f559dd16a6d  package/make_plans_sky.py
+edae8e57d2b5b153bc7d8f29e4f2b04a1b9883faf9d0a045c792ff1cfb0a15e4  package/evaluate_sky.py
+7f4db515ce13af8486ca35e66dcf7d3774f5090c99aa49701fa342b05e760e72  package/recount_sky.py
+852cd1f8c5da4ac07e47a39eece0f49d39d0307b4328e2ed86bf9c8fea46ed32  package/facts/sky_samples.json
+ac008a2561c1c74531922b768cb1ef275b986de85f11eac3d4c88e6e84a6966f  package/plans_sky/queries.json
+67d73cc5d4a66bb5e3f5c002e7c4497d26d48f97f56ca3f5014352ded795b27c  package/plans_sky/study.json
+d2483e8537a9af92d80257b667aa533a24cdeff3b7c147b01da24b5306b6ef21  package/plans_sky/design.json
+c6be24d8064d4fab6a548ccd1a220fef98ef001387c5bd5d64dc297a28f5a0e9  package/tests/test_sky.py
+725c65613a24fba929d678b363d25cea5291921c637f5ed32b3d97202e424e7a  package/tests/test_sky_chain.py
+
+# THIRD LOG, THE LIST OF BOXES: frozen 2026-12-26T02:24:16Z, after run 140 (1,600 of 1,600 slices answered) and before the table was loaded or any layout was learned
+4750484dbfdce6fc9101da91a8f1c680609cdefe69b1ef751611c4d6ac3b2fd1  package/facts/sky_queries.json.xz
+
+# THIRD LOG, loading only: added 2026-12-26T03:17:48Z after the seal, because the server of the survey leaves questions unanswered at the planned pace; same questions, same files, slower; nothing above is changed
+335794bb67cda60893facdf1579d4e9c99b824fc98e28766cc827a28895c967d  package/load_sky_gently.py

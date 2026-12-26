@@ -1,0 +1,142 @@
+window,line,measure,value
+asked,,boxes in the list,7218.0
+asked,,boxes with an attribute of the table,7211.0
+asked,,boxes left out of the main line,1218.0
+asked,main,queries,5993.0
+asked,main,different boxes,2912.0
+asked,main,percent that limit one attribute,1.25146
+asked,main,percent that limit two attributes,67.295178
+asked,main,percent that limit more than two attributes,31.453362
+asked,main,percent that limit the place,89.521108
+asked,main,percent that limit the place and nothing else,65.843484
+asked,main,percent that limit ra,89.571166
+asked,main,percent that limit dec,89.55448
+asked,main,percent that limit run,7.675622
+asked,main,percent that limit field,7.625563
+asked,main,percent that limit camcol,7.658935
+asked,main,percent that limit type,24.261639
+asked,main,percent that limit clean,2.970132
+asked,main,percent that limit u,1.03454
+asked,main,percent that limit g,0.400467
+asked,main,percent that limit r,0.834307
+asked,main,percent that limit i,0.350409
+asked,main,percent that limit z,0.183547
+asked,main,percent that limit u-g,0.016686
+asked,main,percent that limit g-r,0.21692
+asked,main,percent that limit r-i,0.016686
+asked,main,percent that limit i-z,0.21692
+asked,main,percent that limit dered_r,0.0
+asked,main,percent whose box holds the whole condition,34.640414
+asked,main,windows with four ends,5365.0
+asked,main,"area of a window in square arc minutes, 10 percent",0.002079
+asked,main,"area of a window in square arc minutes, 25 percent",0.004445
+asked,main,"area of a window in square arc minutes, 50 percent",0.010004
+asked,main,"area of a window in square arc minutes, 75 percent",1.478271
+asked,main,"area of a window in square arc minutes, 90 percent",18.53656
+asked,main,"area of a window in square arc minutes, 98 percent",4217.251121
+asked,main,percent of windows above one square degree,2.534949
+asked,all,queries,7211.0
+asked,all,different boxes,2914.0
+asked,all,percent that limit one attribute,1.040078
+asked,all,percent that limit two attributes,72.819304
+asked,all,percent that limit more than two attributes,26.140618
+asked,all,percent that limit the place,91.291083
+asked,all,percent that limit the place and nothing else,71.612814
+asked,all,percent that limit ra,91.332686
+asked,all,percent that limit dec,91.318818
+asked,all,percent that limit run,6.379143
+asked,all,percent that limit field,6.33754
+asked,all,percent that limit camcol,6.365275
+asked,all,percent that limit type,20.163639
+asked,all,percent that limit clean,2.468451
+asked,all,percent that limit u,0.859798
+asked,all,percent that limit g,0.332825
+asked,all,percent that limit r,0.693385
+asked,all,percent that limit i,0.291222
+asked,all,percent that limit z,0.152545
+asked,all,percent that limit u-g,0.013868
+asked,all,percent that limit g-r,0.18028
+asked,all,percent that limit r-i,0.013868
+asked,all,percent that limit i-z,0.18028
+asked,all,percent that limit dered_r,0.0
+asked,all,percent whose box holds the whole condition,28.78935
+asked,all,windows with four ends,6583.0
+asked,all,"area of a window in square arc minutes, 10 percent",0.002081
+asked,all,"area of a window in square arc minutes, 25 percent",0.009996
+asked,all,"area of a window in square arc minutes, 50 percent",0.361373
+asked,all,"area of a window in square arc minutes, 75 percent",5.472683
+asked,all,"area of a window in square arc minutes, 90 percent",36.06456
+asked,all,"area of a window in square arc minutes, 98 percent",3601.187559
+asked,all,percent of windows above one square degree,2.065927
+logged,,boxes in the list,7903.0
+logged,,boxes with an attribute of the table,7901.0
+logged,,boxes left out of the main line,1402.0
+logged,main,queries,6499.0
+logged,main,different boxes,2770.0
+logged,main,percent that limit one attribute,1.077089
+logged,main,percent that limit two attributes,89.075242
+logged,main,percent that limit more than two attributes,9.847669
+logged,main,percent that limit the place,93.660563
+logged,main,percent that limit the place and nothing else,87.936606
+logged,main,percent that limit ra,93.691337
+logged,main,percent that limit dec,93.660563
+logged,main,percent that limit run,4.585321
+logged,main,percent that limit field,4.585321
+logged,main,percent that limit camcol,3.72365
+logged,main,percent that limit type,2.6004
+logged,main,percent that limit clean,1.292507
+logged,main,percent that limit u,2.015695
+logged,main,percent that limit g,2.631174
+logged,main,percent that limit r,1.707955
+logged,main,percent that limit i,3.323588
+logged,main,percent that limit z,1.077089
+logged,main,percent that limit u-g,0.015387
+logged,main,percent that limit g-r,2.677335
+logged,main,percent that limit r-i,0.015387
+logged,main,percent that limit i-z,2.323434
+logged,main,percent that limit dered_r,0.061548
+logged,main,percent whose box holds the whole condition,8.985998
+logged,main,windows with four ends,6087.0
+logged,main,"area of a window in square arc minutes, 10 percent",0.001448
+logged,main,"area of a window in square arc minutes, 25 percent",0.001597
+logged,main,"area of a window in square arc minutes, 50 percent",0.00209
+logged,main,"area of a window in square arc minutes, 75 percent",0.013284
+logged,main,"area of a window in square arc minutes, 90 percent",92.421417
+logged,main,"area of a window in square arc minutes, 98 percent",4915.373041
+logged,main,percent of windows above one square degree,8.230655
+logged,all,queries,7901.0
+logged,all,different boxes,2772.0
+logged,all,percent that limit one attribute,0.885964
+logged,all,percent that limit two attributes,91.013796
+logged,all,percent that limit more than two attributes,8.10024
+logged,all,percent that limit the place,94.78547
+logged,all,percent that limit the place and nothing else,90.077205
+logged,all,percent that limit ra,94.810783
+logged,all,percent that limit dec,94.78547
+logged,all,percent that limit run,3.771674
+logged,all,percent that limit field,3.771674
+logged,all,percent that limit camcol,3.062903
+logged,all,percent that limit type,2.13897
+logged,all,percent that limit clean,1.063157
+logged,all,percent that limit u,1.658018
+logged,all,percent that limit g,2.164283
+logged,all,percent that limit r,1.404885
+logged,all,percent that limit i,2.733831
+logged,all,percent that limit z,0.885964
+logged,all,percent that limit u-g,0.012657
+logged,all,percent that limit g-r,2.202253
+logged,all,percent that limit r-i,0.012657
+logged,all,percent that limit i-z,1.91115
+logged,all,percent that limit dered_r,0.050627
+logged,all,percent whose box holds the whole condition,7.391469
+logged,all,windows with four ends,7489.0
+logged,all,"area of a window in square arc minutes, 10 percent",0.001451
+logged,all,"area of a window in square arc minutes, 25 percent",0.002079
+logged,all,"area of a window in square arc minutes, 50 percent",0.002319
+logged,all,"area of a window in square arc minutes, 75 percent",0.999927
+logged,all,"area of a window in square arc minutes, 90 percent",36.06456
+logged,all,"area of a window in square arc minutes, 98 percent",4914.158613
+logged,all,percent of windows above one square degree,6.689812
+asked,main,percent whose box is not in the log,97.396963
+both,left out,"{""dec"": [2.49167, 2.50833], ""ra"": [194.99166, 195.00834]}","{""asked"": 457, ""logged"": 664}"
+both,left out,"{""dec"": [64.0, 64.1], ""ra"": [258.13553, 258.36447]}","{""asked"": 761, ""logged"": 738}"

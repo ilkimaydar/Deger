@@ -67,4 +67,4 @@ Curve: k = 1, 2, 3, 5, 10, 20, 30, 50, 100 (48 random sets each, 24 in the secon
 | 3, 5, 6, 7, 8 | yes, as written; H5 and H6 became tables, the claims were written down beside the plan |
 
 ## 8. Threats
-Two public logs; users of a company's dashboard may differ. A box is not the polygon or the list that a user sent. Old requests name taxa in an older taxonomy and are placed by name. The number depends on the way, so all ways are printed. The ways are our own implementations, checked against plain loops.
+Two public logs; users of a company's dashboard may differ. A box is not the polygon or the list that a user sent. Old requests name taxa in an older taxonomy and are placed by name. The number depends on the way, so all ways are printed. The ways are our own implementations, checked against plain loops. SkyServer (design 1) is dropped: its windows are so small that every order reads about one block.

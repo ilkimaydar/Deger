@@ -1,0 +1,136 @@
+later queries,source,setting,queries,answers,cost,cost_low,cost_high,beyond,beyond_low,beyond_high,worth,worth_low,worth_high,largest_k
+all,logged queries,1,5993,16.0781,85.544,56.285,141.19,69.465,47.41,110.34,,,,2000
+all,logged queries,2,5993,16.0781,84.646,55.223,139.81,68.568,46.427,108.94,,,,2000
+all,logged queries,3,5993,16.0781,84.29,54.428,139.2,68.212,46.086,108.89,,,,2000
+all,logged queries,5,5993,16.0781,83.205,54.015,138.2,67.127,45.33,107.23,,,,2000
+all,logged queries,10,5993,16.0781,82.0,52.61,136.77,65.922,43.689,105.35,,,,2000
+all,logged queries,20,5993,16.0781,79.794,50.265,133.62,63.716,42.064,102.53,,,,2000
+all,logged queries,30,5993,16.0781,79.759,50.383,133.57,63.681,41.784,102.69,,,,2000
+all,logged queries,50,5993,16.0781,75.041,48.002,125.78,58.963,38.985,93.877,,,,2000
+all,logged queries,100,5993,16.0781,69.772,44.485,115.66,53.694,36.046,85.093,,,,2000
+all,logged queries,200,5993,16.0781,65.416,41.914,107.51,49.338,32.94,77.729,,,,2000
+all,logged queries,300,5993,16.0781,58.536,38.086,95.893,42.458,28.934,65.549,,,,2000
+all,logged queries,500,5993,16.0781,52.92,34.963,83.521,36.842,25.96,54.255,,,,2000
+all,logged queries,1000,5993,16.0781,46.009,29.758,73.668,29.931,20.833,43.595,,,,2000
+all,logged queries,2000,5993,16.0781,45.14,29.082,73.335,29.062,20.267,42.889,,,,2000
+all,best recipe,fixed volume [0.01],5993,16.0781,72.266,42.624,128.84,56.188,34.068,96.922,72.03,36.19,234.0,2000
+all,"best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.4],5993,16.0781,72.569,42.948,128.71,56.491,34.111,96.914,69.22,35.64,231.7,2000
+all,best general order,hilbert ra+dec+run ,5993,16.0781,74.041,44.096,129.69,57.963,35.333,99.226,57.03,32.31,200.0,2000
+all,attribute sets of the sample queries,samples 0.01,5993,16.0781,214.46,170.95,279.05,198.38,157.15,260.1,0.5,0.5,0.5,2000
+all,Hilbert curve, ,5993,16.0781,86.191,56.917,141.81,70.113,48.132,110.82,0.5,0.5,0.5,2000
+all,k-d tree, ,5993,16.0781,78.023,48.345,134.67,61.945,39.764,102.96,36.2,12.71,81.8,2000
+box in the log,logged queries,1,158,559.4305,2249.8,1931.0,2432.7,1690.3,1453.5,1919.1,,,,2000
+box in the log,logged queries,2,158,559.4305,2218.8,1899.6,2413.2,1659.4,1420.5,1878.5,,,,2000
+box in the log,logged queries,3,158,559.4305,2215.3,1891.0,2409.8,1655.8,1419.4,1878.5,,,,2000
+box in the log,logged queries,5,158,559.4305,2151.8,1822.6,2368.8,1592.3,1354.5,1810.8,,,,2000
+box in the log,logged queries,10,158,559.4305,2101.6,1772.9,2329.7,1542.2,1300.9,1763.1,,,,2000
+box in the log,logged queries,20,158,559.4305,2062.0,1744.1,2290.3,1502.6,1278.3,1712.0,,,,2000
+box in the log,logged queries,30,158,559.4305,2072.6,1749.6,2293.6,1513.1,1279.0,1726.3,,,,2000
+box in the log,logged queries,50,158,559.4305,1837.0,1517.1,2079.3,1277.6,1059.1,1482.4,,,,2000
+box in the log,logged queries,100,158,559.4305,1649.4,1346.4,1906.4,1090.0,887.3,1295.8,,,,2000
+box in the log,logged queries,200,158,559.4305,1513.1,1214.0,1779.5,953.63,746.13,1169.4,,,,2000
+box in the log,logged queries,300,158,559.4305,1297.3,1007.7,1541.0,737.86,579.6,908.59,,,,2000
+box in the log,logged queries,500,158,559.4305,1065.9,833.68,1291.7,506.52,381.36,648.42,,,,2000
+box in the log,logged queries,1000,158,559.4305,936.93,729.47,1116.9,377.5,309.62,447.12,,,,2000
+box in the log,logged queries,2000,158,559.4305,979.69,768.44,1161.4,420.26,337.9,500.34,,,,2000
+box in the log,best recipe,fixed volume [0.01],158,559.4305,2248.4,1928.6,2431.8,1689.0,1451.6,1918.1,1.031,0.5,2.073,2000
+box in the log,"best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.2],158,559.4305,2248.4,1928.6,2431.7,1689.0,1451.3,1918.1,1.031,1.001,2.071,2000
+box in the log,best general order,hilbert ra+dec+run+field+camcol+r ,158,559.4305,2172.3,1845.3,2362.2,1612.9,1384.3,1816.0,4.238,2.663,10.52,2000
+box in the log,attribute sets of the sample queries,samples 1e-06,158,559.4305,712.08,560.45,855.94,152.65,111.34,209.83,4000.0,4000.0,4000.0,2000
+box in the log,Hilbert curve, ,158,559.4305,2249.9,1931.0,2432.7,1690.4,1453.6,1919.1,0.5,0.5,1.025,2000
+box in the log,k-d tree, ,158,559.4305,2249.1,1929.8,2432.4,1689.7,1452.5,1918.8,1.015,0.5,2.03,2000
+every recipe,windows anywhere [0.02],[0.02],5993,16.0781,87.5856,,,,,,0.5,,,2000
+every recipe,Gaussian clusters [0.2],[0.2],5993,16.0781,77.1982,,,,,,39.59,,,2000
+every recipe,windows on records [0.01],[0.01],5993,16.0781,84.5205,,,,,,2.307,,,2000
+every recipe,records as corners [0.5],[0.5],5993,16.0781,76.4972,,,,,,42.71,,,2000
+every recipe,records as corners [0.01],[0.01],5993,16.0781,85.668,,,,,,0.5,,,2000
+every recipe,"log-uniform sides [-2, 0]","[-2, 0]",5993,16.0781,72.7384,,,,,,67.69,,,2000
+every recipe,windows on records [0.1],[0.1],5993,16.0781,74.8818,,,,,,51.06,,,2000
+every recipe,random pairs ['values'],['values'],5993,16.0781,78.9954,,,,,,32.59,,,2000
+every recipe,nine tenths on records [0.01],[0.01],5993,16.0781,90.5095,,,,,,0.5,,,2000
+every recipe,windows on records [0.0001],[0.0001],5993,16.0781,83.132,,,,,,5.215,,,2000
+every recipe,Gaussian clusters [0.05],[0.05],5993,16.0781,82.9509,,,,,,5.787,,,2000
+every recipe,fixed volume [0.01],[0.01],5993,16.0781,72.2659,,,,,,72.03,,,2000
+every recipe,"log-uniform sides [-4, 0]","[-4, 0]",5993,16.0781,75.3692,,,,,,48.25,,,2000
+every recipe,windows on records [0.001],[0.001],5993,16.0781,98.3169,,,,,,0.5,,,2000
+every recipe,nine tenths on records [0.05],[0.05],5993,16.0781,78.7796,,,,,,33.36,,,2000
+every recipe,fixed share of records [1e-05],[1e-05],5993,16.0781,91.3854,,,,,,0.5,,,2000
+every recipe,windows on records [0.03],[0.03],5993,16.0781,78.2877,,,,,,35.18,,,2000
+every recipe,windows anywhere [0.2],[0.2],5993,16.0781,76.1437,,,,,,44.37,,,2000
+every recipe,fixed share of records [0.01],[0.01],5993,16.0781,79.9887,,,,,,18.81,,,2000
+every recipe,fixed volume [1e-06],[1e-06],5993,16.0781,77.6927,,,,,,37.52,,,2000
+every recipe,nine tenths on records [0.2],[0.2],5993,16.0781,74.6741,,,,,,52.47,,,2000
+every recipe,Gaussian clusters [0.01],[0.01],5993,16.0781,86.3557,,,,,,0.5,,,2000
+every recipe,fixed share of records [0.001],[0.001],5993,16.0781,79.698,,,,,,30.2,,,2000
+every recipe,fixed volume [0.0001],[0.0001],5993,16.0781,74.3283,,,,,,54.92,,,2000
+every recipe,fixed share of records [0.0001],[0.0001],5993,16.0781,85.1287,,,,,,1.378,,,2000
+every recipe,fixed share of records [1e-06],[1e-06],5993,16.0781,94.5125,,,,,,0.5,,,2000
+every recipe,"log-uniform sides [-4, -2]","[-4, -2]",5993,16.0781,90.8467,,,,,,0.5,,,2000
+every recipe,windows anywhere [0.1],[0.1],5993,16.0781,80.1994,,,,,,17.61,,,2000
+every recipe,random pairs ['records'],['records'],5993,16.0781,79.9125,,,,,,19.27,,,2000
+every recipe,fixed volume [1e-08],[1e-08],5993,16.0781,82.3458,,,,,,8.195,,,2000
+every recipe,windows anywhere [0.05],[0.05],5993,16.0781,82.2393,,,,,,8.713,,,2000
+every recipe,records as corners [0.05],[0.05],5993,16.0781,78.5872,,,,,,34.06,,,2000
+every recipe,"log-uniform sides [-3, -1]","[-3, -1]",5993,16.0781,79.8209,,,,,,19.83,,,2000
+every recipe,windows anywhere [0.4],[0.4],5993,16.0781,73.4032,,,,,,62.02,,,2000
+every recipe,records as corners [0.2],[0.2],5993,16.0781,75.1063,,,,,,49.65,,,2000
+every order,hilbert run,,5993,16.0781,131.448,,,,,,0.5,,,2000
+every order,hilbert ra+dec+run,,5993,16.0781,74.0414,,,,,,57.03,,,2000
+every order,hilbert run+field,,5993,16.0781,866.913,,,,,,0.5,,,2000
+every order,hilbert ra+dec+field,,5993,16.0781,80.6198,,,,,,15.43,,,2000
+every order,hilbert ra+dec+run+field,,5993,16.0781,86.191,,,,,,0.5,,,2000
+every order,hilbert ra+dec+run+field+camcol,,5993,16.0781,116.384,,,,,,0.5,,,2000
+every order,hilbert ra+dec+run+field+camcol+r,,5993,16.0781,178.533,,,,,,0.5,,,2000
+every order,sort ra+dec > run > field,,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,sort ra+dec > field > run,,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,sort run > ra+dec > field,,5993,16.0781,131.823,,,,,,0.5,,,2000
+every order,sort run > field > ra+dec,,5993,16.0781,122.317,,,,,,0.5,,,2000
+every order,sort field > ra+dec > run,,5993,16.0781,955.481,,,,,,0.5,,,2000
+every order,sort field > run > ra+dec,,5993,16.0781,1832.81,,,,,,0.5,,,2000
+every order,"weave 0 ra+dec, 0 run, 3 field",,5993,16.0781,145.093,,,,,,0.5,,,2000
+every order,"weave 0 ra+dec, 0 run, 6 field",,5993,16.0781,429.117,,,,,,0.5,,,2000
+every order,"weave 0 ra+dec, 3 run, 0 field",,5993,16.0781,94.8384,,,,,,0.5,,,2000
+every order,"weave 0 ra+dec, 3 run, 3 field",,5993,16.0781,196.695,,,,,,0.5,,,2000
+every order,"weave 0 ra+dec, 3 run, 6 field",,5993,16.0781,791.081,,,,,,0.5,,,2000
+every order,"weave 0 ra+dec, 6 run, 0 field",,5993,16.0781,118.442,,,,,,0.5,,,2000
+every order,"weave 0 ra+dec, 6 run, 3 field",,5993,16.0781,281.553,,,,,,0.5,,,2000
+every order,"weave 0 ra+dec, 6 run, 6 field",,5993,16.0781,665.533,,,,,,0.5,,,2000
+every order,"weave 3 ra+dec, 0 run, 0 field",,5993,16.0781,77.3321,,,,,,39.02,,,2000
+every order,"weave 3 ra+dec, 0 run, 3 field",,5993,16.0781,83.2354,,,,,,4.929,,,2000
+every order,"weave 3 ra+dec, 0 run, 6 field",,5993,16.0781,92.5574,,,,,,0.5,,,2000
+every order,"weave 3 ra+dec, 3 run, 0 field",,5993,16.0781,76.4046,,,,,,43.14,,,2000
+every order,"weave 3 ra+dec, 3 run, 3 field",,5993,16.0781,80.7787,,,,,,14.68,,,2000
+every order,"weave 3 ra+dec, 3 run, 6 field",,5993,16.0781,83.6189,,,,,,4.115,,,2000
+every order,"weave 3 ra+dec, 6 run, 0 field",,5993,16.0781,76.7476,,,,,,41.57,,,2000
+every order,"weave 3 ra+dec, 6 run, 3 field",,5993,16.0781,78.1228,,,,,,35.82,,,2000
+every order,"weave 3 ra+dec, 6 run, 6 field",,5993,16.0781,77.9456,,,,,,36.51,,,2000
+every order,"weave 6 ra+dec, 0 run, 0 field",,5993,16.0781,81.6281,,,,,,11.24,,,2000
+every order,"weave 6 ra+dec, 0 run, 3 field",,5993,16.0781,81.5202,,,,,,11.63,,,2000
+every order,"weave 6 ra+dec, 0 run, 6 field",,5993,16.0781,81.3321,,,,,,12.33,,,2000
+every order,"weave 6 ra+dec, 3 run, 0 field",,5993,16.0781,81.2115,,,,,,12.81,,,2000
+every order,"weave 6 ra+dec, 3 run, 3 field",,5993,16.0781,81.0179,,,,,,13.61,,,2000
+every order,"weave 6 ra+dec, 3 run, 6 field",,5993,16.0781,81.0316,,,,,,13.56,,,2000
+every order,"weave 6 ra+dec, 6 run, 0 field",,5993,16.0781,81.1187,,,,,,13.19,,,2000
+every order,"weave 6 ra+dec, 6 run, 3 field",,5993,16.0781,81.0762,,,,,,13.37,,,2000
+every order,"weave 6 ra+dec, 6 run, 6 field",,5993,16.0781,81.0925,,,,,,13.3,,,2000
+every order,"weave 9 ra+dec, 0 run, 0 field",,5993,16.0781,81.8115,,,,,,10.61,,,2000
+every order,"weave 9 ra+dec, 0 run, 3 field",,5993,16.0781,81.8119,,,,,,10.61,,,2000
+every order,"weave 9 ra+dec, 0 run, 6 field",,5993,16.0781,81.8117,,,,,,10.61,,,2000
+every order,"weave 9 ra+dec, 3 run, 0 field",,5993,16.0781,81.807,,,,,,10.62,,,2000
+every order,"weave 9 ra+dec, 3 run, 3 field",,5993,16.0781,81.8099,,,,,,10.61,,,2000
+every order,"weave 9 ra+dec, 3 run, 6 field",,5993,16.0781,81.8099,,,,,,10.61,,,2000
+every order,"weave 9 ra+dec, 6 run, 0 field",,5993,16.0781,81.8159,,,,,,10.59,,,2000
+every order,"weave 9 ra+dec, 6 run, 3 field",,5993,16.0781,81.8155,,,,,,10.6,,,2000
+every order,"weave 9 ra+dec, 6 run, 6 field",,5993,16.0781,81.8154,,,,,,10.6,,,2000
+every order,"weave 12 ra+dec, 0 run, 0 field",,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,"weave 12 ra+dec, 0 run, 3 field",,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,"weave 12 ra+dec, 0 run, 6 field",,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,"weave 12 ra+dec, 3 run, 0 field",,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,"weave 12 ra+dec, 3 run, 3 field",,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,"weave 12 ra+dec, 3 run, 6 field",,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,"weave 12 ra+dec, 6 run, 0 field",,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,"weave 12 ra+dec, 6 run, 3 field",,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,"weave 12 ra+dec, 6 run, 6 field",,5993,16.0781,81.8112,,,,,,10.61,,,2000
+every order,sort run only,,5993,16.0781,131.448,,,,,,0.5,,,2000
+every order,sort field only,,5993,16.0781,821.322,,,,,,0.5,,,2000
+every order,Hilbert curve,,5993,16.0781,86.191,,,,,,0.5,,,2000

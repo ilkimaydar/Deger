@@ -1,0 +1,9 @@
+same  all asked  best recipe                                here   82.37 [51.8, 502.1]   stored   82.37 [47.9, 381.3]
+same  all asked  best recipe, 1 to 4 attributes at random   here   80.39 [50.8, 495.3]   stored   80.38 [46.2, 382.5]
+same  all asked  best general order                         here   70.11 [28.0, 206.4]   stored   70.11 [26.1, 207.1]
+same  all asked  attribute sets of the sample queries       here    0.50 [0.5, 0.5]   stored    0.50 [0.5, 0.5]
+same  asked      best recipe                                here   72.04 [37.0, 231.3]   stored   72.03 [36.2, 234.0]
+same  asked      best recipe, 1 to 4 attributes at random   here   69.22 [37.2, 230.6]   stored   69.22 [35.6, 231.7]
+same  asked      best general order                         here   57.03 [32.7, 171.9]   stored   57.03 [32.3, 200.0]
+same  asked      attribute sets of the sample queries       here    0.50 [0.5, 0.5]   stored    0.50 [0.5, 0.5]
+different: 0

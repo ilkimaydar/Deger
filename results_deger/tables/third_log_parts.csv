@@ -1,0 +1,8 @@
+id,part,queries,one,top,recipe,order,recipe_worth,order_worth
+read,"all later queries, data read (the planned test)",5993,85.5,45.1,72.3,74.0,"72 [36, 234]","57 [32, 200]"
+blocks,"the same, blocks counted",5993,85.5,44.8,71.6,74.0,"77 [38, 240]","56 [32, 192]"
+runs,"the same, runs of neighboring blocks counted",5993,11.8,13.3,4.3,5.2,"above 2,000","above 2,000"
+new,"queries whose box is not in the log, data read",5835,26.9,19.8,13.3,15.2,"above 2,000","above 2,000 [1,690, above 2,000]"
+back,"queries whose box is in the log, data read (counted after the result)",158,"2,250",980,"2,248","2,172","1.03 [below 1, 2.07]","4.2 [2.66, 10.5]"
+place,"queries that limit the place and nothing else, data read",3946,20.4,13.4,5.9,2.8,"above 2,000","above 2,000"
+all,"with the two boxes that programs send at all hours, data read",7211,75.5,39.2,61.0,63.1,"82 [48, 381]","70 [26, 207]"

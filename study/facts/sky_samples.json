@@ -1,0 +1,97 @@
+{
+ "about": "examples: the two boxes that machines repeat in the probe year (December 2022 to November 2023, 34 and 24 percent of its boxes): the form of the service's radial search is filled in with 258.25, 64.05 and 3 arc minutes; a window of half an arc minute around 195, 2.5 is asked through the tool 'public' in 165 of 222 slices. sets: attributes that the statements on the service's own sample pages limit (read by worth/sky.py on 25 December 2026, one entry per statement; statements with an attribute that the table does not have are left out)",
+ "examples": [
+  {
+   "dec": [
+    2.491667,
+    2.508333
+   ],
+   "ra": [
+    194.991659,
+    195.008341
+   ]
+  },
+  {
+   "dec": [
+    64.0,
+    64.1
+   ],
+   "ra": [
+    258.135532,
+    258.364468
+   ]
+  }
+ ],
+ "sets": [
+  [
+   "ra",
+   "dec"
+  ],
+  [
+   "ra",
+   "dec"
+  ],
+  [
+   "type"
+  ],
+  [
+   "u",
+   "g"
+  ],
+  [
+   "clean"
+  ],
+  [
+   "ra",
+   "dec"
+  ],
+  [
+   "u"
+  ],
+  [
+   "i",
+   "g-r",
+   "i-z"
+  ],
+  [
+   "r"
+  ],
+  [
+   "ra",
+   "dec"
+  ],
+  [
+   "u-g",
+   "g-r",
+   "r-i",
+   "i-z"
+  ],
+  [
+   "g",
+   "u-g",
+   "g-r",
+   "r-i",
+   "i-z"
+  ],
+  [
+   "ra",
+   "dec"
+  ]
+ ],
+ "pages": [
+  "dr16/en/help/docs/realquery.aspx",
+  "dr18/SearchTools/sql",
+  "dr18/en/help/docs/realquery.aspx"
+ ],
+ "left out": [
+  [
+   "cmodel_g"
+  ],
+  [
+   "petroRad_r"
+  ],
+  [
+   "dered_r-i"
+  ]
+ ]
+}

@@ -12,15 +12,15 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Deger-demo)
 <!-- end -->
 
-**Deger** (from Turkish *değer*, worth) is for people who cluster or partition large tables, and for people who test such methods. A query reads every block (row group, micro-partition, file) that may hold an answer, so it matters which records share a block, and that depends on the queries. Where no log is at hand, somebody writes a generator. Is this any good? Deger answers in a unit that everybody understands: a workload that is worth ten leads to blocks as good as ten logged queries do. On the download requests of a public archive a thousand made-up queries were worth about ten logged ones, as long as every one of them limited all four main attributes, as the recipes of the literature do with theirs. When taxon, place and date each stood in a query with probability one half, they were worth 53 [39, 366], and 34 [28, 44] a year earlier (95 percent intervals in brackets). In all these cases we picked the best recipe afterwards, a choice that nobody has beforehand.
+**Deger** (from Turkish *değer*, worth) is for people who cluster or partition large tables, and for people who test such methods. A query reads every block (row group, micro-partition, file) that may hold an answer, so it matters which records share a block, and that depends on the queries. Where no log is at hand, somebody writes a generator. Is this any good? Deger answers in a unit that everybody understands: a workload that is worth ten leads to blocks as good as ten logged queries do. On the download requests of a public archive a thousand made-up queries were worth about ten logged ones, as long as every one of them limited all four main attributes, as the recipes of the literature do with theirs. When taxon, place and date each stood in a query with probability one half, they were worth 53 [39, 366], and 34 [28, 44] a year earlier (95 percent intervals in brackets). On a third log, queries on a survey of the sky, the same way of learning gave a higher and less certain number: 72 [36, 234]. In all these cases we picked the best recipe afterwards, a choice that nobody has beforehand.
 
-<p align="center"><img src="results_deger/figures/worth.png" width="760" alt="Left: data that a later request reads, by the number of logged requests after which the blocks were cut; it falls from 201 to 113 blocks. The best recipe whose queries all limit the same four attributes lies where ten logged requests lie, the best layout without any query at 16.5, the best recipe with made-up sets of attributes at 53. Right: if the later users are people, the best recipe is worth 10, and 53 with made-up sets; if they are made up by one recipe, the best other recipe is worth 648 to more than 1,000."></p>
+<p align="center"><img src="results_deger/figures/worth.png" width="760" alt="Left: blocks that a later request to GBIF reads, by the number of logged requests after which they were cut; it falls from 201 to 113. The best recipe whose queries all limit the same four attributes lies where ten logged requests lie, the best layout without any query at 16.5, the best recipe with made-up sets of attributes at 53. Right: what a thousand queries of the best recipe are worth, by users, with 95 percent intervals: 10.0 for those of GBIF, 53 with made-up sets, 10.8 for those of Stack Exchange and 72 for those of SkyServer, both with intervals that hold the limit of 50; if the users are made up by one recipe, the best other recipe is worth 648 to more than 1,000."></p>
 
 1. **A price for your workload.** Give the columns that queries limit, a log in the order of time, and one or more made-up workloads. Layouts are learned from each of them and from 1, 2, 3, 5, 10 and more logged queries; the later part of the log judges them all. You get the worth with a 95 percent interval.
 2. **The rivals beside it.** Nine recipes of the literature with 35 settings, each with queries that limit all columns and again with made-up sets that leave some of them open, the best general order (sorting, Hilbert and Z-curves), which needs no query at all, and, if you like, the arrangement that your table has today.
 3. **A workload to begin with if you have no log.** `recipe(table)` makes a thousand queries of the kind that did best among the recipes on that archive ([what speaks for it and what does not](#no-log-yet)).
 
-**Older work.** Cutting blocks after sample queries is the idea of the Qd-tree by Z. Yang and others, 2020 ([doi 10.1145/3318464.3389770](https://doi.org/10.1145/3318464.3389770)); we use a greedy form of it. That layouts can overfit past queries is known (Z. Li and others, 2022, [doi 10.1109/ICDE53745.2022.00014](https://doi.org/10.1109/ICDE53745.2022.00014)). Counting the worth of something in examples is known from language models (T. Le Scao and A. Rush, 2021, [doi 10.18653/v1/2021.naacl-main.208](https://doi.org/10.18653/v1/2021.naacl-main.208)). The recipes come from the works in [this table](results_deger/tables/tables.md). We put a price on them with two public logs.
+**Older work.** Cutting blocks after sample queries is the idea of the Qd-tree by Z. Yang and others, 2020 ([doi 10.1145/3318464.3389770](https://doi.org/10.1145/3318464.3389770)); we use a greedy form of it. That layouts can overfit past queries is known (Z. Li and others, 2022, [doi 10.1109/ICDE53745.2022.00014](https://doi.org/10.1109/ICDE53745.2022.00014)). Counting the worth of something in examples is known from language models (T. Le Scao and A. Rush, 2021, [doi 10.18653/v1/2021.naacl-main.208](https://doi.org/10.18653/v1/2021.naacl-main.208)). The recipes come from the works in [this table](results_deger/tables/tables.md). We put a price on them with three public logs.
 
 ## Installation and quick start
 
@@ -126,23 +126,23 @@ On the command line: `python -m deger table.csv --make made.csv`. Arrange the bl
 * **On GBIF it was worth 53 [39, 366] logged requests, a year earlier 34 [28, 44]**, with the same setting in both years. All nine recipes gained from made-up sets ([table](results_deger/tables/tables.md)), and the middle one of their 35 settings was worth 9.6 [8.2, 11.7] and 8.8 [7.8, 10.1].
 * **Leave together what belongs together.** When single attributes were drawn, so that a longitude could stand without its latitude, the best recipe came to 8.4 [6.0, 11.9] and 7.0 [5.3, 9.3], no more than without any drawing.
 * **On Stack Exchange it did not help.** It was worth less than one logged query and read two percent more than a plain Hilbert curve, which needs no query. There another recipe with made-up sets did best, a fixed share of the records: 59 [31, 158]. That saved less than one percent of the reading, so this log decides little.
-* **None of this was a question of the plan.** We counted it after the tests, on two logs, and it carries no verdict.
+* **None of this was a question of the plan.** We counted it after the tests, on two logs, and it carries no verdict. On the third log, SkyServer, made-up sets were not run. There, recipes with one to four single attributes did as well as those with all four: 69 [36, 232] against 72 [36, 234].
 
-The sets of attributes in the example filters of a manual are worth a try, too, if your service has one: see the next table.
+The sets of attributes in the example filters of a manual are worth a try, too, if your service has one: see the next table. Test them on some logged queries first, because they can do harm. On SkyServer the attribute sets of 13 sample statements led to 214 blocks for a later query, against 86.2 along a plain Hilbert curve, so a thousand queries of this kind were worth less than one logged query.
 
 ## What we measured
 
-Two public tables of ten million records in 2,441 blocks, each with the log of its users: records of species at GBIF with 7,379 random download requests of the twelve months to November 2026, reduced to boxes, and posts of Stack Overflow with 819 queries of its public query page. Layouts were learned from what came before these requests. The plan was fixed before the requests were drawn. Worth in logged queries, 95 percent interval in brackets:
+Three public tables of ten million records in 2,441 blocks, each with the log of its users: records of species at GBIF with 7,379 random download requests of the twelve months to November 2026, reduced to boxes; posts of Stack Overflow with 819 queries of its public query page; and objects of the Sloan Digital Sky Survey with 5,993 queries from random slices of the log of its public service SkyServer, of the same twelve months. Layouts were learned from what came before these requests. The plan was fixed before the requests were drawn. SkyServer was added after the other tests and for the main question alone, by [a plan of its own](study/plans/PLAN_THIRD_LOG.md), fixed before any query of its two years was read. Worth in logged queries, 95 percent interval in brackets:
 
-| blocks arranged after | GBIF, 2026 | GBIF, a year earlier | Stack Exchange |
-|---|---|---|---|
-| best of nine recipes with 35 settings, the same four attributes in every query, chosen afterwards | 10.0 [8.1, 14.7] | 9.5 [8.3, 13.4] | 10.8 [below 1, 59] |
-| the same recipes with made-up sets (taxon, place and date each in half of the queries), chosen afterwards, added after the tests | 53 [39, 366] | 34 [28, 44] | 59 [31, 158] |
-| **no query: best general order, chosen afterwards** | 16.5 [10.5, 24] | 94 [60, 142] | 4.9 [2.40, 10.9] |
-| ten example filters of the archive's manual (Stack Exchange: a filter on the kind of post) | 27 [22, 37] | 24 [19.4, 29] | 3.3 [1.57, 5.5] |
-| 100 queries written by a language model | 14.3 [12.1, 17.3] | 7.5 [6.4, 8.8] | below 1 [below 1, 1.99] |
+| blocks arranged after | GBIF, 2026 | GBIF, a year earlier | Stack Exchange | SkyServer, 2026 |
+|---|---|---|---|---|
+| best of nine recipes with 35 settings, the same four attributes in every query, chosen afterwards | 10.0 [8.1, 14.7] | 9.5 [8.3, 13.4] | 10.8 [below 1, 59] | 72 [36, 234] |
+| the same recipes with made-up sets (taxon, place and date each in half of the queries), chosen afterwards, added after the tests | 53 [39, 366] | 34 [28, 44] | 59 [31, 158] | not run |
+| **no query: best general order, chosen afterwards** | 16.5 [10.5, 24] | 94 [60, 142] | 4.9 [2.40, 10.9] | 57 [32, 200] |
+| ten example filters of the archive's manual (Stack Exchange: a filter on the kind of post; SkyServer: the attribute sets of 13 sample statements) | 27 [22, 37] | 24 [19.4, 29] | 3.3 [1.57, 5.5] | below 1 |
+| 100 queries written by a language model | 14.3 [12.1, 17.3] | 7.5 [6.4, 8.8] | below 1 [below 1, 1.99] | not run |
 
-The first line answers the main question of the plan: is the best recipe worth at most fifty logged queries? On GBIF yes, on Stack Exchange the test stayed open.
+The first line answers the main question of the plan: is the best recipe worth at most fifty logged queries? On GBIF yes. On Stack Exchange and on SkyServer fifty lies inside the interval, so both tests stayed open (SkyServer: p = 0.39).
 
 * **More of the same helps little.** 100, 1,000 and 10,000 queries of the best recipe were worth 9.5, 14.5 and 18.0 requests (GBIF, the same four attributes, one draw, and a lucky one).
 * **An old log is no worse.** A hundred requests that were eight to nine years old were worth 59 [36, 89], a thousand of them 33 [13.3, 95], and a hundred requests in a row 29 [21, 46].
@@ -159,27 +159,38 @@ These counts came after the tests of the plan and have no verdict ([what each ou
 * **Larger blocks.** With blocks of 100,000 records the best recipe was worth 15.9 [12.2, 24], the best general order 8.0 [5.5, 11.2] and the filters of the manual 11.8 [9.5, 16.0].
 * **Small answers.** On Stack Exchange, judged only by the queries that ask for at most a tenth of the table, the best recipe was worth 5.5 [below 1, 113], with made-up sets 65 [17.4, above 500], and the best general order 6.5 [below 1, 23]. The intervals are too wide to settle anything.
 
+### The third log: queries on a survey of the sky
+
+Most queries on SkyServer ask for a tiny window of the sky, and most of these windows are new. Our plan had therefore expected the answer no, with a worth above the largest sample of 2,000 logged queries. That did not come true: the test is open, and we claim nothing from it. That the number is higher than on GBIF was seen after the result and is no test. It holds for the main way of learning; with cuts and orders together the two logs give about the same ([see below](#where-it-does-not-help)).
+
+* **Two kinds of later queries, two answers.** For the 5,835 queries whose box is not in the log the best recipe is worth more than 2,000 logged ones, and so is the best general order, whose interval begins at 1,690. For the 158 others the recipe is worth about one, 1.03 [below 1, 2.07], and the order 4.2 [2.66, 10.5]. The numbers of these others were counted after the result.
+* **A few queries read most of the data.** The 158 have only 12 different boxes. 147 of them limit neither the place nor the run, the camera column or the field, and together they cause 82 percent of what is read under the best recipe.
+* **Other measures.** The test stays open if blocks are counted in place of data (77 [38, 240]), and also if two boxes stay in that programs send at all hours (82 [48, 381]). With both changes together the interval begins at 51.1, just above the limit. Counted in runs of neighboring blocks the best recipe is worth more than 2,000 logged queries.
+* **The setting matters less there.** 7 of the 35 settings read more than a plain Hilbert curve, and the middle one was worth 19.8 logged queries.
+* **For a log of this kind** a general order or wide windows made up anywhere can be the better start: for boxes that the log does not hold, both did better than every sample of up to 2,000 logged queries. The sample pays off for the broad queries that come back.
+
 All tables, with the tests of the plan: [`results_deger/tables/tables.md`](results_deger/tables/tables.md).
 
 ## Where it does not help
 
-* **One log carries the main number.** On the second log the five layouts of the table above lie within one percent of each other, because its queries read a third of the table in any case. The interval of the best recipe reaches from less than one to 59 there, so the test stayed open. Your table may give another number: that is why this is a tool.
+* **One log carries the main number.** On the two others the test stayed open. On Stack Exchange the five layouts of the table above lie within one percent of each other, because its queries read a third of the table in any case; the interval of the best recipe reaches from less than one to 59. On SkyServer it reaches from 36 to 234. Where the log does not hold the box of a later query, the best recipe beat every sample of up to 2,000 logged queries there; for a few broad queries that come back it was worth about one, and these read most of the data. Your table may give another number: that is why this is a tool.
 * **You need some logged queries to judge.** At least 40 later ones and 4 earlier ones; with fewer than some hundred the intervals are wide.
 * **Without a log it prices nothing.** It gives you [a workload to begin with](#no-log-yet); whether that fits your users shows only when they ask.
 * **Only ranges count:** from, to, and equality on numbers and dates. Joins, text search and lists of values are out, or become the smallest range around them.
 * **Blocks are counted, not seconds.** On two public object stores the worths in seconds came close (8.9 and 9.1 for the best recipe on GBIF); on your system measure again.
-* **The way of learning matters.** Another way (cuts and orders together) gave 39 [17, 155] and 6.1 [2.0, 9.5] for the best recipe with the same four attributes on GBIF in the two years. With made-up sets we tried only the main way.
+* **The way of learning matters.** Another way (cuts and orders together) gave 39 [16.7, 155] and 6.1 [1.96, 9.5] for the best recipe with the same four attributes on GBIF in the two years, and 37 [6.6, 121] on SkyServer, where the main way gave 72 [36, 234]. With general orders alone the best recipe was worth 200 [30, 200] on SkyServer: every sample of 200 or more logged queries led to the very order that it led to. The two other ways were counted there after the result, because its plan asks for the main way alone. With made-up sets we tried only the main way.
 
 ## Notebooks for Google Colab
 
-[`Deger_Quickstart.ipynb`](Deger_Quickstart.ipynb) prices three workloads on an invented shop, one of them the workload to begin with, and draws the curve, in a minute. [`Deger_Benchmarks.ipynb`](Deger_Benchmarks.ipynb) counts 1,320 prices and points of our experiments and the 156 lines that were added after the tests again from the stored sums, one line each, PASS or FAIL, and repeats all intervals; with `MODE = "FULL"` it downloads the table and learns the layouts of the main run again. No sign-in to any service is needed.
+[`Deger_Quickstart.ipynb`](Deger_Quickstart.ipynb) prices three workloads on an invented shop, one of them the workload to begin with, and draws the curve, in a minute. [`Deger_Benchmarks.ipynb`](Deger_Benchmarks.ipynb) counts 1,320 prices and points of our experiments, the 156 lines that were added after the tests and the 453 lines of the third log again from the stored sums, one line each, PASS or FAIL, and repeats all intervals; with `MODE = "FULL"` it downloads the table and learns the layouts of the main run again. No sign-in to any service is needed.
 
 ## Repeating the experiments
 
 | part | machine | time |
 |---|---|---|
 | package, verification, tables, figure | any computer with Python | two minutes |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors, 51 GB of memory (13 GB are enough) | between six and seven hours together |
+| all runs on GBIF and Stack Exchange | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors, 51 GB of memory (13 GB are enough) | between six and seven hours together |
+| the third log | the same (18 GB at the peak) | 9 hours, nearly all of them spent waiting for the server of the survey |
 
 ```bash
 git clone https://github.com/ilkimaydar/Deger && cd Deger
@@ -216,9 +227,15 @@ Open an issue at https://github.com/ilkimaydar/Deger/issues with the command, it
 ```
 <!-- end -->
 
-## Licence
+## Data and licences
 
-Programs: [MIT](LICENSE). Texts, plans, figure and results: [CC BY 4.0](LICENSE-TEXTS.md). The requests in `study/facts` are boxes and weeks without request numbers, made from public answers of GBIF; no name was ever stored. See [`THIRD_PARTY.md`](THIRD_PARTY.md).
+Programs: [MIT](LICENSE). Texts, plans, figure and results: [CC BY 4.0](LICENSE-TEXTS.md). The requests in `study/facts` are boxes and weeks without request numbers, made from public answers of GBIF; no name was ever stored. The queries of SkyServer are boxes alone, without time, tool or text, made from its public log; addresses and persons were never asked for. See [`THIRD_PARTY.md`](THIRD_PARTY.md).
+
+**The sky survey.** The objects are a random sample of the photometric catalog of the Sloan Digital Sky Survey (H. Aihara and others, 2011, [doi 10.1088/0067-0049/193/2/29](https://doi.org/10.1088/0067-0049/193/2/29)); its server and the log are described by V. Singh and others, 2007 ([arXiv cs/0701173](https://doi.org/10.48550/arXiv.cs/0701173)). The catalog comes from the third phase of the survey, the server from the fifth. Whoever uses these data is asked to print this acknowledgment:
+
+> Funding for SDSS-III has been provided by the Alfred P. Sloan Foundation, the Participating Institutions, the National Science Foundation, and the U.S. Department of Energy Office of Science. The SDSS-III web site is http://www.sdss3.org/. SDSS-III is managed by the Astrophysical Research Consortium for the Participating Institutions of the SDSS-III Collaboration including the University of Arizona, the Brazilian Participation Group, Brookhaven National Laboratory, Carnegie Mellon University, University of Florida, the French Participation Group, the German Participation Group, Harvard University, the Instituto de Astrofisica de Canarias, the Michigan State/Notre Dame/JINA Participation Group, Johns Hopkins University, Lawrence Berkeley National Laboratory, Max Planck Institute for Astrophysics, Max Planck Institute for Extraterrestrial Physics, New Mexico State University, New York University, Ohio State University, Pennsylvania State University, University of Portsmouth, Princeton University, the Spanish Participation Group, University of Tokyo, University of Utah, Vanderbilt University, University of Virginia, University of Washington, and Yale University.
+
+> Funding for the Sloan Digital Sky Survey V has been provided by the Alfred P. Sloan Foundation, the Heising-Simons Foundation, the National Science Foundation, and the Participating Institutions. SDSS acknowledges support and resources from the Center for High-Performance Computing at the University of Utah. SDSS telescopes are located at Apache Point Observatory, funded by the Astrophysical Research Consortium and operated by New Mexico State University, and at Las Campanas Observatory, operated by the Carnegie Institution for Science. The SDSS web site is www.sdss.org. SDSS is managed by the Astrophysical Research Consortium for the Participating Institutions of the SDSS Collaboration, including the Carnegie Institution for Science, Chilean National Time Allocation Committee (CNTAC) ratified researchers, Caltech, the Gotham Participation Group, Harvard University, Heidelberg University, The Flatiron Institute, The Johns Hopkins University, L’Ecole polytechnique fédérale de Lausanne (EPFL), Leibniz-Institut für Astrophysik Potsdam (AIP), Max-Planck-Institut für Astronomie (MPIA Heidelberg), Max-Planck-Institut für Extraterrestrische Physik (MPE), Nanjing University, National Astronomical Observatories of China (NAOC), New Mexico State University, The Ohio State University, Pennsylvania State University, Smithsonian Astrophysical Observatory, Space Telescope Science Institute (STScI), the Stellar Astrophysics Participation Group, Universidad Nacional Autónoma de México (UNAM), University of Arizona, University of Colorado Boulder, University of Illinois at Urbana-Champaign, University of Toronto, University of Utah, University of Virginia, Yale University, and Yunnan University.
 
 ## How it was made
 

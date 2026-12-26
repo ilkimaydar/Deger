@@ -1,0 +1,301 @@
+later queries,unit,source,setting,cost,cost_low,cost_high,worth,worth_low,worth_high,largest_k
+all asked,read,logged queries,1,75.486,52.259,115.0,,,,2000
+all asked,read,logged queries,2,73.161,49.698,113.61,,,,2000
+all asked,read,logged queries,3,72.176,48.945,111.66,,,,2000
+all asked,read,logged queries,5,72.999,50.079,112.23,,,,2000
+all asked,read,logged queries,10,69.064,46.776,105.43,,,,2000
+all asked,read,logged queries,20,66.471,43.139,105.22,,,,2000
+all asked,read,logged queries,30,68.283,46.745,103.26,,,,2000
+all asked,read,logged queries,50,67.468,46.011,103.41,,,,2000
+all asked,read,logged queries,100,58.484,38.689,91.112,,,,2000
+all asked,read,logged queries,200,56.348,37.535,88.623,,,,2000
+all asked,read,logged queries,300,53.346,36.05,80.963,,,,2000
+all asked,read,logged queries,500,50.295,34.55,75.778,,,,2000
+all asked,read,logged queries,1000,41.655,28.145,62.833,,,,2000
+all asked,read,logged queries,2000,39.162,26.269,58.984,,,,2000
+all asked,read,best recipe,fixed volume [0.01],60.981,37.632,100.88,82.37,47.88,381.3,2000
+all asked,read,best recipe over best general order (ratio of costs),,0.96711,0.92749,1.0026,,,,2000
+all asked,read,"best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.02],61.295,37.919,101.0,80.38,46.24,382.5,2000
+all asked,read,best general order,hilbert ra+dec+run ,63.055,39.449,103.52,70.11,26.11,207.1,2000
+all asked,read,attribute sets of the sample queries,samples 0.01,206.39,170.89,260.14,0.5,0.5,0.5,2000
+all asked,read,Hilbert curve, ,75.601,52.379,115.79,0.5,0.5,1.474,2000
+all asked,read,k-d tree, ,65.626,42.433,105.44,57.42,9.642,94.37,2000
+all asked,read,recipe: Gaussian clusters,Gaussian clusters [0.2],65.88,42.314,106.05,56.3,8.337,94.82,2000
+all asked,read,recipe: fixed share of records,fixed share of records [0.001],68.804,45.016,108.88,11.15,6.272,64.38,2000
+all asked,read,recipe: fixed volume,fixed volume [0.01],60.981,37.721,100.96,82.37,46.64,389.5,2000
+all asked,read,recipe: log-uniform sides,"log-uniform sides [-2, 0]",61.194,38.021,100.96,81.02,45.79,361.3,2000
+all asked,read,recipe: nine tenths on records,nine tenths on records [0.2],63.363,40.127,103.6,68.46,22.03,207.9,2000
+all asked,read,recipe: random pairs,random pairs ['values'],67.053,43.974,106.3,51.39,7.823,81.6,2000
+all asked,read,recipe: records as corners,records as corners [0.2],63.61,40.39,103.83,67.15,21.92,177.6,2000
+all asked,read,recipe: windows anywhere,windows anywhere [0.4],61.921,38.497,102.23,76.57,38.78,307.0,2000
+all asked,read,recipe: windows on records,windows on records [0.1],63.245,40.314,103.12,69.08,25.7,216.5,2000
+all asked,blocks,logged queries,1,75.472,52.247,114.97,,,,2000
+all asked,blocks,logged queries,2,73.155,49.685,113.59,,,,2000
+all asked,blocks,logged queries,3,72.173,48.954,111.64,,,,2000
+all asked,blocks,logged queries,5,73.001,50.053,112.23,,,,2000
+all asked,blocks,logged queries,10,69.039,46.778,105.38,,,,2000
+all asked,blocks,logged queries,20,66.446,43.116,105.21,,,,2000
+all asked,blocks,logged queries,30,68.246,46.707,103.19,,,,2000
+all asked,blocks,logged queries,50,67.404,45.956,103.35,,,,2000
+all asked,blocks,logged queries,100,58.471,38.655,91.102,,,,2000
+all asked,blocks,logged queries,200,56.22,37.443,88.43,,,,2000
+all asked,blocks,logged queries,300,53.106,35.841,80.671,,,,2000
+all asked,blocks,logged queries,500,50.072,34.378,75.466,,,,2000
+all asked,blocks,logged queries,1000,41.476,28.004,62.409,,,,2000
+all asked,blocks,logged queries,2000,39.008,26.129,58.756,,,,2000
+all asked,blocks,best recipe,fixed volume [0.01],60.431,37.281,100.26,85.84,51.13,393.5,2000
+all asked,blocks,best recipe over best general order (ratio of costs),,0.95839,0.91958,0.9938,,,,2000
+all asked,blocks,"best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.02],60.708,37.468,100.2,84.0,50.75,398.5,2000
+all asked,blocks,best general order,hilbert ra+dec+run ,63.055,39.449,103.52,69.96,25.64,200.3,2000
+all asked,blocks,attribute sets of the sample queries,samples 0.01,204.86,169.3,257.88,0.5,0.5,0.5,2000
+all asked,blocks,Hilbert curve, ,75.601,52.378,115.79,0.5,0.5,1.47,2000
+all asked,blocks,k-d tree, ,65.626,42.433,105.44,57.26,9.614,93.04,2000
+all asked,blocks,recipe: Gaussian clusters,Gaussian clusters [0.2],65.467,41.868,105.59,57.97,8.99,97.83,2000
+all asked,blocks,recipe: fixed share of records,fixed share of records [0.01],68.259,44.487,108.01,13.81,6.858,68.09,2000
+all asked,blocks,recipe: fixed volume,fixed volume [0.01],60.431,37.35,100.15,85.84,51.18,405.0,2000
+all asked,blocks,recipe: log-uniform sides,"log-uniform sides [-2, 0]",60.829,37.644,100.4,83.22,48.71,365.9,2000
+all asked,blocks,recipe: nine tenths on records,nine tenths on records [0.2],62.892,39.646,102.96,70.86,27.45,218.3,2000
+all asked,blocks,recipe: random pairs,random pairs ['values'],66.214,43.19,105.58,54.69,8.711,90.25,2000
+all asked,blocks,recipe: records as corners,records as corners [0.2],63.214,40.124,103.12,69.1,26.6,203.4,2000
+all asked,blocks,recipe: windows anywhere,windows anywhere [0.4],61.459,38.106,101.6,79.23,44.73,317.3,2000
+all asked,blocks,recipe: windows on records,windows on records [0.1],62.999,40.138,102.83,70.26,27.39,219.1,2000
+all asked,runs,logged queries,1,12.519,10.983,14.658,,,,2000
+all asked,runs,logged queries,2,11.079,9.7374,12.601,,,,2000
+all asked,runs,logged queries,3,11.333,9.776,13.065,,,,2000
+all asked,runs,logged queries,5,11.823,9.4388,14.824,,,,2000
+all asked,runs,logged queries,10,11.342,9.0024,14.249,,,,2000
+all asked,runs,logged queries,20,8.5483,6.9833,9.9844,,,,2000
+all asked,runs,logged queries,30,11.577,8.6496,15.003,,,,2000
+all asked,runs,logged queries,50,10.818,8.0614,13.693,,,,2000
+all asked,runs,logged queries,100,9.9697,7.7912,12.28,,,,2000
+all asked,runs,logged queries,200,10.034,7.51,12.576,,,,2000
+all asked,runs,logged queries,300,11.514,8.6392,14.845,,,,2000
+all asked,runs,logged queries,500,11.896,8.79,15.63,,,,2000
+all asked,runs,logged queries,1000,11.458,8.5029,15.72,,,,2000
+all asked,runs,logged queries,2000,11.604,8.5066,15.986,,,,2000
+all asked,runs,best recipe,fixed volume [0.01],4.4512,4.0156,4.9435,4000.0,4000.0,4000.0,2000
+all asked,runs,best recipe over best general order (ratio of costs),,0.90252,0.76425,1.59,,,,2000
+all asked,runs,"best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.02],4.6953,4.126,5.1285,4000.0,4000.0,4000.0,2000
+all asked,runs,best general order,"weave 3 ra+dec, 0 run, 6 field ",4.9319,2.7721,5.8354,4000.0,4000.0,4000.0,2000
+all asked,runs,attribute sets of the sample queries,samples 0.001,73.996,65.685,81.295,0.5,0.5,0.5,2000
+all asked,runs,Hilbert curve, ,12.39,11.163,13.702,1.084,0.5,4000.0,2000
+all asked,runs,k-d tree, ,7.2703,6.6226,7.9691,4000.0,4000.0,4000.0,2000
+all asked,runs,recipe: Gaussian clusters,Gaussian clusters [0.2],7.0557,5.5784,8.7011,4000.0,4000.0,4000.0,2000
+all asked,runs,recipe: fixed share of records,fixed share of records [0.001],9.0669,8.1184,10.047,4000.0,18.41,4000.0,2000
+all asked,runs,recipe: fixed volume,fixed volume [0.01],4.4512,4.0097,5.0107,4000.0,4000.0,4000.0,2000
+all asked,runs,recipe: log-uniform sides,"log-uniform sides [-2, 0]",4.6381,4.2312,5.1318,4000.0,4000.0,4000.0,2000
+all asked,runs,recipe: nine tenths on records,nine tenths on records [0.2],5.6749,5.0793,6.3604,4000.0,4000.0,4000.0,2000
+all asked,runs,recipe: random pairs,random pairs ['values'],8.5865,7.329,9.6795,4000.0,16.87,4000.0,2000
+all asked,runs,recipe: records as corners,records as corners [0.2],5.8616,5.359,6.3704,4000.0,4000.0,4000.0,2000
+all asked,runs,recipe: windows anywhere,windows anywhere [0.4],5.1409,4.454,5.8988,4000.0,4000.0,4000.0,2000
+all asked,runs,recipe: windows on records,windows on records [0.1],5.6017,5.0449,6.1055,4000.0,4000.0,4000.0,2000
+all asked,"read, box not logged",logged queries,1,28.022,21.364,40.177,,,,2000
+all asked,"read, box not logged",logged queries,2,26.059,19.236,38.449,,,,2000
+all asked,"read, box not logged",logged queries,3,26.363,19.66,38.829,,,,2000
+all asked,"read, box not logged",logged queries,5,27.808,20.252,40.083,,,,2000
+all asked,"read, box not logged",logged queries,10,28.203,20.236,40.838,,,,2000
+all asked,"read, box not logged",logged queries,20,23.195,15.719,36.109,,,,2000
+all asked,"read, box not logged",logged queries,30,29.768,20.533,43.566,,,,2000
+all asked,"read, box not logged",logged queries,50,28.983,20.002,41.71,,,,2000
+all asked,"read, box not logged",logged queries,100,26.673,18.739,38.413,,,,2000
+all asked,"read, box not logged",logged queries,200,26.485,17.956,38.653,,,,2000
+all asked,"read, box not logged",logged queries,300,27.672,19.259,38.844,,,,2000
+all asked,"read, box not logged",logged queries,500,27.63,18.838,39.056,,,,2000
+all asked,"read, box not logged",logged queries,1000,22.517,15.442,32.494,,,,2000
+all asked,"read, box not logged",logged queries,2000,20.693,14.117,30.602,,,,2000
+all asked,"read, box not logged",best recipe,fixed volume [0.01],13.34,7.2108,25.128,4000.0,4000.0,4000.0,2000
+all asked,"read, box not logged",best recipe over best general order (ratio of costs),,0.88017,0.73301,1.0028,,,,2000
+all asked,"read, box not logged","best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.4],13.647,7.4838,25.155,4000.0,4000.0,4000.0,2000
+all asked,"read, box not logged",best general order,hilbert ra+dec+run ,15.156,7.9602,27.466,4000.0,4000.0,4000.0,2000
+all asked,"read, box not logged",attribute sets of the sample queries,samples 0.01,200.56,157.61,265.38,0.5,0.5,0.5,2000
+all asked,"read, box not logged",Hilbert curve, ,27.603,21.38,39.396,1.421,0.5,1846.0,2000
+all asked,"read, box not logged",k-d tree, ,19.234,12.877,31.027,4000.0,625.0,4000.0,2000
+all asked,"read, box not logged",recipe: Gaussian clusters,Gaussian clusters [0.2],18.393,11.681,30.765,4000.0,690.2,4000.0,2000
+all asked,"read, box not logged",recipe: fixed share of records,fixed share of records [0.001],20.947,14.421,32.775,1816.0,390.0,4000.0,2000
+all asked,"read, box not logged",recipe: fixed volume,fixed volume [0.01],13.34,7.241,25.067,4000.0,4000.0,4000.0,2000
+all asked,"read, box not logged",recipe: log-uniform sides,"log-uniform sides [-2, 0]",13.822,7.7815,25.511,4000.0,4000.0,4000.0,2000
+all asked,"read, box not logged",recipe: nine tenths on records,nine tenths on records [0.2],15.806,9.783,27.524,4000.0,1140.0,4000.0,2000
+all asked,"read, box not logged",recipe: random pairs,random pairs ['values'],20.235,14.134,31.692,4000.0,314.6,4000.0,2000
+all asked,"read, box not logged",recipe: records as corners,records as corners [0.2],16.244,10.089,27.919,4000.0,1051.0,4000.0,2000
+all asked,"read, box not logged",recipe: windows anywhere,windows anywhere [0.4],14.503,8.2562,26.253,4000.0,4000.0,4000.0,2000
+all asked,"read, box not logged",recipe: windows on records,windows on records [0.1],16.012,10.066,27.432,4000.0,1074.0,4000.0,2000
+all asked,"read, place only",logged queries,1,21.424,19.163,24.768,,,,2000
+all asked,"read, place only",logged queries,2,18.519,16.601,20.679,,,,2000
+all asked,"read, place only",logged queries,3,18.885,16.604,21.817,,,,2000
+all asked,"read, place only",logged queries,5,20.563,15.696,27.188,,,,2000
+all asked,"read, place only",logged queries,10,18.792,14.055,25.589,,,,2000
+all asked,"read, place only",logged queries,20,12.854,10.502,15.656,,,,2000
+all asked,"read, place only",logged queries,30,18.182,12.609,25.758,,,,2000
+all asked,"read, place only",logged queries,50,16.987,11.825,23.508,,,,2000
+all asked,"read, place only",logged queries,100,14.792,10.79,19.522,,,,2000
+all asked,"read, place only",logged queries,200,14.431,10.112,19.231,,,,2000
+all asked,"read, place only",logged queries,300,15.894,11.2,21.834,,,,2000
+all asked,"read, place only",logged queries,500,16.466,11.427,22.756,,,,2000
+all asked,"read, place only",logged queries,1000,12.233,8.9529,15.764,,,,2000
+all asked,"read, place only",logged queries,2000,11.255,8.2506,14.257,,,,2000
+all asked,"read, place only",best recipe,fixed volume [0.01],5.7655,4.9969,6.6044,4000.0,4000.0,4000.0,2000
+all asked,"read, place only",best recipe over best general order (ratio of costs),,2.005,1.7545,2.249,,,,2000
+all asked,"read, place only","best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.2],6.0394,4.9685,6.6425,4000.0,4000.0,4000.0,2000
+all asked,"read, place only",best general order,sort ra+dec > run > field ,2.8756,2.7074,3.0334,4000.0,4000.0,4000.0,2000
+all asked,"read, place only",attribute sets of the sample queries,samples 0.01,171.07,163.09,178.19,0.5,0.5,0.5,2000
+all asked,"read, place only",Hilbert curve, ,21.751,20.691,23.095,0.5,0.5,6.049,2000
+all asked,"read, place only",k-d tree, ,9.8116,8.9713,10.81,4000.0,862.5,4000.0,2000
+all asked,"read, place only",recipe: Gaussian clusters,Gaussian clusters [0.2],10.569,7.7288,13.593,4000.0,504.1,4000.0,2000
+all asked,"read, place only",recipe: fixed share of records,fixed share of records [0.001],14.294,12.203,16.116,636.6,17.8,1845.0,2000
+all asked,"read, place only",recipe: fixed volume,fixed volume [0.01],5.7655,5.1072,6.7247,4000.0,4000.0,4000.0,2000
+all asked,"read, place only",recipe: log-uniform sides,"log-uniform sides [-2, 0]",5.89,5.0553,6.8314,4000.0,4000.0,4000.0,2000
+all asked,"read, place only",recipe: nine tenths on records,nine tenths on records [0.2],8.4332,7.505,9.7172,4000.0,4000.0,4000.0,2000
+all asked,"read, place only",recipe: random pairs,random pairs ['values'],12.283,10.967,13.531,989.1,37.71,4000.0,2000
+all asked,"read, place only",recipe: records as corners,records as corners [0.2],8.4192,7.3504,9.6713,4000.0,4000.0,4000.0,2000
+all asked,"read, place only",recipe: windows anywhere,windows anywhere [0.4],6.5761,5.4959,7.7817,4000.0,4000.0,4000.0,2000
+all asked,"read, place only",recipe: windows on records,windows on records [0.1],8.3964,7.5267,9.385,4000.0,1916.0,4000.0,2000
+asked,read,logged queries,1,85.544,56.285,141.19,,,,2000
+asked,read,logged queries,2,84.646,55.223,139.81,,,,2000
+asked,read,logged queries,3,84.29,54.428,139.2,,,,2000
+asked,read,logged queries,5,83.205,54.015,138.2,,,,2000
+asked,read,logged queries,10,82.0,52.61,136.77,,,,2000
+asked,read,logged queries,20,79.794,50.265,133.62,,,,2000
+asked,read,logged queries,30,79.759,50.383,133.57,,,,2000
+asked,read,logged queries,50,75.041,48.002,125.78,,,,2000
+asked,read,logged queries,100,69.772,44.485,115.66,,,,2000
+asked,read,logged queries,200,65.416,41.914,107.51,,,,2000
+asked,read,logged queries,300,58.536,38.086,95.893,,,,2000
+asked,read,logged queries,500,52.92,34.963,83.521,,,,2000
+asked,read,logged queries,1000,46.009,29.758,73.668,,,,2000
+asked,read,logged queries,2000,45.14,29.082,73.335,,,,2000
+asked,read,best recipe,fixed volume [0.01],72.266,42.624,128.84,72.03,36.19,234.0,2000
+asked,read,best recipe over best general order (ratio of costs),,0.97602,0.93729,1.0005,,,,2000
+asked,read,"best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.4],72.569,42.948,128.71,69.22,35.64,231.7,2000
+asked,read,best general order,hilbert ra+dec+run ,74.041,44.096,129.69,57.03,32.31,200.0,2000
+asked,read,attribute sets of the sample queries,samples 0.01,214.46,170.95,279.05,0.5,0.5,0.5,2000
+asked,read,Hilbert curve, ,86.191,56.917,141.81,0.5,0.5,0.5,2000
+asked,read,k-d tree, ,78.023,48.345,134.67,36.2,12.71,81.8,2000
+asked,read,recipe: Gaussian clusters,Gaussian clusters [0.2],77.198,47.652,133.53,39.59,13.76,97.83,2000
+asked,read,recipe: fixed share of records,fixed share of records [0.001],79.698,49.499,135.85,30.2,7.479,59.87,2000
+asked,read,recipe: fixed volume,fixed volume [0.01],72.266,42.814,128.8,72.03,36.21,234.0,2000
+asked,read,recipe: log-uniform sides,"log-uniform sides [-2, 0]",72.738,43.376,129.11,67.69,35.1,224.8,2000
+asked,read,recipe: nine tenths on records,nine tenths on records [0.2],74.674,45.166,130.88,52.47,30.36,191.4,2000
+asked,read,recipe: random pairs,random pairs ['values'],78.995,49.501,135.19,32.59,8.23,74.56,2000
+asked,read,recipe: records as corners,records as corners [0.2],75.106,45.423,131.48,49.65,28.37,165.9,2000
+asked,read,recipe: windows anywhere,windows anywhere [0.4],73.403,43.787,129.5,62.02,33.76,213.3,2000
+asked,read,recipe: windows on records,windows on records [0.1],74.882,45.762,130.97,51.06,28.47,187.9,2000
+asked,blocks,logged queries,1,85.534,56.278,141.16,,,,2000
+asked,blocks,logged queries,2,84.63,55.217,139.79,,,,2000
+asked,blocks,logged queries,3,84.261,54.407,139.15,,,,2000
+asked,blocks,logged queries,5,83.19,54.008,138.16,,,,2000
+asked,blocks,logged queries,10,81.973,52.594,136.71,,,,2000
+asked,blocks,logged queries,20,79.739,50.201,133.58,,,,2000
+asked,blocks,logged queries,30,79.729,50.352,133.54,,,,2000
+asked,blocks,logged queries,50,74.962,47.939,125.7,,,,2000
+asked,blocks,logged queries,100,69.638,44.389,115.41,,,,2000
+asked,blocks,logged queries,200,65.22,41.74,107.4,,,,2000
+asked,blocks,logged queries,300,58.308,37.874,95.579,,,,2000
+asked,blocks,logged queries,500,52.605,34.74,83.208,,,,2000
+asked,blocks,logged queries,1000,45.738,29.541,73.278,,,,2000
+asked,blocks,logged queries,2000,44.834,28.876,72.881,,,,2000
+asked,blocks,best recipe,fixed volume [0.01],71.62,42.286,127.68,77.25,38.13,239.7,2000
+asked,blocks,best recipe over best general order (ratio of costs),,0.9673,0.92905,0.99184,,,,2000
+asked,blocks,"best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.4],71.953,42.523,127.45,73.98,37.79,236.9,2000
+asked,blocks,best general order,hilbert ra+dec+run ,74.041,44.096,129.69,56.37,32.26,192.4,2000
+asked,blocks,attribute sets of the sample queries,samples 0.01,212.63,169.63,276.91,0.5,0.5,0.5,2000
+asked,blocks,Hilbert curve, ,86.191,56.917,141.81,0.5,0.5,0.5,2000
+asked,blocks,k-d tree, ,78.023,48.345,134.67,36.02,12.46,79.7,2000
+asked,blocks,recipe: Gaussian clusters,Gaussian clusters [0.2],76.698,47.087,132.99,41.51,16.14,103.6,2000
+asked,blocks,recipe: fixed share of records,fixed share of records [0.001],79.083,49.085,134.84,32.15,8.97,67.44,2000
+asked,blocks,recipe: fixed volume,fixed volume [0.01],71.62,42.437,127.49,77.25,38.04,240.0,2000
+asked,blocks,recipe: log-uniform sides,"log-uniform sides [-2, 0]",72.353,43.054,128.74,70.23,36.11,227.1,2000
+asked,blocks,recipe: nine tenths on records,nine tenths on records [0.2],74.09,44.637,130.66,56.01,31.91,202.4,2000
+asked,blocks,recipe: random pairs,random pairs ['values'],78.028,48.797,133.87,36.0,10.61,88.36,2000
+asked,blocks,recipe: records as corners,records as corners [0.2],74.681,44.947,130.59,51.87,30.78,171.3,2000
+asked,blocks,recipe: windows anywhere,windows anywhere [0.4],72.815,43.407,128.8,66.13,35.26,217.2,2000
+asked,blocks,recipe: windows on records,windows on records [0.1],74.652,45.536,130.63,52.06,30.01,185.8,2000
+asked,runs,logged queries,1,11.761,10.45,13.269,,,,2000
+asked,runs,logged queries,2,11.687,10.302,13.28,,,,2000
+asked,runs,logged queries,3,11.627,10.051,13.543,,,,2000
+asked,runs,logged queries,5,11.866,10.111,13.866,,,,2000
+asked,runs,logged queries,10,11.806,9.5224,14.125,,,,2000
+asked,runs,logged queries,20,11.243,9.0553,13.475,,,,2000
+asked,runs,logged queries,30,11.063,8.6724,13.506,,,,2000
+asked,runs,logged queries,50,11.786,9.1641,14.503,,,,2000
+asked,runs,logged queries,100,11.812,8.9255,14.871,,,,2000
+asked,runs,logged queries,200,11.924,8.8432,15.726,,,,2000
+asked,runs,logged queries,300,12.377,9.0599,16.293,,,,2000
+asked,runs,logged queries,500,13.951,9.9519,19.668,,,,2000
+asked,runs,logged queries,1000,13.329,9.5537,18.983,,,,2000
+asked,runs,logged queries,2000,13.297,9.5304,19.364,,,,2000
+asked,runs,best recipe,fixed volume [0.01],4.3396,3.8927,4.9591,4000.0,4000.0,4000.0,2000
+asked,runs,best recipe over best general order (ratio of costs),,0.8387,0.6927,1.4649,,,,2000
+asked,runs,"best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.02],4.8281,4.0849,5.3561,4000.0,4000.0,4000.0,2000
+asked,runs,best general order,hilbert ra+dec+run ,5.1742,2.9407,6.351,4000.0,4000.0,4000.0,2000
+asked,runs,attribute sets of the sample queries,samples 0.001,73.427,64.342,83.084,0.5,0.5,0.5,2000
+asked,runs,Hilbert curve, ,12.139,10.736,13.715,0.5,0.5,4000.0,2000
+asked,runs,k-d tree, ,7.8079,6.9878,8.7647,4000.0,4000.0,4000.0,2000
+asked,runs,recipe: Gaussian clusters,Gaussian clusters [0.2],7.2195,5.6618,8.8807,4000.0,4000.0,4000.0,2000
+asked,runs,recipe: fixed share of records,fixed share of records [0.001],9.0469,7.9208,10.105,4000.0,4000.0,4000.0,2000
+asked,runs,recipe: fixed volume,fixed volume [0.01],4.3396,3.8845,4.9574,4000.0,4000.0,4000.0,2000
+asked,runs,recipe: log-uniform sides,"log-uniform sides [-2, 0]",4.8101,4.334,5.4408,4000.0,4000.0,4000.0,2000
+asked,runs,recipe: nine tenths on records,nine tenths on records [0.2],5.7783,5.2357,6.4642,4000.0,4000.0,4000.0,2000
+asked,runs,recipe: random pairs,random pairs ['values'],8.9933,7.5967,10.102,4000.0,4000.0,4000.0,2000
+asked,runs,recipe: records as corners,records as corners [0.2],5.9011,5.3905,6.5709,4000.0,4000.0,4000.0,2000
+asked,runs,recipe: windows anywhere,windows anywhere [0.4],5.3218,4.5426,6.2473,4000.0,4000.0,4000.0,2000
+asked,runs,recipe: windows on records,windows on records [0.1],5.9527,5.4177,6.5313,4000.0,4000.0,4000.0,2000
+asked,"read, box not logged",logged queries,1,26.941,20.612,38.882,,,,2000
+asked,"read, box not logged",logged queries,2,26.858,20.467,38.834,,,,2000
+asked,"read, box not logged",logged queries,3,26.587,19.894,38.811,,,,2000
+asked,"read, box not logged",logged queries,5,27.193,20.33,39.429,,,,2000
+asked,"read, box not logged",logged queries,10,27.312,19.667,40.115,,,,2000
+asked,"read, box not logged",logged queries,20,26.12,18.537,38.414,,,,2000
+asked,"read, box not logged",logged queries,30,25.798,17.963,38.372,,,,2000
+asked,"read, box not logged",logged queries,50,27.33,19.202,40.148,,,,2000
+asked,"read, box not logged",logged queries,100,26.999,18.608,38.997,,,,2000
+asked,"read, box not logged",logged queries,200,26.216,18.247,37.978,,,,2000
+asked,"read, box not logged",logged queries,300,24.993,17.318,36.022,,,,2000
+asked,"read, box not logged",logged queries,500,25.489,17.609,36.906,,,,2000
+asked,"read, box not logged",logged queries,1000,21.885,14.919,32.339,,,,2000
+asked,"read, box not logged",logged queries,2000,19.834,13.704,28.925,,,,2000
+asked,"read, box not logged",best recipe,fixed volume [0.01],13.34,7.1779,25.17,4000.0,4000.0,4000.0,2000
+asked,"read, box not logged",best recipe over best general order (ratio of costs),,0.88017,0.7354,1.0035,,,,2000
+asked,"read, box not logged","best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.4],13.647,7.4205,25.152,4000.0,4000.0,4000.0,2000
+asked,"read, box not logged",best general order,hilbert ra+dec+run ,15.156,7.9602,27.466,4000.0,1690.0,4000.0,2000
+asked,"read, box not logged",attribute sets of the sample queries,samples 0.01,200.56,157.89,265.04,0.5,0.5,0.5,2000
+asked,"read, box not logged",Hilbert curve, ,27.603,21.38,39.396,0.5,0.5,1322.0,2000
+asked,"read, box not logged",k-d tree, ,19.234,12.877,31.027,4000.0,422.0,4000.0,2000
+asked,"read, box not logged",recipe: Gaussian clusters,Gaussian clusters [0.2],18.393,11.526,30.779,4000.0,524.6,4000.0,2000
+asked,"read, box not logged",recipe: fixed share of records,fixed share of records [0.001],20.947,14.371,32.963,1373.0,223.7,4000.0,2000
+asked,"read, box not logged",recipe: fixed volume,fixed volume [0.01],13.34,7.162,25.077,4000.0,4000.0,4000.0,2000
+asked,"read, box not logged",recipe: log-uniform sides,"log-uniform sides [-2, 0]",13.822,7.7391,25.297,4000.0,1944.0,4000.0,2000
+asked,"read, box not logged",recipe: nine tenths on records,nine tenths on records [0.2],15.806,9.781,27.434,4000.0,1047.0,4000.0,2000
+asked,"read, box not logged",recipe: random pairs,random pairs ['values'],20.235,14.03,31.794,1747.0,223.6,4000.0,2000
+asked,"read, box not logged",recipe: records as corners,records as corners [0.2],16.244,10.127,27.954,4000.0,1000.0,4000.0,2000
+asked,"read, box not logged",recipe: windows anywhere,windows anywhere [0.4],14.503,8.2779,26.316,4000.0,1650.0,4000.0,2000
+asked,"read, box not logged",recipe: windows on records,windows on records [0.1],16.012,10.114,27.526,4000.0,1001.0,4000.0,2000
+asked,"read, place only",logged queries,1,20.377,18.938,22.278,,,,2000
+asked,"read, place only",logged queries,2,20.179,18.44,22.45,,,,2000
+asked,"read, place only",logged queries,3,19.714,17.191,23.183,,,,2000
+asked,"read, place only",logged queries,5,20.282,17.429,24.051,,,,2000
+asked,"read, place only",logged queries,10,20.065,15.699,25.702,,,,2000
+asked,"read, place only",logged queries,20,18.432,13.968,24.028,,,,2000
+asked,"read, place only",logged queries,30,18.005,13.182,24.214,,,,2000
+asked,"read, place only",logged queries,50,19.459,13.847,26.59,,,,2000
+asked,"read, place only",logged queries,100,19.072,13.098,26.15,,,,2000
+asked,"read, place only",logged queries,200,18.359,12.441,26.031,,,,2000
+asked,"read, place only",logged queries,300,17.285,11.757,23.938,,,,2000
+asked,"read, place only",logged queries,500,18.441,12.444,25.809,,,,2000
+asked,"read, place only",logged queries,1000,15.055,10.422,20.375,,,,2000
+asked,"read, place only",logged queries,2000,13.375,9.323,18.097,,,,2000
+asked,"read, place only",best recipe,fixed volume [0.01],5.8608,4.9847,7.113,4000.0,4000.0,4000.0,2000
+asked,"read, place only",best recipe over best general order (ratio of costs),,2.0657,1.7702,2.453,,,,2000
+asked,"read, place only","best recipe, 1 to 4 attributes at random",windows anywhere; 1 to 4 attributes [0.4],6.1673,5.0576,7.2627,4000.0,4000.0,4000.0,2000
+asked,"read, place only",best general order,sort ra+dec > run > field ,2.8372,2.606,3.0454,4000.0,4000.0,4000.0,2000
+asked,"read, place only",attribute sets of the sample queries,samples 0.01,172.41,161.94,180.83,0.5,0.5,0.5,2000
+asked,"read, place only",Hilbert curve, ,21.212,19.835,22.96,0.5,0.5,720.9,2000
+asked,"read, place only",k-d tree, ,11.413,10.109,13.269,4000.0,965.0,4000.0,2000
+asked,"read, place only",recipe: Gaussian clusters,Gaussian clusters [0.2],10.687,7.7026,13.901,4000.0,899.8,4000.0,2000
+asked,"read, place only",recipe: fixed share of records,fixed share of records [0.001],14.013,11.901,16.374,1537.0,286.9,4000.0,2000
+asked,"read, place only",recipe: fixed volume,fixed volume [0.01],5.8608,4.9872,7.1119,4000.0,4000.0,4000.0,2000
+asked,"read, place only",recipe: log-uniform sides,"log-uniform sides [-2, 0]",6.3524,5.3293,7.7643,4000.0,4000.0,4000.0,2000
+asked,"read, place only",recipe: nine tenths on records,nine tenths on records [0.2],8.6575,7.7899,9.9409,4000.0,4000.0,4000.0,2000
+asked,"read, place only",recipe: random pairs,random pairs ['values'],13.514,11.751,15.027,1888.0,131.7,4000.0,2000
+asked,"read, place only",recipe: records as corners,records as corners [0.2],8.8437,7.6087,10.447,4000.0,4000.0,4000.0,2000
+asked,"read, place only",recipe: windows anywhere,windows anywhere [0.4],6.9322,5.5124,8.7162,4000.0,4000.0,4000.0,2000
+asked,"read, place only",recipe: windows on records,windows on records [0.1],9.14,8.3904,10.265,4000.0,4000.0,4000.0,2000
