@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Deger, please cite the software. A manuscript that describes the method is in preparation."
+title: "Deger: how many logged queries a made-up workload is worth when the blocks of a table are arranged after it"
+type: software
+version: "0.1.0"
+license: MIT
+authors:
+  - family-names: "Aydar"
+    given-names: "Ilkim"
+    affiliation: "University of the District of Columbia"
+repository-code: "https://github.com/ilkimaydar/Deger"

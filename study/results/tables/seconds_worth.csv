@@ -1,0 +1,9 @@
+host,source,worth,low,high
+gbif-open-data-eu-central-1.s3.eu-central-1.amazonaws.com,best recipe,8.864,7.022,14.09
+gbif-open-data-eu-central-1.s3.eu-central-1.amazonaws.com,recipe: windows on records,5.128,3.725,6.926
+gbif-open-data-eu-central-1.s3.eu-central-1.amazonaws.com,best without queries,11.03,7.971,16.5
+gbif-open-data-eu-central-1.s3.eu-central-1.amazonaws.com,"real sets, real limits",92.57,18.58,694.0
+gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com,best recipe,9.148,7.356,14.25
+gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com,recipe: windows on records,4.839,3.702,6.768
+gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com,best without queries,12.12,8.564,16.51
+gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com,"real sets, real limits",128.0,21.42,632.4

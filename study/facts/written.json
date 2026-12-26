@@ -1,0 +1,1785 @@
+{
+"model": "https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf",
+"model_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+"temperature": 0.8,
+"top_p": 0.95,
+"prompts": {
+"gbif": "You help to tune a database. A table holds observations of animals, plants and other organisms from all over the world. Every record has these attributes:\n- taxon: scientific name of a taxon of any rank (kingdom, phylum, class, order, family, genus or species); it stands for all records below it\n- lon: longitude in degrees, from -180 to 180\n- lat: latitude in degrees, from -90 to 90\n- date: day of the observation, from \"1700-01-01\" to \"2026-11-30\"\nWrite 10 different range queries that users of this table will probably send. A query may limit one attribute, several or all of them. Answer with a JSON list of 10 objects. The keys of an object are the attributes that the query limits. The value of an attribute is a pair [low, high]; use null for an open end. The value of taxon is a name and not a pair. Write nothing else. /no_think",
+"stack": "You help to tune a database. A table holds the questions and answers of the site Stack Overflow. Every record has these attributes:\n- posttypeid: 1 for a question, 2 for an answer\n- creationdate: day on which the post was written, from \"2008-07-31\" to \"2020-12-31\"\n- score: votes for minus votes against, from about -200 to about 30000\n- answercount: number of answers to a question, from 0 to about 500\nWrite 10 different range queries that users of this table will probably send. A query may limit one attribute, several or all of them. Answer with a JSON list of 10 objects. The keys of an object are the attributes that the query limits. The value of an attribute is a pair [low, high]; use null for an open end. Write nothing else. /no_think"
+},
+"queries": {
+"gbif": [
+{
+"taxon": "Mammalia",
+"lon": [
+10,
+20
+],
+"lat": [
+-30,
+-20
+],
+"date": [
+"1750-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Felis catus",
+"lon": [
+120,
+130
+],
+"lat": [
+30,
+40
+],
+"date": [
+"1990-01-01",
+"2010-01-01"
+]
+},
+{
+"taxon": "Pinus",
+"lon": [
+180,
+null
+],
+"lat": [
+null,
+60
+],
+"date": [
+"1900-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Homo sapiens",
+"lon": [
+null,
+-100
+],
+"lat": [
+null,
+40
+],
+"date": [
+"1950-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Ophiuroidea",
+"lon": [
+null,
+180
+],
+"lat": [
+null,
+null
+],
+"date": [
+"1980-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Carnivora",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+50
+],
+"date": [
+"1800-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Arthropoda",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+null
+],
+"date": [
+"1700-01-01",
+"2026-11-30"
+]
+},
+{
+"taxon": "Canis lupus",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+null
+],
+"date": [
+"1900-01-01",
+"2010-01-01"
+]
+},
+{
+"taxon": "Picea",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+null
+],
+"date": [
+"1950-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Drosophila",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+null
+],
+"date": [
+"1850-01-01",
+"1950-01-01"
+]
+},
+{
+"taxon": "Homo sapiens",
+"lat": [
+40,
+50
+],
+"date": [
+"1950-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Pan troglodytes",
+"lon": [
+-10,
+10
+],
+"lat": [
+-10,
+10
+]
+},
+{
+"taxon": "Felis catus",
+"lon": [
+10,
+20
+]
+},
+{
+"taxon": "Canis lupus",
+"lat": [
+30,
+40
+],
+"date": [
+"1980-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Oryx gazella",
+"lon": [
+-20,
+-10
+]
+},
+{
+"taxon": "Gorilla gorilla",
+"lat": [
+0,
+10
+],
+"date": [
+"1960-01-01",
+"1980-01-01"
+]
+},
+{
+"taxon": "Elephas maximus",
+"lon": [
+50,
+60
+],
+"lat": [
+20,
+30
+]
+},
+{
+"taxon": "Lepanthes sp.",
+"date": [
+"1990-01-01",
+"2010-01-01"
+]
+},
+{
+"taxon": "Mangifera indica",
+"lon": [
+null,
+100
+]
+},
+{
+"taxon": "Rattus norvegicus",
+"lat": [
+null,
+50
+],
+"date": [
+"1970-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Homo sapiens",
+"lat": [
+30,
+60
+],
+"date": [
+"2000-01-01",
+"2010-01-01"
+]
+},
+{
+"taxon": "Felis catus",
+"lon": [
+-180,
+-90
+],
+"lat": [
+-30,
+30
+]
+},
+{
+"taxon": "Quercus robur",
+"date": [
+"1950-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Panthera tigris",
+"lon": [
+-10,
+10
+],
+"date": [
+"2000-01-01",
+"2010-01-01"
+]
+},
+{
+"taxon": "Bos taurus",
+"lat": [
+null,
+45
+],
+"date": [
+"1980-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Mus musculus",
+"lon": [
+-100,
+-50
+],
+"lat": [
+-10,
+10
+]
+},
+{
+"taxon": "Canis lupus",
+"date": [
+"1900-01-01",
+"1950-01-01"
+]
+},
+{
+"taxon": "Acer saccharum",
+"lat": [
+30,
+60
+],
+"date": [
+"2010-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Equus ferus",
+"lon": [
+null,
+180
+],
+"date": [
+"1950-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Rattus norvegicus",
+"lon": [
+-180,
+-100
+],
+"lat": [
+null,
+60
+]
+},
+{
+"taxon": "Homo sapiens",
+"lat": [
+30,
+60
+]
+},
+{
+"taxon": "Pan troglodytes",
+"lon": [
+-10,
+10
+]
+},
+{
+"taxon": "Felis catus",
+"lat": [
+35,
+45
+]
+},
+{
+"taxon": "Canis lupus",
+"lon": [
+-120,
+-80
+]
+},
+{
+"taxon": "Gorilla gorilla",
+"date": [
+"1900-01-01",
+"1950-12-31"
+]
+},
+{
+"taxon": "Elephas maximus",
+"lat": [
+10,
+20
+]
+},
+{
+"taxon": "Panthera tigris",
+"lon": [
+80,
+120
+]
+},
+{
+"taxon": "Lionela leo",
+"date": [
+"2000-01-01",
+"2010-12-31"
+]
+},
+{
+"taxon": "Equus quagga",
+"lat": [
+null,
+50
+]
+},
+{
+"taxon": "Ovis aries",
+"lon": [
+null,
+180
+]
+},
+{
+"taxon": "Homo sapiens",
+"lon": [
+10,
+20
+],
+"lat": [
+30,
+40
+],
+"date": [
+"1900-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Felis catus",
+"lon": [
+-10,
+10
+],
+"lat": [
+30,
+40
+],
+"date": [
+"1950-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Pan troglodytes",
+"lon": [
+-20,
+-10
+],
+"lat": [
+30,
+40
+],
+"date": [
+"1980-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Canis lupus",
+"lon": [
+-10,
+10
+],
+"lat": [
+30,
+40
+],
+"date": [
+"1950-01-01",
+"2010-01-01"
+]
+},
+{
+"taxon": "Equus ferus caballus",
+"lon": [
+10,
+20
+],
+"lat": [
+30,
+40
+],
+"date": [
+"1960-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Aves",
+"lon": [
+null,
+30
+],
+"lat": [
+null,
+40
+],
+"date": [
+"1900-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Mammalia",
+"lon": [
+null,
+30
+],
+"lat": [
+null,
+40
+],
+"date": [
+"1950-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Plantae",
+"lon": [
+null,
+30
+],
+"lat": [
+null,
+40
+],
+"date": [
+"1900-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Insecta",
+"lon": [
+null,
+30
+],
+"lat": [
+null,
+40
+],
+"date": [
+"1950-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Chordata",
+"lon": [
+null,
+30
+],
+"lat": [
+null,
+40
+],
+"date": [
+"1900-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Homo sapiens",
+"lon": [
+10,
+20
+],
+"lat": [
+40,
+50
+],
+"date": [
+"1900-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Felis catus",
+"lon": [
+-10,
+10
+],
+"lat": [
+-30,
+-20
+],
+"date": [
+"1950-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Quercus robur",
+"lon": [
+null,
+30
+],
+"lat": [
+null,
+45
+],
+"date": [
+"1850-01-01",
+"1950-01-01"
+]
+},
+{
+"taxon": "Panthera tigris",
+"lon": [
+-180,
+-100
+],
+"lat": [
+null,
+20
+],
+"date": [
+"1980-01-01",
+"2010-01-01"
+]
+},
+{
+"taxon": "Aedes aegypti",
+"lon": [
+null,
+10
+],
+"lat": [
+null,
+10
+],
+"date": [
+"2000-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Drosophila melanogaster",
+"lon": [
+-100,
+-50
+],
+"lat": [
+null,
+30
+],
+"date": [
+"1920-01-01",
+"1990-01-01"
+]
+},
+{
+"taxon": "Canis lupus",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+50
+],
+"date": [
+"1800-01-01",
+"1900-01-01"
+]
+},
+{
+"taxon": "Ginkgo biloba",
+"lon": [
+null,
+15
+],
+"lat": [
+null,
+null
+],
+"date": [
+"1750-01-01",
+"1850-01-01"
+]
+},
+{
+"taxon": "Lepanthes",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+10
+],
+"date": [
+"1900-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Cycas revoluta",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+null
+],
+"date": [
+"1800-01-01",
+"2000-01-01"
+]
+},
+{
+"taxon": "Canis lupus",
+"lon": [
+10,
+20
+],
+"lat": [
+40,
+50
+],
+"date": [
+"2020-01-01",
+"2021-01-01"
+]
+},
+{
+"taxon": "Panthera tigris",
+"lon": [
+-10,
+10
+],
+"lat": [
+-20,
+0
+],
+"date": [
+"2015-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Felis catus",
+"lon": [
+null,
+15
+],
+"lat": [
+null,
+45
+],
+"date": [
+"2010-01-01",
+"2025-01-01"
+]
+},
+{
+"taxon": "Oryctolagus cuniculus",
+"lon": [
+-15,
+null
+],
+"lat": [
+-30,
+null
+],
+"date": [
+"2018-01-01",
+"2022-01-01"
+]
+},
+{
+"taxon": "Aves",
+"lon": [
+null,
+30
+],
+"lat": [
+null,
+50
+],
+"date": [
+"2000-01-01",
+"2010-01-01"
+]
+},
+{
+"taxon": "Mammalia",
+"lon": [
+-20,
+20
+],
+"lat": [
+-10,
+10
+],
+"date": [
+"2012-01-01",
+"2018-01-01"
+]
+},
+{
+"taxon": "Plantae",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+null
+],
+"date": [
+"1990-01-01",
+"2005-01-01"
+]
+},
+{
+"taxon": "Homo sapiens",
+"lon": [
+-180,
+180
+],
+"lat": [
+-90,
+90
+],
+"date": [
+"2000-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Insecta",
+"lon": [
+null,
+10
+],
+"lat": [
+null,
+20
+],
+"date": [
+"2010-01-01",
+"2020-01-01"
+]
+},
+{
+"taxon": "Actinopterygii",
+"lon": [
+null,
+5
+],
+"lat": [
+null,
+10
+],
+"date": [
+"2015-01-01",
+"2025-01-01"
+]
+},
+{
+"lon": [
+-180,
+180
+],
+"lat": [
+-90,
+90
+],
+"date": [
+"1700-01-01",
+"2026-11-30"
+]
+},
+{
+"taxon": "Mammalia"
+},
+{
+"taxon": "Primates",
+"lon": [
+-100,
+-50
+]
+},
+{
+"lon": [
+-120,
+-60
+],
+"lat": [
+30,
+45
+]
+},
+{
+"date": [
+"2000-01-01",
+"2010-12-31"
+]
+},
+{
+"taxon": "Felis catus",
+"lon": [
+-5,
+5
+]
+},
+{
+"taxon": "Acer",
+"lat": [
+35,
+50
+]
+},
+{
+"lon": [
+-90,
+-30
+],
+"date": [
+"2015-01-01",
+"2020-12-31"
+]
+},
+{
+"taxon": "Homo sapiens",
+"lat": [
+40,
+60
+]
+},
+{
+"lon": [
+10,
+20
+],
+"lat": [
+20,
+30
+]
+},
+{
+"lon": [
+-180,
+180
+],
+"lat": [
+-90,
+90
+],
+"date": [
+"1700-01-01",
+"2026-11-30"
+]
+},
+{
+"taxon": "Mammalia"
+},
+{
+"taxon": "Felis catus",
+"lon": [
+-10,
+10
+]
+},
+{
+"lon": [
+-180,
+-90
+],
+"lat": [
+-90,
+-45
+]
+},
+{
+"date": [
+"2020-01-01",
+"2021-12-31"
+]
+},
+{
+"taxon": "Oryctolagus cuniculus",
+"lat": [
+30,
+60
+]
+},
+{
+"taxon": "Magnolia",
+"lon": [
+-120,
+-60
+]
+},
+{
+"lon": [
+10,
+20
+],
+"lat": [
+30,
+40
+]
+},
+{
+"taxon": "Homo sapiens",
+"date": [
+"2000-01-01",
+"2020-12-31"
+]
+},
+{
+"taxon": "Arthropoda",
+"lat": [
+-30,
+30
+]
+},
+{
+"taxon": "Felis catus",
+"lon": [
+10,
+20
+],
+"lat": [
+40,
+50
+],
+"date": [
+"1990-01-01",
+"2000-12-31"
+]
+},
+{
+"taxon": "Homo sapiens",
+"lon": [
+-10,
+10
+],
+"lat": [
+0,
+10
+],
+"date": [
+"2010-01-01",
+"2020-12-31"
+]
+},
+{
+"taxon": "Quercus robur",
+"lon": [
+-180,
+-100
+],
+"lat": [
+30,
+40
+],
+"date": [
+"1980-01-01",
+"2020-12-31"
+]
+},
+{
+"lon": [
+120,
+140
+],
+"lat": [
+20,
+30
+],
+"date": [
+"2000-01-01",
+"2010-12-31"
+]
+},
+{
+"taxon": "Pan troglodytes",
+"lat": [
+-10,
+10
+],
+"date": [
+"1995-01-01",
+"2005-12-31"
+]
+},
+{
+"taxon": "Canis lupus",
+"lon": [
+null,
+10
+],
+"lat": [
+null,
+50
+],
+"date": [
+"1980-01-01",
+"2020-12-31"
+]
+},
+{
+"taxon": "Oryctolagus cuniculus",
+"lon": [
+null,
+180
+],
+"lat": [
+null,
+null
+],
+"date": [
+"2000-01-01",
+"2010-12-31"
+]
+},
+{
+"lon": [
+null,
+180
+],
+"lat": [
+null,
+90
+],
+"date": [
+"1980-01-01",
+"2020-12-31"
+]
+},
+{
+"taxon": "Aedes aegypti",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+40
+],
+"date": [
+"2010-01-01",
+"2020-12-31"
+]
+},
+{
+"taxon": "Drosophila melanogaster",
+"lon": [
+null,
+null
+],
+"lat": [
+null,
+null
+],
+"date": [
+"1990-01-01",
+"2020-12-31"
+]
+}
+],
+"stack": [
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"creationdate": [
+"2008-07-31",
+"2020-12-31"
+]
+},
+{
+"score": [
+-200,
+30000
+]
+},
+{
+"answercount": [
+0,
+500
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"score": [
+0,
+null
+]
+},
+{
+"answercount": [
+0,
+10
+]
+},
+{
+"creationdate": [
+"2010-01-01",
+null
+]
+},
+{
+"score": [
+null,
+1000
+]
+},
+{
+"answercount": [
+null,
+50
+]
+},
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"posttypeid": [
+null,
+2
+]
+},
+{
+"creationdate": [
+"2008-07-31",
+"2020-12-31"
+]
+},
+{
+"creationdate": [
+"2010-01-01",
+null
+]
+},
+{
+"creationdate": [
+null,
+"2015-05-05"
+]
+},
+{
+"score": [
+-200,
+30000
+]
+},
+{
+"score": [
+-200,
+null
+]
+},
+{
+"score": [
+null,
+30000
+]
+},
+{
+"answercount": [
+0,
+500
+]
+},
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"creationdate": [
+"2008-07-31",
+"2020-12-31"
+]
+},
+{
+"score": [
+0,
+1000
+]
+},
+{
+"answercount": [
+0,
+500
+]
+},
+{
+"score": [
+-200,
+30000
+]
+},
+{
+"creationdate": [
+"2010-01-01",
+"2015-12-31"
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"answercount": [
+5,
+10
+]
+},
+{
+"score": [
+100,
+500
+]
+},
+{
+"creationdate": [
+"2015-01-01",
+"2020-12-31"
+]
+},
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"creationdate": [
+"2008-07-31",
+"2020-12-31"
+]
+},
+{
+"score": [
+-200,
+30000
+]
+},
+{
+"answercount": [
+0,
+500
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"score": [
+null,
+30000
+]
+},
+{
+"creationdate": [
+"2010-01-01",
+null
+]
+},
+{
+"answercount": [
+10,
+null
+]
+},
+{
+"posttypeid": [
+2,
+null
+]
+},
+{
+"score": [
+-200,
+null
+]
+},
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"creationdate": [
+"2008-07-31",
+"2020-12-31"
+]
+},
+{
+"score": [
+-200,
+30000
+]
+},
+{
+"answercount": [
+0,
+500
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"creationdate": [
+"2010-01-01",
+null
+]
+},
+{
+"score": [
+0,
+null
+]
+},
+{
+"answercount": [
+10,
+null
+]
+},
+{
+"posttypeid": [
+2,
+null
+]
+},
+{
+"creationdate": [
+null,
+"2015-12-31"
+]
+},
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"creationdate": [
+"2008-07-31",
+"2020-12-31"
+]
+},
+{
+"score": [
+-200,
+30000
+]
+},
+{
+"answercount": [
+0,
+500
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"score": [
+0,
+null
+]
+},
+{
+"creationdate": [
+"2010-01-01",
+null
+]
+},
+{
+"answercount": [
+10,
+null
+]
+},
+{
+"posttypeid": [
+2,
+null
+]
+},
+{
+"score": [
+-200,
+0
+]
+},
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"creationdate": [
+"2008-07-31",
+"2020-12-31"
+]
+},
+{
+"score": [
+-200,
+30000
+]
+},
+{
+"answercount": [
+0,
+500
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"score": [
+null,
+1000
+]
+},
+{
+"creationdate": [
+"2010-01-01",
+null
+]
+},
+{
+"answercount": [
+50,
+null
+]
+},
+{
+"posttypeid": [
+2,
+null
+]
+},
+{
+"score": [
+null,
+null
+]
+},
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"posttypeid": [
+null,
+2
+]
+},
+{
+"score": [
+0,
+100
+]
+},
+{
+"score": [
+-100,
+100
+]
+},
+{
+"score": [
+null,
+1000
+]
+},
+{
+"answercount": [
+0,
+10
+]
+},
+{
+"answercount": [
+null,
+500
+]
+},
+{
+"creationdate": [
+null,
+"2020-12-31"
+]
+},
+{
+"creationdate": [
+null,
+null
+]
+},
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"posttypeid": [
+null,
+2
+]
+},
+{
+"creationdate": [
+null,
+"2020-12-31"
+]
+},
+{
+"creationdate": [
+null,
+null
+]
+},
+{
+"score": [
+0,
+100
+]
+},
+{
+"score": [
+-100,
+100
+]
+},
+{
+"answercount": [
+0,
+10
+]
+},
+{
+"answercount": [
+null,
+100
+]
+},
+{
+"answercount": [
+10,
+null
+]
+},
+{
+"posttypeid": [
+1,
+2
+]
+},
+{
+"creationdate": [
+"2008-07-31",
+"2020-12-31"
+]
+},
+{
+"score": [
+0,
+1000
+]
+},
+{
+"answercount": [
+0,
+500
+]
+},
+{
+"score": [
+-200,
+30000
+]
+},
+{
+"creationdate": [
+"2010-01-01",
+"2015-12-31"
+]
+},
+{
+"posttypeid": [
+1,
+null
+]
+},
+{
+"score": [
+null,
+500
+]
+},
+{
+"answercount": [
+10,
+null
+]
+},
+{
+"creationdate": [
+"2015-01-01",
+"2020-12-31"
+]
+}
+]
+}
+}

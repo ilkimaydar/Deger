@@ -1,0 +1,14 @@
+source,cost_gbif,worth_gbif,cost_before,worth_before,cost_stack,worth_stack,cost_waiting,worth_waiting
+"best of nine recipes with 35 settings, every query limits the same four attributes, chosen with hindsight",160.0,"10.0 [8.1, 14.7]",124.0,"9.5 [8.3, 13.4]",837.8,"10.8 [below 1, 59]",854.8,"10.8 [below 1, 75]"
+"the same nine recipes with made-up sets of the four attributes, chosen with hindsight (added after the tests)",126.8,"53 [39, 366]",95.896,"34 [28, 44]",834.8,"59 [31, 158]",,
+"no query: best of 62 layouts, chosen with hindsight",148.4,"16.5 [10.5, 24]",81.58,"94 [60, 142]",838.7,"4.9 [2.40, 10.9]",855.5,"5.1 [2.77, 17.6]"
+"ten example filters of the manual, values from records",137.5,"27 [22, 37]",103.4,"24 [19.4, 29]",839.1,"3.3 [1.57, 5.5]",855.7,"3.6 [2.76, 10.8]"
+100 queries written by a language model,151.6,"14.3 [12.1, 17.3]",131.7,"7.5 [6.4, 8.8]",840.4,"below 1 [below 1, 1.99]",856.8,"below 1 [below 1, 4.7]"
+no query: k-d tree with cuts at the medians,213.1,below 1,173.2,below 1,842.6,below 1,859.7,below 1
+no query: Hilbert curve,207.5,below 1,173.0,below 1,839.9,below 1,856.6,"below 1 [below 1, 2.14]"
+"made-up sets of the four attributes, limits from the log",109.2,"above 2,000 [331, above 2,000]",86.87,"62 [49, 80]",832.4,"125 [49, above 500]",849.5,"196 [76, above 500]"
+"sets and limits from the log, drawn apart",120.8,"142 [29, 476]",63.34,"989 [794, 1,621]",834.4,"65 [19.5, 127]",848.8,"351 [148, above 500]"
+"sets from the log, limits made up",127.0,"52 [30, 85]",70.83,"302 [185, 390]",840.1,"below 1 [below 1, 35]",855.0,"9.5 [below 1, 79]"
+"sets and widths from the log, places made up",135.6,"29 [12.9, 68]",69.93,"340 [186, 462]",840.9,"below 1 [below 1, 32]",857.7,"below 1 [below 1, 22]"
+"made-up sets of any attributes of the table, limits from the log",155.7,"12.0 [7.3, 22]",129.8,"7.9 [6.2, 10.3]",857.8,below 1,884.1,below 1
+"made-up sets of the four attributes, limits made up (one setting, fixed beforehand)",163.3,"8.8 [6.8, 11.6]",128.4,"8.3 [6.7, 10.6]",835.0,"57 [30, 138]",852.3,"77 [19.8, 313]"

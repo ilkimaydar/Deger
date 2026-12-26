@@ -1,0 +1,61 @@
+kind of request,percent of requests,layout learned from,cost,low,high,answers,percent of the cost of all requests
+all,100.0,"no query, Hilbert curve",207.5,195.3,225.1,47.41,100.0
+all,100.0,"no query, best of 60 orders",148.4,131.2,168.6,47.41,100.0
+all,100.0,best recipe,160.0,145.7,178.1,47.41,100.0
+all,100.0,filters of the manual,137.5,125.9,153.8,47.41,100.0
+all,100.0,language model,151.6,140.5,167.4,47.41,100.0
+all,100.0,"made-up sets, real limits",109.2,97.33,125.4,47.41,100.0
+all,100.0,"real sets, made-up limits",127.0,109.4,148.0,47.41,100.0
+all,100.0,10 logged queries,159.9,147.5,177.4,47.41,100.0
+all,100.0,100 logged queries,122.0,106.5,140.1,47.41,100.0
+all,100.0,1000 logged queries,114.7,95.42,136.7,47.41,100.0
+taxon only,38.5,"no query, Hilbert curve",269.9,255.2,287.9,53.82,50.1
+taxon only,38.5,"no query, best of 60 orders",102.5,88.73,120.4,53.82,26.6
+taxon only,38.5,best recipe,178.4,158.1,202.3,53.82,43.0
+taxon only,38.5,filters of the manual,142.6,128.7,161.1,53.82,40.0
+taxon only,38.5,language model,167.1,151.7,184.6,53.82,42.5
+taxon only,38.5,"made-up sets, real limits",108.0,93.54,126.1,53.82,38.1
+taxon only,38.5,"real sets, made-up limits",89.47,75.4,107.2,53.82,27.1
+taxon only,38.5,10 logged queries,179.0,162.9,197.9,53.82,43.1
+taxon only,38.5,100 logged queries,88.65,74.44,106.7,53.82,28.0
+taxon only,38.5,1000 logged queries,67.05,53.1,85.0,53.82,22.5
+taxon and more,51.3,"no query, Hilbert curve",141.4,122.3,170.9,27.34,35.0
+taxon and more,51.3,"no query, best of 60 orders",102.5,84.32,131.4,27.34,35.4
+taxon and more,51.3,best recipe,109.5,91.53,135.0,27.34,35.1
+taxon and more,51.3,filters of the manual,97.0,80.78,123.8,27.34,36.2
+taxon and more,51.3,language model,106.1,90.44,131.4,27.34,35.9
+taxon and more,51.3,"made-up sets, real limits",70.95,55.15,97.48,27.34,33.3
+taxon and more,51.3,"real sets, made-up limits",79.55,62.0,108.1,27.34,32.1
+taxon and more,51.3,10 logged queries,110.1,92.47,138.3,27.34,35.3
+taxon and more,51.3,100 logged queries,78.34,62.67,103.6,27.34,32.9
+taxon and more,51.3,1000 logged queries,65.99,49.07,94.23,27.34,29.5
+no taxon,10.2,"no query, Hilbert curve",304.5,268.3,351.2,124.3,14.9
+no taxon,10.2,"no query, best of 60 orders",553.4,498.4,613.1,124.3,38.0
+no taxon,10.2,best recipe,344.8,302.0,396.3,124.3,21.9
+no taxon,10.2,filters of the manual,322.0,283.1,374.1,124.3,23.8
+no taxon,10.2,language model,322.9,286.8,371.5,124.3,21.7
+no taxon,10.2,"made-up sets, real limits",306.2,270.8,352.3,124.3,28.5
+no taxon,10.2,"real sets, made-up limits",508.1,427.5,597.3,124.3,40.7
+no taxon,10.2,10 logged queries,339.0,299.1,386.1,124.3,21.6
+no taxon,10.2,100 logged queries,468.3,412.8,529.1,124.3,39.1
+no taxon,10.2,1000 logged queries,541.0,461.6,623.5,124.3,48.0
+box not logged,95.8,"no query, Hilbert curve",197.3,185.5,213.9,38.45,91.1
+box not logged,95.8,"no query, best of 60 orders",138.2,121.5,158.0,38.45,89.2
+box not logged,95.8,best recipe,149.8,135.7,166.8,38.45,89.7
+box not logged,95.8,filters of the manual,126.8,116.2,141.9,38.45,88.4
+box not logged,95.8,language model,141.8,130.9,156.2,38.45,89.6
+box not logged,95.8,"made-up sets, real limits",100.3,89.21,115.6,38.45,88.0
+box not logged,95.8,"real sets, made-up limits",116.9,99.23,138.0,38.45,88.2
+box not logged,95.8,10 logged queries,149.9,137.6,166.3,38.45,89.8
+box not logged,95.8,100 logged queries,112.4,97.11,130.4,38.45,88.3
+box not logged,95.8,1000 logged queries,106.3,87.04,129.2,38.45,88.8
+box says all,24.6,"no query, Hilbert curve",194.7,184.4,204.4,4.521,23.1
+box says all,24.6,"no query, best of 60 orders",95.72,69.96,125.2,4.521,15.9
+box says all,24.6,best recipe,130.9,116.3,145.7,4.521,20.1
+box says all,24.6,filters of the manual,93.01,85.05,101.5,4.521,16.6
+box says all,24.6,language model,117.9,109.2,127.7,4.521,19.1
+box says all,24.6,"made-up sets, real limits",71.56,60.7,84.4,4.521,16.1
+box says all,24.6,"real sets, made-up limits",91.8,61.02,128.3,4.521,17.8
+box says all,24.6,10 logged queries,130.4,118.7,143.7,4.521,20.1
+box says all,24.6,100 logged queries,81.0,57.7,107.8,4.521,16.3
+box says all,24.6,1000 logged queries,80.23,45.22,120.6,4.521,17.2

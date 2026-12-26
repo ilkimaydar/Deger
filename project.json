@@ -1,0 +1,49 @@
+{
+ "name": "Deger",
+ "package": "deger",
+ "summary": "how many logged queries a made-up workload is worth when the blocks of a table are arranged after it",
+ "version": "0.1.0",
+ "year": 2026,
+ "license": "MIT",
+ "license_texts": "CC-BY-4.0",
+ "authors": [
+  {
+   "family": "Aydar",
+   "given": "Ilkim",
+   "affiliation": "University of the District of Columbia"
+  }
+ ],
+ "keywords": [
+  "data layout",
+  "data skipping",
+  "partitioning",
+  "query workloads",
+  "synthetic workloads"
+ ],
+ "python": ">=3.10",
+ "needs": [
+  "numpy>=1.24"
+ ],
+ "dev": [
+  "matplotlib>=3.7",
+  "pytest>=7",
+  "hypothesis>=6",
+  "scipy>=1.12"
+ ],
+ "packages": [
+  "deger"
+ ],
+ "package_data": {},
+ "notebooks": [
+  "Quickstart",
+  "Benchmarks"
+ ],
+ "addresses": {
+  "github": "https://github.com/ilkimaydar/Deger",
+  "pypi": "",
+  "arxiv": "",
+  "doi_preprint": "",
+  "doi_software": "",
+  "space": "https://huggingface.co/spaces/ilkimaydar/Deger-demo"
+ }
+}

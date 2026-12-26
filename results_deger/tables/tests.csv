@@ -1,0 +1,13 @@
+question,log,measured,yes_if,result,answer
+Is the best recipe worth at most 50 logged queries?,GBIF,worth,below 50,"10.0 [8.1, 14.7]",yes
+Do limits from the log with made-up combinations cost less than the reverse?,GBIF,ratio of costs,below 1,"0.860 [0.803, 0.916]",yes
+Do requests three to five years old cost at least 5 percent more than those of the last year?,GBIF,ratio of costs,above 1.05,"1.010 [0.985, 1.036]",no
+Few logged queries with a fixed recipe: cheaper than these queries alone?,GBIF,ratio of costs,below 1,"0.935 [0.896, 0.978]",yes
+... than these queries made wider?,GBIF,ratio of costs,below 1,"0.968 [0.935, 1.005]",open
+... than their shapes moved to other places?,GBIF,ratio of costs,below 1,"0.857 [0.777, 0.955]",yes
+Is the best recipe worth at most 50 logged queries?,Stack Exchange,worth,below 50,"10.8 [1.05, 58]",open
+Do limits from the log with made-up combinations cost less than the reverse?,Stack Exchange,ratio of costs,below 1,"0.991 [0.985, 0.997]",yes
+Few logged queries with a fixed recipe: cheaper than these queries alone?,Stack Exchange,ratio of costs,below 1,"1.044 [1.034, 1.055]",no
+... than these queries made wider?,Stack Exchange,ratio of costs,below 1,"1.044 [1.033, 1.055]",no
+... than their shapes moved to other places?,Stack Exchange,ratio of costs,below 1,"1.016 [1.007, 1.024]",no
+Does the sum of the worths foretell a mixture better than the larger of both?,both,difference of errors,below 0,"-0.421 [-0.543, -0.189]",yes

@@ -1,0 +1,10 @@
+recipe,setting_gbif,worth_gbif,setting_before,worth_before,setting_stack,worth_stack
+Gaussian clusters,0.05,"6.0 [4.2, 8.3]",0.05,"4.5 [2.89, 6.4]",0.01,below 1
+records as corners,0.5,"3.5 [2.71, 5.0]",0.5,"3.5 [2.58, 5.2]",0.5,"48 [14.6, 89]"
+nine tenths on records,0.2,"3.0 [2.01, 4.9]",0.2,"3.8 [2.50, 5.4]",0.01,below 1
+windows on records,0.03,"1.29 [below 1, 2.49]",0.03,"1.75 [1.01, 2.52]",0.0001,"50 [15.7, 89]"
+windows anywhere,0.02,"8.4 [5.8, 11.8]",0.02,"7.0 [5.2, 9.2]",0.05,below 1
+log-uniform sides,10^-4 to 1,"2.18 [1.40, 3.4]",10^-2 to 1,"2.39 [1.54, 4.4]",10^-4 to 10^-2,"below 1 [below 1, 2.48]"
+fixed volume,0.01,"2.66 [1.54, 3.9]",0.01,"2.87 [1.88, 4.7]",1e-08,"16.1 [3.8, 62]"
+fixed share of records,1e-05,"below 1 [below 1, 1.19]",1e-05,"below 1 [below 1, 1.07]",1e-05,"57 [21, 116]"
+random pairs,values of records,"below 1 [below 1, 1.52]",values of records,"below 1 [below 1, 1.05]",values of records,"37 [10.5, 73]"

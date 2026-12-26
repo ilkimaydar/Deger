@@ -1,0 +1,545 @@
+study,way,unit,k,cost,low,high,beyond,beyond_low,beyond_high,raw
+"gbif, asked",way A,read,1,361.0,286.0,452.7,313.6,239.7,403.7,361.0
+"gbif, asked",way A,read,2,293.6,245.6,355.7,246.2,198.5,307.4,293.6
+"gbif, asked",way A,read,3,288.6,232.8,337.0,241.2,185.9,289.4,288.6
+"gbif, asked",way A,read,5,262.6,219.5,308.7,215.2,173.8,259.9,262.6
+"gbif, asked",way A,read,10,215.3,177.6,254.2,167.9,131.9,206.4,215.3
+"gbif, asked",way A,read,20,184.0,154.0,220.3,136.6,108.1,170.5,184.0
+"gbif, asked",way A,read,30,178.7,149.5,212.3,131.3,103.8,162.6,178.7
+"gbif, asked",way A,read,50,169.0,141.1,201.7,121.6,96.48,152.0,168.2
+"gbif, asked",way A,read,100,169.0,140.0,200.5,121.6,95.58,151.5,169.9
+"gbif, asked",way A,read,200,162.1,135.7,192.7,114.7,90.4,143.0,161.0
+"gbif, asked",way A,read,300,162.1,135.3,192.5,114.7,90.17,142.7,163.2
+"gbif, asked",way A,read,500,156.5,132.4,185.1,109.1,87.67,135.3,156.3
+"gbif, asked",way A,read,1000,156.5,132.2,184.3,109.1,87.49,134.5,156.6
+"gbif, asked",way A,read,2000,156.5,131.8,184.0,109.1,87.1,133.9,156.6
+"gbif, asked",way B,read,1,200.6,188.6,217.9,153.2,144.0,166.1,200.6
+"gbif, asked",way B,read,2,195.0,182.7,212.4,147.6,138.1,160.7,195.0
+"gbif, asked",way B,read,3,187.1,175.2,204.6,139.7,130.5,152.9,187.1
+"gbif, asked",way B,read,5,177.9,165.6,195.5,130.5,121.1,143.7,177.9
+"gbif, asked",way B,read,10,159.9,147.7,177.4,112.5,103.2,125.6,159.9
+"gbif, asked",way B,read,20,143.9,130.8,161.0,96.45,86.59,109.4,143.9
+"gbif, asked",way B,read,30,134.8,121.6,152.5,87.35,76.96,101.1,134.8
+"gbif, asked",way B,read,50,127.2,113.2,145.0,79.8,68.65,94.03,127.2
+"gbif, asked",way B,read,100,122.0,106.5,140.7,74.59,61.79,90.7,122.0
+"gbif, asked",way B,read,200,119.6,101.7,140.6,72.21,56.98,90.57,119.6
+"gbif, asked",way B,read,300,119.6,100.9,140.6,72.21,55.98,90.51,119.6
+"gbif, asked",way B,read,500,115.5,97.49,138.1,68.12,52.2,87.53,115.5
+"gbif, asked",way B,read,1000,114.7,96.02,136.5,67.33,50.66,86.61,114.7
+"gbif, asked",way B,read,2000,113.1,94.22,136.1,65.73,49.14,85.43,113.1
+"gbif, asked",way C,read,1,355.2,280.4,446.6,307.8,234.2,397.7,355.2
+"gbif, asked",way C,read,2,285.1,237.5,347.0,237.7,191.3,297.7,285.1
+"gbif, asked",way C,read,3,278.6,225.2,326.5,231.2,178.5,279.3,278.6
+"gbif, asked",way C,read,5,252.8,211.9,297.4,205.4,165.8,248.4,252.8
+"gbif, asked",way C,read,10,205.8,169.5,243.9,158.4,124.2,195.8,205.8
+"gbif, asked",way C,read,20,174.1,144.6,209.4,126.7,98.87,159.2,174.1
+"gbif, asked",way C,read,30,166.3,137.6,199.5,118.9,92.3,149.5,166.3
+"gbif, asked",way C,read,50,153.4,127.4,183.8,105.9,82.43,134.4,153.4
+"gbif, asked",way C,read,100,146.3,120.3,175.7,98.88,75.28,127.0,146.3
+"gbif, asked",way C,read,200,132.3,109.1,160.2,84.85,63.93,109.9,132.3
+"gbif, asked",way C,read,300,129.1,106.3,155.6,81.7,61.27,105.9,129.1
+"gbif, asked",way C,read,500,119.2,99.51,143.1,71.79,53.96,92.77,119.2
+"gbif, asked",way C,read,1000,116.1,96.81,139.5,68.65,51.28,88.95,116.1
+"gbif, asked",way C,read,2000,113.7,94.51,136.9,66.33,49.49,86.3,113.7
+"gbif, asked",way B,blocks,1,200.6,188.6,217.9,200.6,188.6,217.9,200.6
+"gbif, asked",way B,blocks,2,194.9,182.7,212.4,194.9,182.7,212.4,194.9
+"gbif, asked",way B,blocks,3,187.0,175.2,204.6,187.0,175.2,204.6,187.0
+"gbif, asked",way B,blocks,5,177.9,165.6,195.5,177.9,165.6,195.5,177.9
+"gbif, asked",way B,blocks,10,159.9,147.7,177.4,159.9,147.7,177.4,159.9
+"gbif, asked",way B,blocks,20,143.8,130.7,161.0,143.8,130.7,161.0,143.8
+"gbif, asked",way B,blocks,30,134.7,121.4,152.4,134.7,121.4,152.4,134.7
+"gbif, asked",way B,blocks,50,127.0,112.9,144.7,127.0,112.9,144.7,127.0
+"gbif, asked",way B,blocks,100,121.6,106.1,140.1,121.6,106.1,140.1,121.6
+"gbif, asked",way B,blocks,200,118.9,101.2,139.9,118.9,101.2,139.9,118.9
+"gbif, asked",way B,blocks,300,118.9,100.3,139.9,118.9,100.3,139.9,119.0
+"gbif, asked",way B,blocks,500,114.7,96.68,136.8,114.7,96.68,136.8,114.7
+"gbif, asked",way B,blocks,1000,113.7,95.05,135.4,113.7,95.05,135.4,113.7
+"gbif, asked",way B,blocks,2000,111.8,93.2,134.4,111.8,93.2,134.4,111.8
+"gbif, asked",way B,runs,1,46.27,44.67,47.91,46.27,44.67,47.91,46.27
+"gbif, asked",way B,runs,2,43.27,41.56,45.09,43.27,41.56,45.09,43.27
+"gbif, asked",way B,runs,3,40.31,38.69,42.08,40.31,38.69,42.08,40.31
+"gbif, asked",way B,runs,5,36.94,35.13,38.83,36.94,35.13,38.83,36.94
+"gbif, asked",way B,runs,10,30.53,28.42,32.75,30.53,28.42,32.75,30.53
+"gbif, asked",way B,runs,20,26.01,23.57,29.34,26.01,23.57,29.34,26.01
+"gbif, asked",way B,runs,30,24.5,21.66,29.31,24.5,21.66,29.31,24.42
+"gbif, asked",way B,runs,50,24.5,20.71,29.31,24.5,20.71,29.31,23.99
+"gbif, asked",way B,runs,100,24.5,20.42,29.31,24.5,20.42,29.31,24.37
+"gbif, asked",way B,runs,200,24.5,19.98,29.31,24.5,19.98,29.31,24.42
+"gbif, asked",way B,runs,300,24.5,19.95,29.31,24.5,19.95,29.31,24.75
+"gbif, asked",way B,runs,500,24.5,19.88,29.31,24.5,19.88,29.31,24.79
+"gbif, asked",way B,runs,1000,24.5,19.8,29.31,24.5,19.8,29.31,24.32
+"gbif, asked",way B,runs,2000,24.5,19.78,29.31,24.5,19.78,29.31,24.92
+"gbif, asked","way B, box not logged",read,1,190.3,178.7,206.6,151.9,142.3,165.4,190.3
+"gbif, asked","way B, box not logged",read,2,184.8,172.9,200.9,146.3,136.4,160.0,184.8
+"gbif, asked","way B, box not logged",read,3,177.0,165.4,193.3,138.5,128.9,152.2,177.0
+"gbif, asked","way B, box not logged",read,5,167.9,156.1,184.5,129.5,119.8,143.2,167.9
+"gbif, asked","way B, box not logged",read,10,149.9,138.2,166.1,111.5,101.7,125.1,149.9
+"gbif, asked","way B, box not logged",read,20,134.0,121.7,149.9,95.56,85.37,108.9,134.0
+"gbif, asked","way B, box not logged",read,30,125.0,112.0,141.7,86.54,75.79,100.7,125.0
+"gbif, asked","way B, box not logged",read,50,117.5,103.7,134.9,79.06,67.55,93.86,117.5
+"gbif, asked","way B, box not logged",read,100,112.4,97.27,131.7,73.93,60.72,91.0,112.4
+"gbif, asked","way B, box not logged",read,200,110.6,92.9,131.4,72.11,56.25,90.94,110.4
+"gbif, asked","way B, box not logged",read,300,110.6,92.09,131.4,72.11,55.38,90.94,110.7
+"gbif, asked","way B, box not logged",read,500,106.7,88.62,129.2,68.2,51.57,88.64,106.7
+"gbif, asked","way B, box not logged",read,1000,106.3,87.31,128.4,67.81,50.57,87.66,106.3
+"gbif, asked","way B, box not logged",read,2000,104.8,85.77,127.6,66.3,49.17,86.67,104.8
+"gbif, asked","way B, taxon only",read,1,257.1,241.6,275.6,203.3,197.2,208.9,257.1
+"gbif, asked","way B, taxon only",read,2,246.2,231.0,264.9,192.3,185.7,198.9,246.2
+"gbif, asked","way B, taxon only",read,3,231.8,216.2,250.7,177.9,171.5,184.5,231.8
+"gbif, asked","way B, taxon only",read,5,214.0,198.5,233.6,160.2,153.3,166.8,214.0
+"gbif, asked","way B, taxon only",read,10,179.0,162.8,199.0,125.2,118.0,132.8,179.0
+"gbif, asked","way B, taxon only",read,20,146.2,131.2,165.4,92.41,86.87,97.95,146.2
+"gbif, asked","way B, taxon only",read,30,125.7,111.0,144.5,71.84,66.89,76.64,125.7
+"gbif, asked","way B, taxon only",read,50,105.6,91.13,123.6,51.74,48.92,54.78,105.6
+"gbif, asked","way B, taxon only",read,100,88.65,74.45,106.6,34.83,32.66,37.09,88.65
+"gbif, asked","way B, taxon only",read,200,77.37,63.24,95.47,23.56,22.05,25.24,77.37
+"gbif, asked","way B, taxon only",read,300,73.63,59.37,91.88,19.81,18.57,21.06,73.63
+"gbif, asked","way B, taxon only",read,500,70.24,56.37,87.92,16.42,15.3,17.45,70.24
+"gbif, asked","way B, taxon only",read,1000,67.05,53.14,84.82,13.23,12.49,13.98,67.05
+"gbif, asked","way B, taxon only",read,2000,66.06,52.11,83.95,12.24,11.6,12.89,66.06
+"gbif, asked","way B, taxon and more",read,1,137.0,118.2,165.8,109.6,95.18,133.7,137.0
+"gbif, asked","way B, taxon and more",read,2,133.3,114.4,162.1,106.0,91.55,129.8,133.3
+"gbif, asked","way B, taxon and more",read,3,128.0,109.6,156.6,100.7,86.85,124.2,128.0
+"gbif, asked","way B, taxon and more",read,5,122.0,103.8,151.0,94.68,81.16,117.8,122.0
+"gbif, asked","way B, taxon and more",read,10,110.1,92.58,138.8,82.77,69.71,106.1,110.1
+"gbif, asked","way B, taxon and more",read,20,98.12,81.41,125.7,70.78,58.78,92.47,98.12
+"gbif, asked","way B, taxon and more",read,30,92.19,75.55,119.7,64.85,52.73,87.13,92.19
+"gbif, asked","way B, taxon and more",read,50,85.74,69.14,112.9,58.4,46.22,80.34,85.74
+"gbif, asked","way B, taxon and more",read,100,78.34,62.9,103.8,51.0,39.75,71.62,78.34
+"gbif, asked","way B, taxon and more",read,200,73.37,56.62,101.3,46.04,33.67,68.79,73.37
+"gbif, asked","way B, taxon and more",read,300,71.71,54.69,99.84,44.37,31.94,67.39,71.71
+"gbif, asked","way B, taxon and more",read,500,67.86,51.27,95.12,40.52,28.43,62.63,67.86
+"gbif, asked","way B, taxon and more",read,1000,65.99,49.1,93.89,38.65,26.2,61.68,65.99
+"gbif, asked","way B, taxon and more",read,2000,64.57,47.84,92.53,37.23,25.02,59.84,64.57
+"gbif, asked","way B, no taxon",read,1,420.4,369.6,476.6,296.1,242.6,349.9,307.8
+"gbif, asked","way B, no taxon",read,2,420.4,369.6,476.6,296.1,242.6,349.9,312.0
+"gbif, asked","way B, no taxon",read,3,420.4,369.6,476.6,296.1,242.6,349.9,315.8
+"gbif, asked","way B, no taxon",read,5,420.4,369.6,476.6,296.1,242.6,349.9,323.3
+"gbif, asked","way B, no taxon",read,10,420.4,369.6,476.6,296.1,242.6,349.9,339.0
+"gbif, asked","way B, no taxon",read,20,420.4,369.6,476.6,296.1,242.6,349.9,365.4
+"gbif, asked","way B, no taxon",read,30,420.4,369.6,476.6,296.1,242.6,349.9,383.8
+"gbif, asked","way B, no taxon",read,50,420.4,369.6,476.6,296.1,242.6,349.9,418.2
+"gbif, asked","way B, no taxon",read,100,420.4,369.6,476.6,296.1,242.6,349.9,468.3
+"gbif, asked","way B, no taxon",read,200,420.4,369.6,476.6,296.1,242.6,349.9,512.5
+"gbif, asked","way B, no taxon",read,300,420.4,369.6,476.6,296.1,242.6,349.9,535.4
+"gbif, asked","way B, no taxon",read,500,420.4,369.6,476.6,296.1,242.6,349.9,527.2
+"gbif, asked","way B, no taxon",read,1000,420.4,369.6,476.6,296.1,242.6,349.9,541.0
+"gbif, asked","way B, no taxon",read,2000,420.4,369.6,476.6,296.1,242.6,349.9,536.1
+"gbif, asked","way B, box says all",read,1,186.1,175.7,196.6,181.6,171.3,191.7,186.1
+"gbif, asked","way B, box says all",read,2,178.0,167.0,188.9,173.4,162.6,183.9,178.0
+"gbif, asked","way B, box says all",read,3,167.6,156.8,178.3,163.1,152.2,173.5,167.6
+"gbif, asked","way B, box says all",read,5,154.6,143.4,166.3,150.0,138.9,161.7,154.6
+"gbif, asked","way B, box says all",read,10,130.4,118.3,143.3,125.9,113.9,138.8,130.4
+"gbif, asked","way B, box says all",read,20,109.1,95.3,124.8,104.6,91.03,120.2,109.1
+"gbif, asked","way B, box says all",read,30,96.17,80.92,115.8,91.65,76.35,111.8,96.17
+"gbif, asked","way B, box says all",read,50,85.26,67.52,115.2,80.74,62.85,111.7,85.26
+"gbif, asked","way B, box says all",read,100,82.42,57.98,115.2,77.9,53.14,111.7,81.0
+"gbif, asked","way B, box says all",read,200,82.42,51.69,115.2,77.9,46.86,111.7,80.94
+"gbif, asked","way B, box says all",read,300,82.42,51.14,115.2,77.9,46.63,111.7,85.32
+"gbif, asked","way B, box says all",read,500,79.88,46.09,115.2,75.36,41.41,111.7,78.5
+"gbif, asked","way B, box says all",read,1000,79.88,45.05,115.2,75.36,40.51,111.7,80.23
+"gbif, asked","way B, box says all",read,2000,79.88,44.5,115.2,75.36,39.71,111.7,80.91
+"gbif, asked before",way A,read,1,182.2,125.4,274.5,147.6,94.94,236.9,182.2
+"gbif, asked before",way A,read,2,137.3,116.6,163.3,102.7,87.88,122.0,137.3
+"gbif, asked before",way A,read,3,137.1,114.8,162.0,102.4,86.24,120.1,137.1
+"gbif, asked before",way A,read,5,134.3,111.2,158.9,99.6,82.55,117.6,134.3
+"gbif, asked before",way A,read,10,106.9,89.39,129.4,72.19,60.75,88.82,106.6
+"gbif, asked before",way A,read,20,106.9,86.85,126.1,72.19,57.71,84.5,107.1
+"gbif, asked before",way A,read,30,88.97,75.06,105.6,54.3,46.6,63.76,88.97
+"gbif, asked before",way A,read,50,87.49,74.04,102.6,52.82,45.7,60.89,87.49
+"gbif, asked before",way A,read,100,85.94,72.79,101.3,51.27,44.62,58.64,85.94
+"gbif, asked before",way A,read,200,83.62,71.12,98.45,48.95,43.14,55.9,83.62
+"gbif, asked before",way A,read,300,83.15,70.67,97.73,48.48,42.56,55.25,82.68
+"gbif, asked before",way A,read,500,83.15,70.67,97.72,48.48,42.56,55.25,83.62
+"gbif, asked before",way A,read,1000,82.68,70.36,97.19,48.01,42.17,54.36,82.68
+"gbif, asked before",way A,read,2000,82.68,70.36,97.19,48.01,42.17,54.36,82.68
+"gbif, asked before",way B,read,1,165.0,154.5,177.5,130.3,122.5,138.6,165.0
+"gbif, asked before",way B,read,2,158.5,147.8,170.9,123.8,116.3,131.9,158.5
+"gbif, asked before",way B,read,3,150.9,140.4,163.4,116.2,108.3,124.8,150.9
+"gbif, asked before",way B,read,5,144.4,133.7,156.5,109.8,101.8,117.9,144.4
+"gbif, asked before",way B,read,10,122.4,112.0,134.7,87.78,80.87,95.29,122.4
+"gbif, asked before",way B,read,20,107.5,97.5,119.6,72.86,66.91,79.67,107.5
+"gbif, asked before",way B,read,30,97.82,88.13,109.5,63.15,57.65,69.57,97.82
+"gbif, asked before",way B,read,50,89.53,80.06,101.1,54.86,50.38,60.02,89.53
+"gbif, asked before",way B,read,100,80.86,71.28,92.42,46.19,42.08,50.78,80.86
+"gbif, asked before",way B,read,200,72.81,63.27,84.55,38.14,34.94,41.72,72.81
+"gbif, asked before",way B,read,300,70.89,60.92,83.2,36.22,32.87,40.06,70.89
+"gbif, asked before",way B,read,500,66.93,56.61,79.15,32.26,28.85,36.13,66.93
+"gbif, asked before",way B,read,1000,63.29,53.28,75.22,28.61,25.5,32.28,63.29
+"gbif, asked before",way B,read,2000,62.07,51.97,74.2,27.4,24.13,31.19,62.07
+"gbif, asked before",way C,read,1,181.3,124.5,273.4,146.6,93.94,235.6,181.3
+"gbif, asked before",way C,read,2,136.8,115.8,162.4,102.1,87.11,120.8,136.8
+"gbif, asked before",way C,read,3,134.5,113.2,159.2,99.84,84.33,117.2,134.5
+"gbif, asked before",way C,read,5,132.3,109.4,156.5,97.59,80.77,115.4,132.3
+"gbif, asked before",way C,read,10,103.5,86.51,125.5,68.86,58.13,84.24,103.3
+"gbif, asked before",way C,read,20,103.5,84.57,121.9,68.86,55.18,80.85,103.7
+"gbif, asked before",way C,read,30,85.11,71.58,100.6,50.44,43.11,59.4,85.11
+"gbif, asked before",way C,read,50,81.72,69.14,96.42,47.05,40.81,54.28,81.72
+"gbif, asked before",way C,read,100,77.03,65.03,91.18,42.36,37.0,48.47,77.03
+"gbif, asked before",way C,read,200,70.85,60.11,83.86,36.18,32.04,40.93,70.85
+"gbif, asked before",way C,read,300,69.86,59.11,82.87,35.19,31.06,39.8,69.86
+"gbif, asked before",way C,read,500,66.76,55.97,79.52,32.09,28.17,36.66,66.76
+"gbif, asked before",way C,read,1000,63.17,53.02,75.23,28.5,25.25,32.36,63.17
+"gbif, asked before",way C,read,2000,62.02,51.9,74.15,27.35,24.0,31.18,62.02
+"gbif, asked before",way B,blocks,1,165.0,154.5,177.4,165.0,154.5,177.4,165.0
+"gbif, asked before",way B,blocks,2,158.5,147.7,170.9,158.5,147.7,170.9,158.5
+"gbif, asked before",way B,blocks,3,150.9,140.4,163.4,150.9,140.4,163.4,150.9
+"gbif, asked before",way B,blocks,5,144.4,133.7,156.4,144.4,133.7,156.4,144.4
+"gbif, asked before",way B,blocks,10,122.5,112.0,134.7,122.5,112.0,134.7,122.5
+"gbif, asked before",way B,blocks,20,107.5,97.44,119.5,107.5,97.44,119.5,107.5
+"gbif, asked before",way B,blocks,30,97.72,88.07,109.4,97.72,88.07,109.4,97.72
+"gbif, asked before",way B,blocks,50,89.42,79.93,101.0,89.42,79.93,101.0,89.42
+"gbif, asked before",way B,blocks,100,80.71,71.15,92.23,80.71,71.15,92.23,80.71
+"gbif, asked before",way B,blocks,200,72.57,63.03,84.28,72.57,63.03,84.28,72.57
+"gbif, asked before",way B,blocks,300,70.49,60.54,82.76,70.49,60.54,82.76,70.49
+"gbif, asked before",way B,blocks,500,66.58,56.42,78.78,66.58,56.42,78.78,66.58
+"gbif, asked before",way B,blocks,1000,62.74,52.81,74.77,62.74,52.81,74.77,62.74
+"gbif, asked before",way B,blocks,2000,61.72,51.64,73.83,61.72,51.64,73.83,61.72
+"gbif, asked before",way B,runs,1,40.65,38.45,43.09,40.65,38.45,43.09,40.65
+"gbif, asked before",way B,runs,2,37.02,34.84,39.35,37.02,34.84,39.35,37.02
+"gbif, asked before",way B,runs,3,34.68,32.38,37.17,34.68,32.38,37.17,34.68
+"gbif, asked before",way B,runs,5,31.59,29.43,33.97,31.59,29.43,33.97,31.59
+"gbif, asked before",way B,runs,10,23.99,21.97,26.13,23.99,21.97,26.13,23.99
+"gbif, asked before",way B,runs,20,20.08,18.35,22.13,20.08,18.35,22.13,20.08
+"gbif, asked before",way B,runs,30,17.73,16.27,19.48,17.73,16.27,19.48,17.73
+"gbif, asked before",way B,runs,50,16.42,15.11,17.84,16.42,15.11,17.84,16.42
+"gbif, asked before",way B,runs,100,14.97,13.6,16.47,14.97,13.6,16.47,14.97
+"gbif, asked before",way B,runs,200,14.03,12.73,15.63,14.03,12.73,15.63,14.03
+"gbif, asked before",way B,runs,300,13.85,12.31,15.45,13.85,12.31,15.45,13.85
+"gbif, asked before",way B,runs,500,13.17,11.75,14.82,13.17,11.75,14.82,13.17
+"gbif, asked before",way B,runs,1000,12.41,11.14,13.89,12.41,11.14,13.89,12.41
+"gbif, asked before",way B,runs,2000,12.41,11.08,13.88,12.41,11.08,13.88,12.41
+"gbif, asked before","way B, box not logged",read,1,154.5,144.1,166.7,128.7,120.7,137.2,154.5
+"gbif, asked before","way B, box not logged",read,2,148.0,137.6,159.9,122.2,114.4,130.4,148.0
+"gbif, asked before","way B, box not logged",read,3,140.3,129.7,152.4,114.6,106.4,123.2,140.3
+"gbif, asked before","way B, box not logged",read,5,133.8,123.0,145.4,108.0,100.0,116.4,133.8
+"gbif, asked before","way B, box not logged",read,10,111.8,102.2,123.1,86.06,79.07,93.8,111.8
+"gbif, asked before","way B, box not logged",read,20,96.93,87.64,108.0,71.15,65.1,78.12,96.93
+"gbif, asked before","way B, box not logged",read,30,87.15,78.39,97.88,61.38,55.67,67.8,87.15
+"gbif, asked before","way B, box not logged",read,50,78.82,70.53,89.34,53.05,48.35,58.55,78.82
+"gbif, asked before","way B, box not logged",read,100,69.95,61.76,80.29,44.18,39.97,48.84,69.95
+"gbif, asked before","way B, box not logged",read,200,62.09,53.89,72.3,36.32,33.09,39.9,62.09
+"gbif, asked before","way B, box not logged",read,300,60.16,51.36,71.16,34.39,31.04,38.17,60.16
+"gbif, asked before","way B, box not logged",read,500,56.32,47.7,66.97,30.55,27.27,34.33,56.32
+"gbif, asked before","way B, box not logged",read,1000,53.05,44.29,63.84,27.28,24.22,30.87,53.05
+"gbif, asked before","way B, box not logged",read,2000,51.87,43.11,62.71,26.1,22.87,29.81,51.87
+"stack, asked",way A,read,1,1125.0,1020.0,1240.0,325.0,235.1,425.6,1125.0
+"stack, asked",way A,read,2,1015.0,930.9,1103.0,214.5,145.7,291.5,1015.0
+"stack, asked",way A,read,3,925.0,867.5,987.0,124.6,95.93,164.0,925.0
+"stack, asked",way A,read,5,907.7,854.8,958.1,107.3,83.58,133.2,907.7
+"stack, asked",way A,read,10,870.2,816.4,921.3,69.78,51.9,90.11,870.2
+"stack, asked",way A,read,20,843.9,790.5,895.7,43.52,33.47,55.37,843.9
+"stack, asked",way A,read,30,841.6,788.2,894.1,41.24,31.14,52.87,841.6
+"stack, asked",way A,read,50,841.0,786.7,893.1,40.62,30.31,52.48,841.0
+"stack, asked",way A,read,100,840.4,785.8,892.5,39.98,29.65,51.75,840.4
+"stack, asked",way A,read,200,840.4,785.8,892.5,39.98,29.65,51.74,840.3
+"stack, asked",way A,read,300,840.4,785.8,892.5,39.98,29.65,51.7,840.5
+"stack, asked",way A,read,500,840.1,785.5,892.3,39.76,29.36,51.59,840.1
+"stack, asked",way B,read,1,839.6,784.7,892.1,39.17,28.82,51.12,839.6
+"stack, asked",way B,read,2,839.3,784.7,891.6,38.88,28.57,50.77,839.3
+"stack, asked",way B,read,3,839.2,784.6,891.6,38.82,28.41,50.77,839.2
+"stack, asked",way B,read,5,838.7,784.2,891.0,38.32,27.96,50.22,838.7
+"stack, asked",way B,read,10,837.9,783.4,890.2,37.51,27.64,49.11,837.9
+"stack, asked",way B,read,20,836.7,782.2,889.1,36.34,27.15,47.48,836.7
+"stack, asked",way B,read,30,836.7,781.9,889.1,36.27,26.39,47.31,836.7
+"stack, asked",way B,read,50,835.5,781.0,887.5,35.11,25.7,45.78,835.5
+"stack, asked",way B,read,100,832.7,778.4,884.4,32.29,23.29,42.88,832.7
+"stack, asked",way B,read,200,831.8,777.6,884.0,31.45,22.23,42.26,831.1
+"stack, asked",way B,read,300,831.8,777.6,884.0,31.45,21.95,42.26,832.2
+"stack, asked",way B,read,500,831.8,777.6,883.5,31.45,21.72,42.26,832.2
+"stack, asked",way C,read,1,1125.0,1020.0,1239.0,324.5,234.5,425.2,1125.0
+"stack, asked",way C,read,2,1014.0,930.0,1102.0,213.7,144.8,290.5,1014.0
+"stack, asked",way C,read,3,923.8,866.6,985.5,123.4,94.97,162.5,923.8
+"stack, asked",way C,read,5,906.2,853.3,956.3,105.8,81.98,132.2,906.2
+"stack, asked",way C,read,10,867.6,814.3,918.6,67.23,49.86,87.04,867.6
+"stack, asked",way C,read,20,839.8,786.6,890.8,39.43,30.3,50.15,839.8
+"stack, asked",way C,read,30,837.2,783.5,889.4,36.77,27.25,47.88,837.2
+"stack, asked",way C,read,50,835.5,781.2,887.4,35.11,25.8,45.9,835.5
+"stack, asked",way C,read,100,832.5,778.4,884.3,32.13,23.05,42.49,832.5
+"stack, asked",way C,read,200,831.9,777.8,884.0,31.53,22.39,42.2,831.2
+"stack, asked",way C,read,300,831.9,777.8,884.0,31.53,22.13,42.2,832.3
+"stack, asked",way C,read,500,831.9,777.8,883.5,31.53,21.86,42.2,832.3
+"stack, asked",way B,blocks,1,839.3,784.5,891.8,839.3,784.5,891.8,839.3
+"stack, asked",way B,blocks,2,839.1,784.5,891.4,839.1,784.5,891.4,839.1
+"stack, asked",way B,blocks,3,839.0,784.4,891.4,839.0,784.4,891.4,839.0
+"stack, asked",way B,blocks,5,838.6,784.1,890.9,838.6,784.1,890.9,838.6
+"stack, asked",way B,blocks,10,837.8,783.1,890.3,837.8,783.1,890.3,837.8
+"stack, asked",way B,blocks,20,836.5,782.2,888.9,836.5,782.2,888.9,836.5
+"stack, asked",way B,blocks,30,836.5,781.7,888.9,836.5,781.7,888.9,836.5
+"stack, asked",way B,blocks,50,835.0,780.6,887.0,835.0,780.6,887.0,835.0
+"stack, asked",way B,blocks,100,831.8,777.6,883.6,831.8,777.6,883.6,831.8
+"stack, asked",way B,blocks,200,830.5,776.4,882.3,830.5,776.4,882.3,830.3
+"stack, asked",way B,blocks,300,830.5,776.4,882.3,830.5,776.4,882.3,830.8
+"stack, asked",way B,blocks,500,828.9,775.1,879.9,828.9,775.1,879.9,828.9
+"stack, asked",way B,runs,1,12.21,11.29,13.22,12.21,11.29,13.22,11.53
+"stack, asked",way B,runs,2,12.21,11.29,13.22,12.21,11.29,13.22,11.61
+"stack, asked",way B,runs,3,12.21,11.29,13.22,12.21,11.29,13.22,11.62
+"stack, asked",way B,runs,5,12.21,11.29,13.22,12.21,11.29,13.22,11.47
+"stack, asked",way B,runs,10,12.21,11.29,13.22,12.21,11.29,13.22,11.65
+"stack, asked",way B,runs,20,12.21,11.29,13.22,12.21,11.29,13.22,12.33
+"stack, asked",way B,runs,30,12.21,11.29,13.22,12.21,11.29,13.22,12.45
+"stack, asked",way B,runs,50,12.21,11.29,13.22,12.21,11.29,13.22,13.28
+"stack, asked",way B,runs,100,12.21,11.29,13.22,12.21,11.29,13.22,12.81
+"stack, asked",way B,runs,200,12.21,11.25,13.15,12.21,11.25,13.15,12.81
+"stack, asked",way B,runs,300,12.21,11.23,13.14,12.21,11.23,13.14,12.72
+"stack, asked",way B,runs,500,11.84,10.68,12.88,11.84,10.68,12.88,11.84
+"stack, asked","way B, box not logged",read,1,410.7,352.9,466.9,90.07,64.51,121.5,410.7
+"stack, asked","way B, box not logged",read,2,410.5,352.7,466.1,89.83,64.27,121.3,410.4
+"stack, asked","way B, box not logged",read,3,410.5,352.7,466.0,89.83,64.22,121.3,410.6
+"stack, asked","way B, box not logged",read,5,409.6,352.1,465.0,88.9,63.28,120.3,409.6
+"stack, asked","way B, box not logged",read,10,407.0,350.6,462.6,86.32,62.28,116.6,407.0
+"stack, asked","way B, box not logged",read,20,404.4,348.8,457.5,83.73,61.25,112.0,404.3
+"stack, asked","way B, box not logged",read,30,404.4,348.1,457.3,83.73,59.86,111.4,404.5
+"stack, asked","way B, box not logged",read,50,401.5,346.4,454.1,80.8,58.75,107.2,401.5
+"stack, asked","way B, box not logged",read,100,397.1,342.5,448.8,76.47,54.67,102.7,396.5
+"stack, asked","way B, box not logged",read,200,397.1,341.8,448.7,76.47,54.48,102.5,394.4
+"stack, asked","way B, box not logged",read,300,397.1,341.8,448.7,76.47,54.23,102.5,398.2
+"stack, asked","way B, box not logged",read,500,397.1,341.8,448.7,76.47,54.0,102.5,399.4
+"stack, asked","way B, one attribute",read,1,1010.0,957.3,1062.0,36.95,23.62,53.68,1010.0
+"stack, asked","way B, one attribute",read,2,1010.0,957.0,1062.0,36.6,23.33,53.26,1010.0
+"stack, asked","way B, one attribute",read,3,1010.0,957.0,1062.0,36.52,23.07,53.19,1010.0
+"stack, asked","way B, one attribute",read,5,1009.0,956.5,1061.0,35.94,22.6,52.48,1009.0
+"stack, asked","way B, one attribute",read,10,1008.0,955.3,1060.0,34.73,22.11,50.57,1008.0
+"stack, asked","way B, one attribute",read,20,1007.0,954.4,1058.0,33.25,21.53,48.5,1007.0
+"stack, asked","way B, one attribute",read,30,1007.0,954.4,1058.0,33.21,20.61,48.23,1007.0
+"stack, asked","way B, one attribute",read,50,1005.0,952.7,1056.0,31.93,20.17,46.51,1005.0
+"stack, asked","way B, one attribute",read,100,1002.0,950.7,1054.0,28.94,17.49,43.5,1002.0
+"stack, asked","way B, one attribute",read,200,1002.0,949.5,1054.0,28.38,16.56,43.14,1001.0
+"stack, asked","way B, one attribute",read,300,1002.0,949.3,1054.0,28.38,16.09,43.14,1002.0
+"stack, asked","way B, one attribute",read,500,1002.0,949.3,1054.0,28.38,15.77,43.14,1002.0
+"stack, asked","way B, two or more",read,1,347.1,290.7,401.6,45.54,30.05,64.97,347.1
+"stack, asked","way B, two or more",read,2,347.0,290.5,401.4,45.44,30.01,64.96,347.0
+"stack, asked","way B, two or more",read,3,347.0,290.4,401.4,45.44,29.97,64.92,347.0
+"stack, asked","way B, two or more",read,5,346.9,290.4,401.4,45.34,29.92,64.69,346.7
+"stack, asked","way B, two or more",read,10,346.9,290.3,401.4,45.34,29.92,64.37,347.1
+"stack, asked","way B, two or more",read,20,346.8,290.3,400.5,45.27,29.87,63.76,346.8
+"stack, asked","way B, two or more",read,30,346.6,290.3,400.4,45.09,29.15,63.7,346.6
+"stack, asked","way B, two or more",read,50,345.8,289.5,399.6,44.29,28.54,62.52,345.8
+"stack, asked","way B, two or more",read,100,343.5,288.0,396.3,41.94,26.72,59.98,343.5
+"stack, asked","way B, two or more",read,200,342.0,287.3,394.5,40.48,25.65,58.51,342.0
+"stack, asked","way B, two or more",read,300,342.0,287.3,394.4,40.42,25.21,57.97,342.0
+"stack, asked","way B, two or more",read,500,341.5,287.1,393.8,39.96,24.59,57.37,341.5
+"stack, asked","way B, more than the kind of post",read,1,499.6,439.4,554.9,71.72,52.95,94.49,499.6
+"stack, asked","way B, more than the kind of post",read,2,499.3,439.1,554.6,71.41,52.62,94.33,499.2
+"stack, asked","way B, more than the kind of post",read,3,499.3,438.9,554.6,71.41,52.39,94.06,499.3
+"stack, asked","way B, more than the kind of post",read,5,498.6,438.1,554.1,70.75,52.1,93.3,498.6
+"stack, asked","way B, more than the kind of post",read,10,497.1,437.2,552.8,69.28,51.22,90.98,497.1
+"stack, asked","way B, more than the kind of post",read,20,494.8,435.9,550.9,66.97,50.32,87.9,494.8
+"stack, asked","way B, more than the kind of post",read,30,494.5,434.5,550.0,66.67,48.53,87.68,494.5
+"stack, asked","way B, more than the kind of post",read,50,492.2,431.9,548.4,64.39,47.3,84.48,492.2
+"stack, asked","way B, more than the kind of post",read,100,486.9,427.3,542.3,59.02,42.39,78.95,486.9
+"stack, asked","way B, more than the kind of post",read,200,484.9,425.5,540.8,57.05,40.48,77.33,483.5
+"stack, asked","way B, more than the kind of post",read,300,484.9,425.1,540.4,57.05,39.73,77.33,485.6
+"stack, asked","way B, more than the kind of post",read,500,484.9,424.8,540.4,57.05,39.1,77.33,485.5
+"stack, asked with values",way A,read,1,1215.0,1053.0,1395.0,394.5,241.8,572.1,1215.0
+"stack, asked with values",way A,read,2,980.7,906.5,1082.0,160.2,106.6,248.1,980.7
+"stack, asked with values",way A,read,3,958.5,888.0,1029.0,138.0,92.93,191.7,958.5
+"stack, asked with values",way A,read,5,924.9,869.8,977.7,104.4,78.76,133.2,924.9
+"stack, asked with values",way A,read,10,875.5,824.9,924.7,55.07,40.58,72.77,875.5
+"stack, asked with values",way A,read,20,862.1,809.7,912.5,41.61,31.9,53.78,859.9
+"stack, asked with values",way A,read,30,862.1,808.8,911.7,41.61,31.22,53.66,864.2
+"stack, asked with values",way A,read,50,857.8,804.5,908.1,37.39,28.23,48.03,857.8
+"stack, asked with values",way A,read,100,856.8,803.5,907.0,36.39,27.28,47.19,856.8
+"stack, asked with values",way A,read,200,856.7,803.4,907.0,36.27,27.23,46.81,856.7
+"stack, asked with values",way A,read,300,856.7,803.4,907.0,36.27,27.11,46.79,856.5
+"stack, asked with values",way A,read,500,856.7,803.4,907.0,36.27,27.11,46.79,857.0
+"stack, asked with values",way B,read,1,856.4,802.9,906.9,35.96,26.88,46.54,856.3
+"stack, asked with values",way B,read,2,856.4,802.9,906.9,35.96,26.88,46.52,856.5
+"stack, asked with values",way B,read,3,855.9,802.8,906.5,35.45,26.34,46.07,855.9
+"stack, asked with values",way B,read,5,855.5,802.2,905.9,35.04,26.04,45.73,855.5
+"stack, asked with values",way B,read,10,854.9,801.7,905.4,34.5,25.91,44.75,854.9
+"stack, asked with values",way B,read,20,853.9,800.9,904.6,33.43,25.42,43.36,853.9
+"stack, asked with values",way B,read,30,853.7,800.5,904.3,33.24,24.89,43.02,853.6
+"stack, asked with values",way B,read,50,853.7,800.1,904.0,33.24,24.69,42.9,853.8
+"stack, asked with values",way B,read,100,851.5,798.1,901.1,31.04,23.13,40.03,851.5
+"stack, asked with values",way B,read,200,849.4,796.7,899.6,28.98,21.75,37.83,849.4
+"stack, asked with values",way B,read,300,849.4,795.9,899.6,28.98,21.26,37.4,849.5
+"stack, asked with values",way B,read,500,847.3,794.5,897.4,26.84,19.62,35.32,847.3
+"stack, asked with values",way C,read,1,1215.0,1052.0,1395.0,394.2,241.4,571.9,1215.0
+"stack, asked with values",way C,read,2,978.7,905.1,1080.0,158.3,105.4,244.3,978.7
+"stack, asked with values",way C,read,3,957.0,886.1,1027.0,136.5,91.37,189.9,957.0
+"stack, asked with values",way C,read,5,922.3,867.4,974.5,101.8,77.18,129.4,922.3
+"stack, asked with values",way C,read,10,872.4,821.9,921.3,51.94,38.56,68.5,872.4
+"stack, asked with values",way C,read,20,857.9,805.8,908.0,37.49,28.81,48.34,856.5
+"stack, asked with values",way C,read,30,857.9,804.6,907.2,37.49,27.76,48.12,859.4
+"stack, asked with values",way C,read,50,853.8,800.0,904.1,33.31,24.65,43.45,853.8
+"stack, asked with values",way C,read,100,851.2,797.8,900.8,30.71,22.87,39.87,851.2
+"stack, asked with values",way C,read,200,849.2,796.5,899.3,28.75,21.6,37.58,849.1
+"stack, asked with values",way C,read,300,849.2,795.7,899.3,28.75,21.1,37.27,849.3
+"stack, asked with values",way C,read,500,847.6,794.5,897.3,27.12,19.88,35.5,847.6
+"stack, asked with values",way B,blocks,1,856.2,802.7,906.7,856.2,802.7,906.7,856.0
+"stack, asked with values",way B,blocks,2,856.2,802.7,906.7,856.2,802.7,906.7,856.4
+"stack, asked with values",way B,blocks,3,855.7,802.6,906.3,855.7,802.6,906.3,855.7
+"stack, asked with values",way B,blocks,5,855.4,802.2,905.9,855.4,802.2,905.9,855.4
+"stack, asked with values",way B,blocks,10,854.8,801.6,905.4,854.8,801.6,905.4,854.8
+"stack, asked with values",way B,blocks,20,853.6,800.6,904.4,853.6,800.6,904.4,853.6
+"stack, asked with values",way B,blocks,30,853.6,800.4,903.9,853.6,800.4,903.9,853.3
+"stack, asked with values",way B,blocks,50,853.6,799.8,903.9,853.6,799.8,903.9,853.9
+"stack, asked with values",way B,blocks,100,850.2,796.8,900.1,850.2,796.8,900.1,850.2
+"stack, asked with values",way B,blocks,200,846.2,793.4,896.4,846.2,793.4,896.4,846.2
+"stack, asked with values",way B,blocks,300,846.0,793.0,895.8,846.0,793.0,895.8,846.0
+"stack, asked with values",way B,blocks,500,842.1,789.4,891.5,842.1,789.4,891.5,842.1
+"stack, asked with values",way B,runs,1,11.69,10.97,12.54,11.69,10.97,12.54,10.65
+"stack, asked with values",way B,runs,2,11.69,10.97,12.54,11.69,10.97,12.54,11.27
+"stack, asked with values",way B,runs,3,11.69,10.97,12.54,11.69,10.97,12.54,10.7
+"stack, asked with values",way B,runs,5,11.69,10.97,12.54,11.69,10.97,12.54,10.82
+"stack, asked with values",way B,runs,10,11.69,10.97,12.54,11.69,10.97,12.54,11.14
+"stack, asked with values",way B,runs,20,11.69,10.97,12.54,11.69,10.97,12.54,11.64
+"stack, asked with values",way B,runs,30,11.69,10.97,12.54,11.69,10.97,12.54,11.75
+"stack, asked with values",way B,runs,50,11.69,10.97,12.54,11.69,10.97,12.54,12.7
+"stack, asked with values",way B,runs,100,11.69,10.97,12.54,11.69,10.97,12.54,12.65
+"stack, asked with values",way B,runs,200,11.69,10.97,12.54,11.69,10.97,12.54,12.31
+"stack, asked with values",way B,runs,300,11.69,10.97,12.54,11.69,10.97,12.54,12.56
+"stack, asked with values",way B,runs,500,11.69,10.92,12.5,11.69,10.92,12.5,12.1
+"stack, asked with values","way B, box not logged",read,1,411.9,365.4,459.4,86.93,61.67,117.8,411.6
+"stack, asked with values","way B, box not logged",read,2,411.9,365.4,459.4,86.93,61.67,117.7,412.2
+"stack, asked with values","way B, box not logged",read,3,411.5,364.9,458.8,86.51,61.02,117.6,411.5
+"stack, asked with values","way B, box not logged",read,5,410.6,363.9,457.9,85.6,60.34,116.3,410.6
+"stack, asked with values","way B, box not logged",read,10,408.7,363.2,454.9,83.76,59.94,113.2,408.7
+"stack, asked with values","way B, box not logged",read,20,406.2,360.8,453.0,81.19,58.94,108.8,406.2
+"stack, asked with values","way B, box not logged",read,30,406.0,360.3,451.9,80.98,57.93,108.3,405.5
+"stack, asked with values","way B, box not logged",read,50,406.0,360.0,451.3,80.98,57.42,108.0,406.4
+"stack, asked with values","way B, box not logged",read,100,400.6,354.5,445.1,75.65,54.56,101.0,400.6
+"stack, asked with values","way B, box not logged",read,200,396.7,351.7,441.9,71.72,52.11,95.65,396.0
+"stack, asked with values","way B, box not logged",read,300,396.7,351.3,441.2,71.72,51.49,95.6,397.4
+"stack, asked with values","way B, box not logged",read,500,391.7,346.1,436.4,66.71,47.75,89.49,391.7
+"stack, asked with values","way B, one attribute",read,1,1025.0,974.3,1073.0,32.67,21.29,46.17,1025.0
+"stack, asked with values","way B, one attribute",read,2,1025.0,974.3,1073.0,32.67,21.16,46.05,1025.0
+"stack, asked with values","way B, one attribute",read,3,1024.0,973.9,1073.0,32.19,20.82,45.8,1024.0
+"stack, asked with values","way B, one attribute",read,5,1024.0,973.3,1072.0,31.75,20.47,45.33,1024.0
+"stack, asked with values","way B, one attribute",read,10,1023.0,972.2,1071.0,30.76,20.25,43.41,1023.0
+"stack, asked with values","way B, one attribute",read,20,1022.0,971.7,1070.0,29.73,19.74,42.09,1022.0
+"stack, asked with values","way B, one attribute",read,30,1021.0,971.0,1070.0,29.48,19.19,41.6,1021.0
+"stack, asked with values","way B, one attribute",read,50,1021.0,971.0,1069.0,29.48,18.69,41.59,1022.0
+"stack, asked with values","way B, one attribute",read,100,1019.0,969.3,1067.0,27.1,17.18,38.85,1019.0
+"stack, asked with values","way B, one attribute",read,200,1017.0,967.7,1066.0,25.32,16.05,36.73,1017.0
+"stack, asked with values","way B, one attribute",read,300,1017.0,966.7,1065.0,25.32,15.42,36.58,1017.0
+"stack, asked with values","way B, one attribute",read,500,1016.0,965.8,1063.0,23.68,14.42,34.37,1016.0
+"stack, asked with values","way B, two or more",read,1,375.5,317.5,433.4,45.37,31.29,62.61,375.1
+"stack, asked with values","way B, two or more",read,2,375.5,317.5,433.4,45.37,31.29,62.61,375.9
+"stack, asked with values","way B, two or more",read,3,374.9,317.1,432.8,44.79,30.88,62.34,374.9
+"stack, asked with values","way B, two or more",read,5,374.9,317.1,432.8,44.79,30.88,61.99,374.6
+"stack, asked with values","way B, two or more",read,10,374.9,317.1,432.8,44.79,30.88,61.99,375.3
+"stack, asked with values","way B, two or more",read,20,374.1,317.0,432.4,44.01,30.42,60.82,374.1
+"stack, asked with values","way B, two or more",read,30,374.1,316.6,431.9,43.98,30.35,60.67,374.1
+"stack, asked with values","way B, two or more",read,50,374.1,316.6,431.6,43.98,30.17,60.13,374.2
+"stack, asked with values","way B, two or more",read,100,372.4,315.6,430.1,42.28,29.29,57.73,372.4
+"stack, asked with values","way B, two or more",read,200,369.8,313.5,427.1,39.67,27.15,54.91,369.8
+"stack, asked with values","way B, two or more",read,300,369.3,313.4,425.9,39.19,26.55,54.34,369.3
+"stack, asked with values","way B, two or more",read,500,366.0,309.7,421.9,35.85,23.93,50.17,366.0
+"stack, asked with values","way B, more than the kind of post",read,1,502.1,446.5,555.9,68.53,50.93,90.18,501.8
+"stack, asked with values","way B, more than the kind of post",read,2,502.1,446.5,555.9,68.53,50.93,90.18,502.4
+"stack, asked with values","way B, more than the kind of post",read,3,501.7,446.2,555.5,68.09,50.18,89.73,501.7
+"stack, asked with values","way B, more than the kind of post",read,5,500.9,445.5,555.0,67.37,49.68,89.3,500.9
+"stack, asked with values","way B, more than the kind of post",read,10,499.9,445.2,553.1,66.38,49.48,86.64,499.9
+"stack, asked with values","way B, more than the kind of post",read,20,497.8,443.0,551.2,64.26,48.32,84.15,497.8
+"stack, asked with values","way B, more than the kind of post",read,30,497.2,442.4,550.9,63.59,47.31,83.12,497.0
+"stack, asked with values","way B, more than the kind of post",read,50,497.2,442.3,550.5,63.59,46.58,82.87,497.3
+"stack, asked with values","way B, more than the kind of post",read,100,492.5,438.3,545.8,58.91,43.67,77.02,492.5
+"stack, asked with values","way B, more than the kind of post",read,200,488.2,434.4,541.9,54.59,40.17,72.25,488.0
+"stack, asked with values","way B, more than the kind of post",read,300,488.2,434.4,540.9,54.59,39.37,71.75,488.3
+"stack, asked with values","way B, more than the kind of post",read,500,483.6,429.7,537.9,49.99,35.75,66.96,483.6
+"gbif, 4 times the blocks",way B,read,1,136.8,126.5,152.0,89.36,82.26,100.4,136.8
+"gbif, 4 times the blocks",way B,read,2,134.2,122.8,150.2,86.8,78.69,98.37,134.2
+"gbif, 4 times the blocks",way B,read,3,131.0,120.0,147.0,83.54,75.9,95.08,131.0
+"gbif, 4 times the blocks",way B,read,5,126.2,114.7,142.3,78.77,70.52,90.41,126.2
+"gbif, 4 times the blocks",way B,read,10,117.7,106.3,133.6,70.27,62.55,81.92,117.7
+"gbif, 4 times the blocks",way B,read,20,107.2,95.79,123.1,59.83,51.95,71.49,107.2
+"gbif, 4 times the blocks",way B,read,30,102.5,91.05,118.3,55.13,46.85,66.64,102.5
+"gbif, 4 times the blocks",way B,read,50,97.38,85.77,113.4,49.97,42.12,61.19,97.38
+"gbif, 4 times the blocks",way B,read,100,93.28,81.58,109.2,45.87,37.5,57.9,93.28
+"gbif, 4 times the blocks",way B,read,200,92.43,78.7,109.2,45.02,34.56,57.9,92.43
+"gbif, 4 times the blocks",way B,read,300,92.04,77.45,108.6,44.63,33.07,57.9,92.04
+"gbif, 4 times the blocks",way B,read,500,89.13,75.35,106.0,41.73,30.9,55.73,89.13
+"gbif, 4 times the blocks",way B,read,1000,88.68,73.95,105.4,41.28,29.69,55.23,88.68
+"gbif, 4 times the blocks",way B,read,2000,87.47,73.06,104.7,40.07,28.51,54.17,87.47
+"gbif, 4 times the blocks",way B,runs,1,109.7,104.5,115.3,109.7,104.5,115.3,109.7
+"gbif, 4 times the blocks",way B,runs,2,104.3,97.48,111.9,104.3,97.48,111.9,104.3
+"gbif, 4 times the blocks",way B,runs,3,97.38,92.06,103.2,97.38,92.06,103.2,97.38
+"gbif, 4 times the blocks",way B,runs,5,89.81,82.32,97.43,89.81,82.32,97.43,89.81
+"gbif, 4 times the blocks",way B,runs,10,75.54,69.29,82.56,75.54,69.29,82.56,75.54
+"gbif, 4 times the blocks",way B,runs,20,59.19,53.22,69.64,59.19,53.22,69.64,59.19
+"gbif, 4 times the blocks",way B,runs,30,57.56,49.32,69.47,57.56,49.32,69.47,55.49
+"gbif, 4 times the blocks",way B,runs,50,57.56,46.72,69.47,57.56,46.72,69.47,52.74
+"gbif, 4 times the blocks",way B,runs,100,57.56,46.43,69.47,57.56,46.43,69.47,54.95
+"gbif, 4 times the blocks",way B,runs,200,57.56,46.3,69.47,57.56,46.3,69.47,57.28
+"gbif, 4 times the blocks",way B,runs,300,57.56,46.3,69.47,57.56,46.3,69.47,58.52
+"gbif, 4 times the blocks",way B,runs,500,57.56,46.3,69.47,57.56,46.3,69.47,59.37
+"gbif, 4 times the blocks",way B,runs,1000,57.56,46.3,69.47,57.56,46.3,69.47,60.37
+"gbif, 4 times the blocks",way B,runs,2000,57.56,46.3,69.47,57.56,46.3,69.47,61.79
+"gbif, fewer records",way B,read,1,194.3,182.9,210.3,146.9,137.8,158.7,194.3
+"gbif, fewer records",way B,read,2,188.8,175.1,206.4,141.3,130.5,155.3,188.8
+"gbif, fewer records",way B,read,3,180.9,168.6,198.2,133.5,124.0,146.9,180.9
+"gbif, fewer records",way B,read,5,172.8,159.1,190.4,125.4,114.5,139.0,172.8
+"gbif, fewer records",way B,read,10,156.1,143.3,173.3,108.7,98.92,121.7,156.1
+"gbif, fewer records",way B,read,20,136.3,122.9,153.7,88.87,78.36,101.8,136.3
+"gbif, fewer records",way B,read,30,129.7,116.6,146.5,82.33,71.78,95.53,129.7
+"gbif, fewer records",way B,read,50,123.5,109.6,140.5,76.04,65.44,89.75,123.5
+"gbif, fewer records",way B,read,100,118.5,103.6,137.3,71.07,58.79,86.98,118.5
+"gbif, fewer records",way B,read,200,116.8,99.6,137.0,69.43,54.76,86.88,116.8
+"gbif, fewer records",way B,read,300,116.7,97.55,137.0,69.32,52.92,86.81,116.7
+"gbif, fewer records",way B,read,500,112.7,94.92,133.9,65.26,50.12,84.12,112.7
+"gbif, fewer records",way B,read,1000,111.9,93.29,133.6,64.5,48.45,83.57,111.9
+"gbif, fewer records",way B,read,2000,110.9,92.11,132.9,63.45,47.16,82.42,110.9
+"gbif, fewer records",way B,runs,1,46.04,43.54,49.03,46.04,43.54,49.03,46.04
+"gbif, fewer records",way B,runs,2,42.98,39.94,46.29,42.98,39.94,46.29,42.98
+"gbif, fewer records",way B,runs,3,39.43,37.23,41.76,39.43,37.23,41.76,39.43
+"gbif, fewer records",way B,runs,5,36.5,33.5,39.27,36.5,33.5,39.27,36.5
+"gbif, fewer records",way B,runs,10,30.64,28.4,32.99,30.64,28.4,32.99,30.64
+"gbif, fewer records",way B,runs,20,24.6,21.96,29.05,24.6,21.96,29.05,24.6
+"gbif, fewer records",way B,runs,30,24.42,20.99,28.97,24.42,20.99,28.97,23.54
+"gbif, fewer records",way B,runs,50,24.42,20.59,28.97,24.42,20.59,28.97,23.75
+"gbif, fewer records",way B,runs,100,24.42,20.49,28.97,24.42,20.49,28.97,24.82
+"gbif, fewer records",way B,runs,200,24.42,19.9,28.97,24.42,19.9,28.97,24.29
+"gbif, fewer records",way B,runs,300,24.42,19.85,28.97,24.42,19.85,28.97,24.65
+"gbif, fewer records",way B,runs,500,24.42,19.85,28.97,24.42,19.85,28.97,24.86
+"gbif, fewer records",way B,runs,1000,24.42,19.8,28.97,24.42,19.8,28.97,24.51
+"gbif, fewer records",way B,runs,2000,24.42,19.79,28.97,24.42,19.79,28.97,24.96
+"stack, 4 times the blocks",way B,read,1,827.3,772.4,879.8,26.92,16.89,39.09,827.3
+"stack, 4 times the blocks",way B,read,2,827.2,772.3,879.5,26.79,16.82,39.03,827.1
+"stack, 4 times the blocks",way B,read,3,827.2,772.3,879.5,26.79,16.8,39.03,827.2
+"stack, 4 times the blocks",way B,read,5,827.2,772.3,879.5,26.79,16.8,39.02,827.2
+"stack, 4 times the blocks",way B,read,10,827.2,772.2,879.4,26.79,16.72,38.93,827.2
+"stack, 4 times the blocks",way B,read,20,825.1,770.2,877.4,24.67,16.08,35.48,824.7
+"stack, 4 times the blocks",way B,read,30,825.1,770.2,877.3,24.67,15.7,35.35,825.4
+"stack, 4 times the blocks",way B,read,50,824.0,769.4,876.3,23.59,15.27,33.48,824.0
+"stack, 4 times the blocks",way B,read,100,823.4,768.3,875.2,23.0,14.33,32.62,823.4
+"stack, 4 times the blocks",way B,read,200,819.6,765.7,871.4,19.16,13.03,26.73,819.0
+"stack, 4 times the blocks",way B,read,300,819.6,765.7,871.4,19.16,12.79,26.73,820.1
+"stack, 4 times the blocks",way B,read,500,819.4,765.6,870.8,19.04,12.63,26.05,819.4
+"stack, 4 times the blocks",way B,runs,1,23.02,20.53,26.19,23.02,20.53,26.19,20.68
+"stack, 4 times the blocks",way B,runs,2,23.02,20.53,26.19,23.02,20.53,26.19,20.67
+"stack, 4 times the blocks",way B,runs,3,23.02,20.53,26.19,23.02,20.53,26.19,20.84
+"stack, 4 times the blocks",way B,runs,5,23.02,20.53,26.19,23.02,20.53,26.19,20.63
+"stack, 4 times the blocks",way B,runs,10,23.02,20.53,26.19,23.02,20.53,26.19,21.43
+"stack, 4 times the blocks",way B,runs,20,23.02,20.53,26.19,23.02,20.53,26.19,23.35
+"stack, 4 times the blocks",way B,runs,30,23.02,20.53,26.19,23.02,20.53,26.19,22.79
+"stack, 4 times the blocks",way B,runs,50,23.02,20.53,26.19,23.02,20.53,26.19,24.3
+"stack, 4 times the blocks",way B,runs,100,23.02,20.53,26.19,23.02,20.53,26.19,24.85
+"stack, 4 times the blocks",way B,runs,200,23.02,20.53,26.19,23.02,20.53,26.19,25.41
+"stack, 4 times the blocks",way B,runs,300,23.02,20.53,26.17,23.02,20.53,26.17,25.81
+"stack, 4 times the blocks",way B,runs,500,23.02,20.52,26.17,23.02,20.52,26.17,25.5
+"stack, fewer records",way B,read,1,838.0,783.6,890.0,37.59,27.51,49.51,838.0
+"stack, fewer records",way B,read,2,837.9,783.6,889.8,37.49,27.35,49.46,837.9
+"stack, fewer records",way B,read,3,837.9,783.6,889.8,37.47,27.32,49.37,837.9
+"stack, fewer records",way B,read,5,837.7,783.3,889.7,37.34,27.25,49.31,837.6
+"stack, fewer records",way B,read,10,837.7,783.0,889.7,37.34,27.17,49.31,837.9
+"stack, fewer records",way B,read,20,835.7,781.8,887.8,35.35,26.54,46.52,835.7
+"stack, fewer records",way B,read,30,835.3,781.1,887.3,34.91,25.47,45.88,835.3
+"stack, fewer records",way B,read,50,834.3,779.8,886.1,33.89,24.65,44.39,834.3
+"stack, fewer records",way B,read,100,833.2,778.4,885.0,32.81,23.32,43.42,833.2
+"stack, fewer records",way B,read,200,830.5,775.9,881.8,30.11,21.69,40.9,829.9
+"stack, fewer records",way B,read,300,830.5,775.8,881.7,30.11,20.85,40.9,830.6
+"stack, fewer records",way B,read,500,830.5,775.8,881.7,30.11,20.79,40.9,831.0
+"stack, fewer records",way B,runs,1,12.31,11.27,13.57,12.31,11.27,13.57,11.51
+"stack, fewer records",way B,runs,2,12.31,11.27,13.57,12.31,11.27,13.57,11.71
+"stack, fewer records",way B,runs,3,12.31,11.27,13.57,12.31,11.27,13.57,11.76
+"stack, fewer records",way B,runs,5,12.31,11.27,13.57,12.31,11.27,13.57,11.46
+"stack, fewer records",way B,runs,10,12.31,11.27,13.57,12.31,11.27,13.57,11.89
+"stack, fewer records",way B,runs,20,12.31,11.27,13.57,12.31,11.27,13.57,12.84
+"stack, fewer records",way B,runs,30,12.31,11.27,13.57,12.31,11.27,13.57,12.61
+"stack, fewer records",way B,runs,50,12.31,11.27,13.57,12.31,11.27,13.57,13.44
+"stack, fewer records",way B,runs,100,12.31,11.25,13.56,12.31,11.25,13.56,13.21
+"stack, fewer records",way B,runs,200,12.31,11.12,13.48,12.31,11.12,13.48,12.6
+"stack, fewer records",way B,runs,300,12.31,11.01,13.36,12.31,11.01,13.36,12.39
+"stack, fewer records",way B,runs,500,11.88,10.62,13.15,11.88,10.62,13.15,11.88

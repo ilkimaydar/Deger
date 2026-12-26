@@ -1,0 +1,157 @@
+count,log,what,setting,cost,cost_low,cost_high,worth,worth_low,worth_high,largest_k
+C2,"gbif, last year","recipe, chosen on the other year",nine tenths on records [0.01],162.91,145.6,179.23,8.917,7.142,14.34,2000
+C2,"gbif, last year","recipe, with hindsight",Gaussian clusters [0.01],159.98,144.31,176.52,9.986,8.077,14.67,2000
+C2,"gbif, last year","recipe, the middle one",of 35,204.45,188.85,218.85,0.5,0.5,1.828,2000
+C2,"gbif, last year","recipe, one at random (mean cost)",of 35,206.83,193.72,224.51,0.5,0.5,0.5,2000
+C2,"gbif, last year","general order, chosen on the other year","weave 6 taxon, 3 lon+lat, 3 date ",154.85,131.87,187.06,12.45,4.25,23.26,2000
+C2,"gbif, last year","general order, with hindsight","weave 3 taxon, 0 lon+lat, 0 date ",148.37,130.05,168.61,16.47,10.81,24.4,2000
+C2,"gbif, last year","general order, the middle one",of 60,302.32,255.33,340.5,0.5,0.5,0.5,2000
+C2,"gbif, last year","general order, one at random (mean cost)",of 60,507.95,491.13,527.28,0.5,0.5,0.5,2000
+C2,"gbif, a year earlier","recipe, chosen on the other year",Gaussian clusters [0.01],131.46,113.16,141.04,7.527,6.461,13.02,2000
+C2,"gbif, a year earlier","recipe, with hindsight",nine tenths on records [0.01],124.0,112.05,135.49,9.521,8.256,13.33,2000
+C2,"gbif, a year earlier","recipe, the middle one",of 35,160.58,148.56,175.61,1.599,0.5,2.262,2000
+C2,"gbif, a year earlier","recipe, one at random (mean cost)",of 35,166.77,154.59,180.42,0.5,0.5,1.226,2000
+C2,"gbif, a year earlier","general order, chosen on the other year","weave 3 taxon, 0 lon+lat, 0 date ",91.075,75.714,103.73,45.46,31.88,112.3,2000
+C2,"gbif, a year earlier","general order, with hindsight","weave 6 taxon, 3 lon+lat, 3 date ",81.582,69.83,95.243,94.39,60.04,140.1,2000
+C2,"gbif, a year earlier","general order, the middle one",of 60,152.64,128.47,180.01,2.734,0.5,7.55,2000
+C2,"gbif, a year earlier","general order, one at random (mean cost)",of 60,418.24,401.43,437.86,0.5,0.5,0.5,2000
+C2,"stack, 2020","recipe, chosen on 2019",fixed share of records [0.0001],805.51,750.86,857.6,19.82,0.5,63.05,500
+C2,"stack, 2020","recipe, with hindsight",fixed share of records [0.0001],805.51,750.06,856.54,19.82,6.08,69.52,500
+C2,"stack, 2020","recipe, the middle one",of 35,827.41,769.27,880.39,0.5,0.5,0.5,500
+C2,"stack, 2020","recipe, one at random (mean cost)",of 35,836.02,779.29,887.23,0.5,0.5,0.5,500
+C2,"stack, 2020","general order, chosen on 2019",weave 3 posttypeid ,807.69,752.28,859.1,3.617,0.5,11.1,500
+C2,"stack, 2020","general order, with hindsight",weave 3 posttypeid ,807.69,752.28,858.59,3.617,0.5,11.22,500
+C2,"stack, 2020","general order, the middle one",of 60,842.76,792.7,892.65,0.5,0.5,0.5,500
+C2,"stack, 2020","general order, one at random (mean cost)",of 60,1002.0,942.36,1052.5,0.5,0.5,0.5,500
+C2,"stack, 2019","recipe, chosen on 2020",fixed share of records [0.0001],868.57,778.21,941.11,4.988,0.5,70.12,500
+C2,"stack, 2019","recipe, with hindsight",fixed share of records [0.0001],868.57,777.39,939.42,4.988,0.5,79.1,500
+C2,"stack, 2019","recipe, the middle one",of 35,886.6,792.69,957.28,0.5,0.5,0.5,500
+C2,"stack, 2019","recipe, one at random (mean cost)",of 35,894.37,803.55,963.68,0.5,0.5,0.5,500
+C2,"stack, 2019","general order, chosen on 2020",weave 3 posttypeid ,868.36,778.42,939.2,5.977,0.5,22.6,500
+C2,"stack, 2019","general order, with hindsight",weave 3 posttypeid ,868.36,778.42,939.2,5.977,3.632,23.53,500
+C2,"stack, 2019","general order, the middle one",of 60,909.64,822.85,975.42,0.5,0.5,0.5,500
+C2,"stack, 2019","general order, one at random (mean cost)",of 60,1046.5,953.5,1117.4,0.5,0.5,0.5,500
+C3,"gbif, last year","best of nine recipes, three draws",Gaussian clusters [0.01],159.98,145.15,175.87,9.986,8.134,14.73,2000
+C3,"gbif, last year","best of nine recipes, ten draws",Gaussian clusters [0.01],158.66,146.15,175.88,10.57,8.496,13.21,2000
+C3,"gbif, last year","fixed recipe, ten draws",windows on records [0.01],175.57,160.54,193.96,5.477,3.514,7.318,2000
+C1,"gbif, last year","best recipe, sets of 1 to 4 attributes, ten draws",windows anywhere; 1 to 4 attributes [0.02],164.35,148.23,183.92,8.439,5.962,11.95,2000
+C1,"gbif, last year",Gaussian clusters; 1 to 4 attributes,Gaussian clusters; 1 to 4 attributes [0.05],173.12,159.24,191.24,6.019,4.165,8.342,2000
+C1,"gbif, last year",fixed share of records; 1 to 4 attributes,fixed share of records; 1 to 4 attributes [1e-05],206.03,192.19,222.5,0.5,0.5,1.19,2000
+C1,"gbif, last year",fixed volume; 1 to 4 attributes,fixed volume; 1 to 4 attributes [0.01],189.44,175.13,207.56,2.659,1.544,3.938,2000
+C1,"gbif, last year",log-uniform sides; 1 to 4 attributes,"log-uniform sides; 1 to 4 attributes [-4, 0]",193.34,178.11,209.21,2.175,1.403,3.418,2000
+C1,"gbif, last year",nine tenths on records; 1 to 4 attributes,nine tenths on records; 1 to 4 attributes [0.2],187.03,171.52,206.06,3.012,2.005,4.874,2000
+C1,"gbif, last year",random pairs; 1 to 4 attributes,random pairs; 1 to 4 attributes ['records'],203.52,190.89,221.04,0.5,0.5,1.522,2000
+C1,"gbif, last year",records as corners; 1 to 4 attributes,records as corners; 1 to 4 attributes [0.5],184.33,170.72,201.41,3.5,2.714,4.971,2000
+C1,"gbif, last year",windows anywhere; 1 to 4 attributes,windows anywhere; 1 to 4 attributes [0.02],164.35,148.11,184.38,8.439,5.821,11.82,2000
+C1,"gbif, last year",windows on records; 1 to 4 attributes,windows on records; 1 to 4 attributes [0.03],198.57,183.57,215.0,1.287,0.5,2.493,2000
+C2,"gbif, last year","recipe, sets of 1 to 4 attributes, ten draws, chosen on the other year",windows anywhere; 1 to 4 attributes [0.02],164.35,147.49,185.79,8.439,5.414,11.87,2000
+C2,"gbif, last year","recipe, sets of 1 to 4 attributes, ten draws, with hindsight",windows anywhere; 1 to 4 attributes [0.02],164.35,147.42,183.64,8.439,5.891,11.87,2000
+C2,"gbif, last year","recipe, sets of 1 to 4 attributes, ten draws, the middle one",of 35,201.6,188.21,217.68,0.5,0.5,1.713,2000
+C2,"gbif, last year","recipe, sets of 1 to 4 attributes, ten draws, one at random (mean cost)",of 35,199.21,186.46,216.33,1.19,0.5,2.018,2000
+C1,"gbif, last year","best recipe, groups at random, three draws",windows anywhere; groups at random [0.05],126.8,113.22,144.62,52.79,39.33,365.6,2000
+C1,"gbif, last year",Gaussian clusters; groups at random,Gaussian clusters; groups at random [0.05],142.58,130.7,158.84,21.17,16.96,27.29,2000
+C1,"gbif, last year",fixed share of records; groups at random,fixed share of records; groups at random [0.0001],166.26,153.4,180.94,7.84,6.406,10.85,2000
+C1,"gbif, last year",fixed volume; groups at random,fixed volume; groups at random [0.01],136.17,122.82,152.81,28.17,19.88,47.56,2000
+C1,"gbif, last year",log-uniform sides; groups at random,"log-uniform sides; groups at random [-3, -1]",158.79,144.02,173.69,10.51,8.742,15.2,2000
+C1,"gbif, last year",nine tenths on records; groups at random,nine tenths on records; groups at random [0.2],146.26,133.12,162.99,18.03,15.06,22.51,2000
+C1,"gbif, last year",random pairs; groups at random,random pairs; groups at random ['records'],177.41,166.45,193.15,5.102,4.184,6.095,2000
+C1,"gbif, last year",records as corners; groups at random,records as corners; groups at random [0.05],156.24,143.33,170.83,11.73,9.938,16.06,2000
+C1,"gbif, last year",windows anywhere; groups at random,windows anywhere; groups at random [0.05],126.8,113.22,144.44,52.79,39.26,356.8,2000
+C1,"gbif, last year",windows on records; groups at random,windows on records; groups at random [0.03],149.54,137.22,165.89,15.66,12.92,19.19,2000
+C2,"gbif, last year","recipe, groups at random, three draws, chosen on the other year",windows anywhere; groups at random [0.05],126.8,113.52,145.31,52.79,34.77,343.0,2000
+C2,"gbif, last year","recipe, groups at random, three draws, with hindsight",windows anywhere; groups at random [0.05],126.8,113.39,144.53,52.79,38.91,371.1,2000
+C2,"gbif, last year","recipe, groups at random, three draws, the middle one",of 35,160.97,149.56,176.58,9.612,8.221,11.71,2000
+C2,"gbif, last year","recipe, groups at random, three draws, one at random (mean cost)",of 35,158.57,147.43,174.76,10.61,9.107,12.36,2000
+C3,"gbif, a year earlier","best of nine recipes, three draws",nine tenths on records [0.01],124.0,111.48,135.03,9.521,8.242,13.26,2000
+C3,"gbif, a year earlier","best of nine recipes, ten draws",records as corners [0.01],126.22,115.53,137.4,8.878,7.865,11.08,2000
+C3,"gbif, a year earlier","fixed recipe, ten draws",windows on records [0.01],133.28,122.4,146.5,7.108,5.853,8.528,2000
+C1,"gbif, a year earlier","best recipe, sets of 1 to 4 attributes, ten draws",windows anywhere; 1 to 4 attributes [0.02],133.89,120.03,148.83,6.973,5.253,9.294,2000
+C1,"gbif, a year earlier",Gaussian clusters; 1 to 4 attributes,Gaussian clusters; 1 to 4 attributes [0.05],145.67,132.11,157.88,4.538,2.887,6.355,2000
+C1,"gbif, a year earlier",fixed share of records; 1 to 4 attributes,fixed share of records; 1 to 4 attributes [1e-05],170.48,158.47,184.12,0.5,0.5,1.068,2000
+C1,"gbif, a year earlier",fixed volume; 1 to 4 attributes,fixed volume; 1 to 4 attributes [0.01],151.72,139.19,165.95,2.873,1.88,4.678,2000
+C1,"gbif, a year earlier",log-uniform sides; 1 to 4 attributes,"log-uniform sides; 1 to 4 attributes [-2, 0]",155.17,140.37,168.99,2.389,1.538,4.393,2000
+C1,"gbif, a year earlier",nine tenths on records; 1 to 4 attributes,nine tenths on records; 1 to 4 attributes [0.2],148.03,135.37,161.86,3.768,2.496,5.435,2000
+C1,"gbif, a year earlier",random pairs; 1 to 4 attributes,random pairs; 1 to 4 attributes ['records'],170.15,158.31,183.68,0.5,0.5,1.053,2000
+C1,"gbif, a year earlier",records as corners; 1 to 4 attributes,records as corners; 1 to 4 attributes [0.5],149.1,137.11,161.97,3.461,2.576,5.2,2000
+C1,"gbif, a year earlier",windows anywhere; 1 to 4 attributes,windows anywhere; 1 to 4 attributes [0.02],133.89,119.96,148.84,6.973,5.155,9.208,2000
+C1,"gbif, a year earlier",windows on records; 1 to 4 attributes,windows on records; 1 to 4 attributes [0.03],159.71,147.62,173.08,1.754,1.015,2.523,2000
+C2,"gbif, a year earlier","recipe, sets of 1 to 4 attributes, ten draws, chosen on the other year",windows anywhere; 1 to 4 attributes [0.02],133.89,119.73,150.43,6.973,4.896,9.389,2000
+C2,"gbif, a year earlier","recipe, sets of 1 to 4 attributes, ten draws, with hindsight",windows anywhere; 1 to 4 attributes [0.02],133.89,119.72,149.22,6.973,5.202,9.416,2000
+C2,"gbif, a year earlier","recipe, sets of 1 to 4 attributes, ten draws, the middle one",of 35,165.5,152.19,177.46,0.5,0.5,1.634,2000
+C2,"gbif, a year earlier","recipe, sets of 1 to 4 attributes, ten draws, one at random (mean cost)",of 35,163.77,152.06,176.61,1.138,0.5,1.536,2000
+C1,"gbif, a year earlier","best recipe, groups at random, three draws",windows anywhere; groups at random [0.05],95.896,85.841,106.73,33.78,27.57,43.96,2000
+C1,"gbif, a year earlier",Gaussian clusters; groups at random,Gaussian clusters; groups at random [0.05],115.59,105.85,127.49,13.75,10.81,17.48,2000
+C1,"gbif, a year earlier",fixed share of records; groups at random,fixed share of records; groups at random [0.0001],131.26,120.35,143.63,7.575,6.395,9.498,2000
+C1,"gbif, a year earlier",fixed volume; groups at random,fixed volume; groups at random [0.01],105.07,95.424,117.18,22.17,17.18,27.68,2000
+C1,"gbif, a year earlier",log-uniform sides; groups at random,"log-uniform sides; groups at random [-2, 0]",123.34,111.12,135.6,9.721,8.181,14.03,2000
+C1,"gbif, a year earlier",nine tenths on records; groups at random,nine tenths on records; groups at random [0.2],112.97,103.61,123.99,15.53,13.38,18.49,2000
+C1,"gbif, a year earlier",random pairs; groups at random,random pairs; groups at random ['records'],145.06,135.02,157.13,4.764,3.415,5.708,2000
+C1,"gbif, a year earlier",records as corners; groups at random,records as corners; groups at random [0.05],123.01,111.21,133.97,9.825,8.774,13.16,2000
+C1,"gbif, a year earlier",windows anywhere; groups at random,windows anywhere; groups at random [0.05],95.896,85.956,107.13,33.78,27.52,44.02,2000
+C1,"gbif, a year earlier",windows on records; groups at random,windows on records; groups at random [0.03],117.8,107.93,129.62,12.41,9.929,15.28,2000
+C2,"gbif, a year earlier","recipe, groups at random, three draws, chosen on the other year",windows anywhere; groups at random [0.05],95.896,85.713,107.4,33.78,27.23,43.81,2000
+C2,"gbif, a year earlier","recipe, groups at random, three draws, with hindsight",windows anywhere; groups at random [0.05],95.896,85.48,107.21,33.78,27.82,43.89,2000
+C2,"gbif, a year earlier","recipe, groups at random, three draws, the middle one",of 35,126.5,116.93,139.06,8.801,7.793,10.14,2000
+C2,"gbif, a year earlier","recipe, groups at random, three draws, one at random (mean cost)",of 35,125.77,116.06,137.42,9.006,8.108,10.31,2000
+C4,"gbif, 100 blocks","best of nine recipes, three draws",nine tenths on records [0.01],14.74,13.454,15.743,15.9,12.22,24.42,2000
+C4,"gbif, 100 blocks","fixed recipe, three draws",windows on records [0.01],16.031,15.147,16.982,10.48,8.524,13.61,2000
+C4,"gbif, 100 blocks",best of 60 general orders,"weave 3 taxon, 0 lon+lat, 0 date ",17.067,15.213,18.972,7.991,5.476,11.24,2000
+C4,"gbif, 100 blocks",attribute sets of the manual,manual 0.01,15.657,14.915,16.388,11.82,9.497,16.01,2000
+C4,"gbif, 100 blocks",language model,an open model ,15.382,14.646,16.238,12.92,10.32,16.22,2000
+C4,"gbif, 100 blocks",Hilbert curve, ,24.856,24.226,25.609,0.5,0.5,0.5,2000
+C1,stack,"best of nine recipes, three draws",fixed share of records [0.0001],837.77,783.09,890.09,10.81,0.9891,58.45,500
+C1,stack,"best recipe, sets of 1 to 4 attributes, ten draws",fixed share of records; 1 to 4 attributes [1e-05],834.97,779.87,887.36,57.0,21.43,125.0,500
+C1,stack,Gaussian clusters; 1 to 4 attributes,Gaussian clusters; 1 to 4 attributes [0.01],855.04,800.18,907.5,0.5,0.5,0.5,500
+C1,stack,fixed share of records; 1 to 4 attributes,fixed share of records; 1 to 4 attributes [1e-05],834.97,780.29,887.57,57.0,20.54,115.6,500
+C1,stack,fixed volume; 1 to 4 attributes,fixed volume; 1 to 4 attributes [1e-08],837.1,781.93,890.12,16.09,3.753,61.88,500
+C1,stack,log-uniform sides; 1 to 4 attributes,"log-uniform sides; 1 to 4 attributes [-4, -2]",843.03,788.24,895.22,0.5,0.5,2.482,500
+C1,stack,nine tenths on records; 1 to 4 attributes,nine tenths on records; 1 to 4 attributes [0.01],864.08,809.14,916.25,0.5,0.5,0.5,500
+C1,stack,random pairs; 1 to 4 attributes,random pairs; 1 to 4 attributes ['records'],836.19,781.62,888.53,36.92,10.54,73.47,500
+C1,stack,records as corners; 1 to 4 attributes,records as corners; 1 to 4 attributes [0.5],835.58,780.58,887.83,48.46,14.64,88.52,500
+C1,stack,windows anywhere; 1 to 4 attributes,windows anywhere; 1 to 4 attributes [0.05],853.56,800.61,904.27,0.5,0.5,0.5,500
+C1,stack,windows on records; 1 to 4 attributes,windows on records; 1 to 4 attributes [0.0001],835.49,780.65,887.92,50.18,15.67,89.46,500
+C1,stack,"best recipe, groups at random, three draws",fixed share of records; groups at random [0.0001],834.8,779.79,887.18,59.46,31.21,157.6,500
+C1,stack,Gaussian clusters; groups at random,Gaussian clusters; groups at random [0.01],852.34,797.69,904.81,0.5,0.5,0.5,500
+C1,stack,fixed share of records; groups at random,fixed share of records; groups at random [0.0001],834.8,779.85,886.97,59.46,30.82,142.1,500
+C1,stack,fixed volume; groups at random,fixed volume; groups at random [1e-08],836.14,781.33,888.81,37.86,11.43,74.79,500
+C1,stack,log-uniform sides; groups at random,"log-uniform sides; groups at random [-4, -2]",841.64,787.3,893.97,0.5,0.5,6.763,500
+C1,stack,nine tenths on records; groups at random,nine tenths on records; groups at random [0.01],856.14,801.17,908.03,0.5,0.5,0.5,500
+C1,stack,random pairs; groups at random,random pairs; groups at random ['records'],836.46,782.3,889.03,32.83,9.051,67.29,500
+C1,stack,records as corners; groups at random,records as corners; groups at random [0.5],835.34,780.58,888.06,52.03,17.86,95.18,500
+C1,stack,windows anywhere; groups at random,windows anywhere; groups at random [0.02],855.86,803.5,906.18,0.5,0.5,0.5,500
+C1,stack,windows on records; groups at random,windows on records; groups at random [0.0001],835.23,780.46,887.65,53.48,17.62,103.8,500
+C1,stack,best of 60 general orders,weave 3 posttypeid ,838.73,784.46,891.0,4.911,2.476,10.84,500
+C1,stack,attribute sets of the manual,manual 0.0001,839.13,784.69,891.39,3.253,1.629,5.416,500
+C1,stack,Hilbert curve, ,839.9,785.28,892.36,0.5,0.5,0.5,500
+C5,"stack, small answers","best of nine recipes, three draws",fixed share of records [0.0001],168.32,136.3,207.24,5.454,0.5,112.6,500
+C5,"stack, small answers","best recipe, sets of 1 to 4 attributes, ten draws",fixed share of records; 1 to 4 attributes [1e-05],159.95,129.42,197.85,60.91,16.22,1000.0,500
+C5,"stack, small answers",Gaussian clusters; 1 to 4 attributes,Gaussian clusters; 1 to 4 attributes [0.01],186.08,149.11,232.19,0.5,0.5,0.5,500
+C5,"stack, small answers",fixed share of records; 1 to 4 attributes,fixed share of records; 1 to 4 attributes [1e-05],159.95,129.36,197.9,60.91,16.54,1000.0,500
+C5,"stack, small answers",fixed volume; 1 to 4 attributes,fixed volume; 1 to 4 attributes [1e-08],167.11,136.33,208.74,8.828,0.5,127.2,500
+C5,"stack, small answers",log-uniform sides; 1 to 4 attributes,"log-uniform sides; 1 to 4 attributes [-4, -2]",173.92,141.54,219.12,0.5,0.5,34.0,500
+C5,"stack, small answers",nine tenths on records; 1 to 4 attributes,nine tenths on records; 1 to 4 attributes [0.01],209.94,168.73,260.59,0.5,0.5,0.5,500
+C5,"stack, small answers",random pairs; 1 to 4 attributes,random pairs; 1 to 4 attributes ['records'],164.31,134.3,203.01,18.61,5.434,1000.0,500
+C5,"stack, small answers",records as corners; 1 to 4 attributes,records as corners; 1 to 4 attributes [0.5],163.0,132.54,200.97,30.99,7.332,1000.0,500
+C5,"stack, small answers",windows anywhere; 1 to 4 attributes,windows anywhere; 1 to 4 attributes [0.05],188.15,156.0,228.71,0.5,0.5,0.5,500
+C5,"stack, small answers",windows on records; 1 to 4 attributes,windows on records; 1 to 4 attributes [0.0001],161.08,130.85,199.03,45.83,13.92,1000.0,500
+C5,"stack, small answers","best recipe, groups at random, three draws",fixed share of records; groups at random [0.0001],159.74,129.06,197.48,64.59,17.36,1000.0,500
+C5,"stack, small answers",Gaussian clusters; groups at random,Gaussian clusters; groups at random [0.01],180.59,145.4,225.22,0.5,0.5,1.614,500
+C5,"stack, small answers",fixed share of records; groups at random,fixed share of records; groups at random [0.0001],159.74,129.24,197.33,64.59,17.35,1000.0,500
+C5,"stack, small answers",fixed volume; groups at random,fixed volume; groups at random [1e-08],163.85,133.46,203.03,21.69,7.324,1000.0,500
+C5,"stack, small answers",log-uniform sides; groups at random,"log-uniform sides; groups at random [-4, -2]",173.24,141.31,217.38,0.5,0.5,35.5,500
+C5,"stack, small answers",nine tenths on records; groups at random,nine tenths on records; groups at random [0.01],199.33,160.99,247.3,0.5,0.5,0.5,500
+C5,"stack, small answers",random pairs; groups at random,random pairs; groups at random ['records'],165.32,135.34,203.63,14.46,0.5,149.6,500
+C5,"stack, small answers",records as corners; groups at random,records as corners; groups at random [0.5],163.02,132.78,200.27,30.83,8.252,1000.0,500
+C5,"stack, small answers",windows anywhere; groups at random,windows anywhere; groups at random [0.02],194.38,161.61,233.52,0.5,0.5,0.5,500
+C5,"stack, small answers",windows on records; groups at random,windows on records; groups at random [0.0001],160.86,130.05,199.33,47.94,14.0,1000.0,500
+C5,"stack, small answers",best of 60 general orders,weave plain ,167.86,138.08,204.82,6.546,0.5,23.45,500
+C5,"stack, small answers",attribute sets of the manual,manual 0.0001,169.88,139.77,207.42,0.5,0.5,2.049,500
+C5,"stack, small answers",Hilbert curve, ,169.89,139.73,207.42,0.5,0.5,1.199,500
+C2,"stack, 2020","recipe, sets of 1 to 4 attributes, ten draws, chosen on 2019",fixed share of records; 1 to 4 attributes [1e-05],803.57,748.54,854.97,63.8,13.29,1000.0,500
+C2,"stack, 2020","recipe, sets of 1 to 4 attributes, ten draws, with hindsight",fixed share of records; 1 to 4 attributes [1e-05],803.57,748.39,854.76,63.8,32.18,1000.0,500
+C2,"stack, 2020","recipe, sets of 1 to 4 attributes, ten draws, the middle one",of 35,825.71,769.68,875.61,0.5,0.5,0.5,500
+C2,"stack, 2020","recipe, sets of 1 to 4 attributes, ten draws, one at random (mean cost)",of 35,829.45,773.33,880.86,0.5,0.5,0.5,500
+C2,"stack, 2019","recipe, sets of 1 to 4 attributes, ten draws, chosen on 2020",fixed share of records; 1 to 4 attributes [1e-05],864.95,773.53,936.49,50.69,12.15,306.8,500
+C2,"stack, 2019","recipe, sets of 1 to 4 attributes, ten draws, with hindsight",fixed share of records; 1 to 4 attributes [1e-05],864.95,773.53,935.76,50.69,14.06,370.9,500
+C2,"stack, 2019","recipe, sets of 1 to 4 attributes, ten draws, the middle one",of 35,881.63,789.35,949.75,0.5,0.5,0.5,500
+C2,"stack, 2019","recipe, sets of 1 to 4 attributes, ten draws, one at random (mean cost)",of 35,885.13,791.43,955.09,0.5,0.5,0.5,500

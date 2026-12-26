@@ -1,0 +1,89 @@
+{
+ "machine": "Google Colab, high-memory runtime without a graphics processor, 8 virtual processors, 51 GB of memory, Python 3.13",
+ "made-up data if set": [
+  "WORTH_MIRROR"
+ ],
+ "runs": [
+  {
+   "name": "requests",
+   "minutes": 82,
+   "what": "draws 35,463 requests of GBIF by number, at most eight a second, in two jobs (38 and 44 minutes); their boxes are stored in facts, so this is not needed again",
+   "command": "make_plans.py and requests_gbif.py need a list of numbers that is not published",
+   "alone": false
+  },
+  {
+   "name": "gbif main",
+   "minutes": 16,
+   "what": "first log, main year: all sources, three ways to learn a layout, 2,726 rows",
+   "command": "PYTHONPATH=. python study.py gbif sources plans/study_gbif.json out/gbif_main logged"
+  },
+  {
+   "name": "gbif before",
+   "minutes": 14,
+   "what": "the same one year earlier, with mixtures",
+   "command": "PYTHONPATH=. python study.py gbif sources+mixes plans/study_gbif.json out/gbif_before 'logged before'"
+  },
+  {
+   "name": "gbif mixtures",
+   "minutes": 10,
+   "what": "first log: logged queries beside a recipe, and the rivals",
+   "command": "PYTHONPATH=. python study.py gbif mixes plans/study_gbif.json out/gbif_mixes logged"
+  },
+  {
+   "name": "gbif more",
+   "minutes": 21,
+   "what": "other sizes of block and table, likeness, one example, recipes as users",
+   "command": "PYTHONPATH=. python study.py gbif scale+likeness+example plans/study_gbif.json out/more logged && PYTHONPATH=. python study.py gbif recipes plans/study_gbif.json out/users logged"
+  },
+  {
+   "name": "stack main",
+   "minutes": 52,
+   "what": "second log: all sources and mixtures (17 of the minutes waited for the download of the posts)",
+   "command": "PYTHONPATH=. python study.py stack sources+mixes plans/study_stack.json out/stack_main logged"
+  },
+  {
+   "name": "stack waiting",
+   "minutes": 32,
+   "what": "second log with the queries that wait for a value",
+   "command": "PYTHONPATH=. python study.py stack sources+mixes plans/study_stack.json out/stack_waiting 'logged with values'"
+  },
+  {
+   "name": "added",
+   "minutes": 71,
+   "what": "100 and 10,000 made-up queries on both logs, likeness and other sizes on the second log",
+   "command": "PYTHONPATH=. python study.py gbif sources plans_after/gbif_100.json out/gbif_100 (and the other files of plans_after)",
+   "alone": false
+  },
+  {
+   "name": "seconds",
+   "minutes": 6,
+   "what": "1,000 timed reads on two public object stores, alone on the machine",
+   "command": "PYTHONPATH=. python seconds.py gbif plans/study_gbif.json out/seconds"
+  },
+  {
+   "name": "second count",
+   "minutes": 32,
+   "what": "57 layouts cut again by an independent engine and counted with numpy alone (8 and 24 minutes)",
+   "command": "PYTHONPATH=. python study.py gbif second plans/study_gbif.json out/again (after the main run; the plan names its folder)",
+   "alone": false
+  },
+  {
+   "name": "gbif sets",
+   "minutes": 17.3,
+   "what": "added after the tests: recipes with ten draws, with made-up sets and with single attributes, first log",
+   "command": "PYTHONPATH=. python study_reader.py gbif sources+second plans_reader/gbif_recipes.json out/recipes logged"
+  },
+  {
+   "name": "gbif coarse",
+   "minutes": 10.3,
+   "what": "added after the tests: blocks of a hundred thousand records, first log",
+   "command": "PYTHONPATH=. python study_reader.py gbif sources+second plans_reader/gbif_coarse.json out/coarse logged"
+  },
+  {
+   "name": "stack sets",
+   "minutes": 36.3,
+   "what": "added after the tests: made-up sets, single attributes and small answers, second log",
+   "command": "PYTHONPATH=. python study_reader.py stack sources+second plans_reader/stack_recipes.json out/stack logged"
+  }
+ ]
+}

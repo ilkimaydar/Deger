@@ -1,0 +1,67 @@
+users,recipe,worth,low,high,setting
+windows anywhere,recipe: windows anywhere,2000.0,2000.0,2000.0,[0.4]
+windows anywhere,recipe: records as corners,5.895,1.966,9.645,[0.2]
+windows anywhere,recipe: windows on records,0.5,0.5,4.57,[0.03]
+windows anywhere,recipe: log-uniform sides,15.06,8.478,23.66,"[-4, 0]"
+windows anywhere,recipe: Gaussian clusters,0.5,0.5,3.191,[0.01]
+windows anywhere,recipe: nine tenths on records,52.48,25.02,114.2,[0.05]
+windows anywhere,recipe: fixed volume,0.5,0.5,5.21,[0.0001]
+windows anywhere,recipe: random pairs,740.3,390.2,2000.0,['values']
+windows anywhere,recipe: fixed share of records,6.072,1.983,10.47,[0.0001]
+windows anywhere,best of the others,740.3,390.2,2000.0,random pairs ['values']
+windows anywhere,default order,0.5,0.5,0.5,
+windows on records,recipe: windows anywhere,150.1,138.3,163.3,[0.4]
+windows on records,recipe: records as corners,299.5,273.1,339.1,[0.05]
+windows on records,recipe: windows on records,938.9,892.4,989.7,[0.01]
+windows on records,recipe: log-uniform sides,739.0,690.9,786.6,"[-3, -1]"
+windows on records,recipe: Gaussian clusters,261.3,241.1,285.2,[0.05]
+windows on records,recipe: nine tenths on records,832.7,780.6,883.6,[0.05]
+windows on records,recipe: fixed volume,863.2,814.7,912.9,[1e-08]
+windows on records,recipe: random pairs,179.9,164.8,195.8,['records']
+windows on records,recipe: fixed share of records,145.0,133.2,157.3,[0.001]
+windows on records,best of the others,863.2,819.8,913.4,fixed volume [1e-08]
+windows on records,default order,15.91,8.26,28.16,
+log-uniform sides,recipe: windows anywhere,199.7,180.0,223.2,[0.4]
+log-uniform sides,recipe: records as corners,477.2,421.5,536.3,[0.05]
+log-uniform sides,recipe: windows on records,802.9,706.8,905.9,[0.03]
+log-uniform sides,recipe: log-uniform sides,2000.0,2000.0,2000.0,"[-3, -1]"
+log-uniform sides,recipe: Gaussian clusters,365.2,318.3,409.9,[0.05]
+log-uniform sides,recipe: nine tenths on records,2000.0,985.2,2000.0,[0.05]
+log-uniform sides,recipe: fixed volume,734.0,681.7,830.7,[1e-06]
+log-uniform sides,recipe: random pairs,183.4,162.0,204.3,['records']
+log-uniform sides,recipe: fixed share of records,102.5,84.37,120.6,[0.001]
+log-uniform sides,best of the others,2000.0,985.2,2000.0,nine tenths on records [0.05]
+log-uniform sides,default order,38.21,26.8,44.67,
+records as corners,recipe: windows anywhere,104.7,92.14,119.3,[0.2]
+records as corners,recipe: records as corners,2000.0,939.2,2000.0,[0.05]
+records as corners,recipe: windows on records,288.2,259.6,328.9,[0.03]
+records as corners,recipe: log-uniform sides,647.9,586.3,712.1,"[-4, 0]"
+records as corners,recipe: Gaussian clusters,232.9,210.2,260.0,[0.05]
+records as corners,recipe: nine tenths on records,463.2,406.5,520.5,[0.05]
+records as corners,recipe: fixed volume,332.9,292.6,378.5,[1e-08]
+records as corners,recipe: random pairs,102.6,93.52,118.5,['values']
+records as corners,recipe: fixed share of records,89.87,77.77,105.1,[0.001]
+records as corners,best of the others,647.9,586.3,712.1,"log-uniform sides [-4, 0]"
+records as corners,default order,17.03,11.39,24.93,
+nine tenths on records,recipe: windows anywhere,137.2,117.9,156.2,[0.4]
+nine tenths on records,recipe: records as corners,233.4,214.1,256.2,[0.05]
+nine tenths on records,recipe: windows on records,985.7,893.7,2000.0,[0.03]
+nine tenths on records,recipe: log-uniform sides,890.9,811.5,986.3,"[-2, 0]"
+nine tenths on records,recipe: Gaussian clusters,234.1,214.2,255.9,[0.05]
+nine tenths on records,recipe: nine tenths on records,2000.0,996.4,2000.0,[0.05]
+nine tenths on records,recipe: fixed volume,915.8,830.1,2000.0,[1e-06]
+nine tenths on records,recipe: random pairs,87.57,74.8,105.0,['values']
+nine tenths on records,recipe: fixed share of records,35.44,24.56,43.43,[0.001]
+nine tenths on records,best of the others,985.7,898.5,2000.0,windows on records [0.03]
+nine tenths on records,default order,3.979,0.5,5.618,
+Gaussian clusters,recipe: windows anywhere,2000.0,926.4,2000.0,[0.2]
+Gaussian clusters,recipe: records as corners,515.3,277.4,743.5,[0.05]
+Gaussian clusters,recipe: windows on records,942.6,622.6,2000.0,[0.03]
+Gaussian clusters,recipe: log-uniform sides,2000.0,2000.0,2000.0,"[-2, 0]"
+Gaussian clusters,recipe: Gaussian clusters,2000.0,880.4,2000.0,[0.05]
+Gaussian clusters,recipe: nine tenths on records,2000.0,2000.0,2000.0,[0.2]
+Gaussian clusters,recipe: fixed volume,679.9,336.0,2000.0,[0.0001]
+Gaussian clusters,recipe: random pairs,161.9,117.5,300.3,['values']
+Gaussian clusters,recipe: fixed share of records,0.5,0.5,0.5,[0.0001]
+Gaussian clusters,best of the others,2000.0,2000.0,2000.0,"log-uniform sides [-2, 0]"
+Gaussian clusters,default order,10.14,1.692,13.04,

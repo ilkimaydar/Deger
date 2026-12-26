@@ -1,0 +1,15 @@
+recipe,work,id,how
+windows anywhere,"Beckmann et al., R*-tree, SIGMOD 1990",10.1145/93597.98741,centers uniform in the unit cube; area 1 to 0.001 percent of the space; ratio of the sides 0.25 to 2.25
+windows on records,"Simatis, Bouros et al., Indexicon, 2026",arXiv 2606.04676,"centers are a random sample of the records; every side a fixed share of its dimension (0.01, 0.1 or 1 percent)"
+windows on records,"Liu, Borovica-Gajic et al., benchmark of spatial indexes trained by reinforcement learning, 2025",arXiv 2512.11161,"centers follow the distribution of the data, windows drawn around them"
+log-uniform sides,"Yang and Cong, PLATON, PACMMOD 2023",10.1145/3626742,"if no workload is known: windows that follow the data, height and width from a log-uniform distribution; it is also tested on windows centered on the data"
+fixed volume,"Qi et al., RSMI, PVLDB 2020",10.14778/3407790.3407829,queries follow the distribution of the data; window size and ratio of the sides (0.25 to 4) are varied
+records as corners,"Liu et al., survey of learned multi-dimensional indexes, VLDB Journal 2025",10.1007/s00778-024-00893-6,"100 random records are the lower corners, a random width is added in every dimension"
+nine tenths on records,"Gao et al., LMSFC, PVLDB 2023",10.14778/3603581.3603598 (read as arXiv 2304.12635),"no workload comes with the data, so queries are made: 90 percent centered on records, 10 percent anywhere; widths uniform up to 5 percent of a dimension"
+Gaussian clusters,"Li et al., PAW, ICDE 2022",10.1109/ICDE53745.2022.00014,ten centers and a Gaussian mixture; largest range 10 percent of a dimension; later queries lie within a distance of earlier ones
+Gaussian clusters,"Pai et al., Evaluating Learned Spatial Indexes, 2026",arXiv 2606.19034,Gaussian mixtures whose centers are drawn from the data
+windows on records (with words),"Sheng et al., WISK, PACMMOD 2023",10.1145/3589332,says that no public real workload exists; a random object is the center of a rectangle (four ways to draw it)
+random pairs,"Hellerstein et al., ICDT 1999",10.1007/3-540-49257-7_9,choose at random among all queries that differ in their answer
+"(places people visit, not priced)","WaZI, 2023",arXiv 2310.04268,"centers from check-ins of a social network, widened to a wanted share of the space"
+"(private logs, not public)","Yang et al., Qd-tree, SIGMOD 2020",10.1145/3318464.3389770,two logs of a company's error reports beside a benchmark
+(one private log),"Nathan et al., Flood, SIGMOD 2020",10.1145/3318464.3380579 (read as arXiv 1912.01668),"real queries for the sales table of a company, made-up ones for other tables"

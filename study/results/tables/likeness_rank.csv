@@ -1,0 +1,7 @@
+log,score,spearman,sources
+gbif,frequencies,0.672,46
+gbif,answer_sizes,0.451,46
+gbif,confusion,0.28,46
+stack,frequencies,0.627,46
+stack,answer_sizes,-0.071,46
+stack,confusion,0.554,46

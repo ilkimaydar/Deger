@@ -1,0 +1,31 @@
+log,made-up queries,recipe,cost,low,high,worth,worth_low,worth_high
+stack,100,windows anywhere,839.8,785.2,892.2,0.5,0.5,3.099
+stack,100,records as corners,837.3,782.3,889.9,14.08,4.806,54.27
+stack,100,windows on records,838.7,784.0,891.4,5.039,0.5,20.73
+stack,100,log-uniform sides,848.3,793.9,900.8,0.5,0.5,0.5
+stack,100,Gaussian clusters,839.8,785.4,892.0,0.5,0.5,2.652
+stack,100,nine tenths on records,853.3,799.8,905.1,0.5,0.5,0.5
+stack,100,fixed volume,854.1,801.6,905.4,0.5,0.5,0.5
+stack,100,random pairs,839.5,785.1,891.7,1.275,0.5,5.756
+stack,100,fixed share of records,837.9,783.3,890.3,10.08,5.8,42.1
+stack,100,best recipe,837.3,782.3,889.5,14.08,7.463,55.58
+stack,1000,windows anywhere,839.9,785.6,892.2,0.5,0.5,1.226
+stack,1000,records as corners,840.0,785.3,892.1,0.5,0.5,8.83
+stack,1000,windows on records,857.9,802.7,911.2,0.5,0.5,0.5
+stack,1000,log-uniform sides,863.8,809.3,915.6,0.5,0.5,0.5
+stack,1000,Gaussian clusters,840.5,785.7,892.5,0.5,0.5,2.043
+stack,1000,nine tenths on records,886.8,833.0,937.3,0.5,0.5,0.5
+stack,1000,fixed volume,894.2,840.9,943.5,0.5,0.5,0.5
+stack,1000,random pairs,838.8,784.6,890.9,4.616,0.5,20.86
+stack,1000,fixed share of records,837.8,782.7,890.6,10.87,0.5,58.17
+stack,1000,best recipe,837.8,782.7,890.1,10.87,0.5,58.17
+stack,10000,windows anywhere,839.7,785.4,892.0,0.5,0.5,4.28
+stack,10000,records as corners,839.5,784.8,891.6,1.162,0.5,12.35
+stack,10000,windows on records,873.0,817.3,925.7,0.5,0.5,0.5
+stack,10000,log-uniform sides,869.0,813.9,920.9,0.5,0.5,0.5
+stack,10000,Gaussian clusters,851.8,797.3,904.1,0.5,0.5,0.5
+stack,10000,nine tenths on records,897.6,843.1,948.0,0.5,0.5,0.5
+stack,10000,fixed volume,903.1,849.4,953.2,0.5,0.5,0.5
+stack,10000,random pairs,840.4,786.3,892.6,0.5,0.5,3.411
+stack,10000,fixed share of records,838.4,783.8,890.3,6.258,0.5,60.26
+stack,10000,best recipe,838.4,783.5,890.3,6.258,0.5,60.26

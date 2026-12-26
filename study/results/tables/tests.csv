@@ -1,0 +1,27 @@
+study,test,value,low,high,outcome,p,p_holm,final
+"gbif, asked",H1,9.986,8.142,14.67,held,0.0009995002498750624,0.01199,held
+"gbif, asked",recipe over the best layout without queries,1.078,0.9941,1.158,open,,,
+"gbif, asked",H2,0.8597,0.803,0.9156,held,0.0009995002498750624,0.01199,held
+"gbif, asked",H3,1.01,0.9852,1.036,refuted,0.0079960019990005,0.03498,refuted
+"gbif, asked","H4b, the real queries alone",0.9347,0.8964,0.9778,held,0.004997501249375313,0.03498,held
+"gbif, asked","H4b, widened real queries",0.9678,0.9351,1.005,open,0.07596201899050475,0.15192,open
+"gbif, asked","H4b, moved shapes",0.857,0.777,0.9547,held,0.004997501249375313,0.03498,held
+"gbif, asked before",H1,9.521,8.245,13.43,held,0.0009995002498750624,,
+"gbif, asked before",recipe over the best layout without queries,1.52,1.37,1.65,refuted,,,
+"gbif, asked before",H2,1.226,1.114,1.378,refuted,0.0009995002498750624,,
+"gbif, asked before","H4b, the real queries alone",0.8688,0.8398,0.8971,held,0.0009995002498750624,,
+"gbif, asked before","H4b, widened real queries",0.9431,0.9164,0.9725,held,0.0009995002498750624,,
+"gbif, asked before","H4b, moved shapes",1.18,1.049,1.337,refuted,0.005997001499250375,,
+"stack, asked",H1,10.81,1.055,57.84,open,0.15992003998001,0.15992,open
+"stack, asked",recipe over the best layout without queries,0.9989,0.9964,1.001,open,,,
+"stack, asked",H2,0.9909,0.9854,0.9967,held,0.004997501249375313,0.03498,held
+"stack, asked","H4b, the real queries alone",1.044,1.034,1.055,refuted,0.0009995002498750624,0.01199,refuted
+"stack, asked","H4b, widened real queries",1.044,1.033,1.055,refuted,0.0009995002498750624,0.01199,refuted
+"stack, asked","H4b, moved shapes",1.016,1.007,1.024,refuted,0.0009995002498750624,0.01199,refuted
+"stack, asked with values",H1,10.76,0.5,75.21,open,0.31084457771114443,,
+"stack, asked with values",recipe over the best layout without queries,0.9992,0.9973,1.001,open,,,
+"stack, asked with values",H2,0.9936,0.9886,0.9984,held,0.008995502248875561,,
+"stack, asked with values","H4b, the real queries alone",1.04,1.03,1.052,refuted,0.0009995002498750624,,
+"stack, asked with values","H4b, widened real queries",1.039,1.029,1.051,refuted,0.0009995002498750624,,
+"stack, asked with values","H4b, moved shapes",1.02,1.013,1.028,refuted,0.0009995002498750624,,
+both,H4a,-0.4213,-0.5427,-0.1893,held,0.0079960019990005,0.03498,held

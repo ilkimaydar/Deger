@@ -1,0 +1,33 @@
+{
+ "H1 limit": 50,
+ "H3 k": 1000,
+ "H3 limit": 1.05,
+ "H3 pool": "three to five years",
+ "H4 few": 20,
+ "logs": {
+  "gbif": {
+   "asked": "logged",
+   "asked before": "logged before"
+  },
+  "stack": {
+   "asked": "logged",
+   "asked with values": "logged with values"
+  }
+ },
+ "main log": {
+  "gbif": "asked",
+  "stack": "asked"
+ },
+ "mix recipe": "windows on records",
+ "mix setting": [
+  0.01
+ ],
+ "samples": 2000,
+ "second mix": [
+  "random pairs",
+  [
+   "records"
+  ],
+  10
+ ]
+}

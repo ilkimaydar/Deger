@@ -1,0 +1,15 @@
+# recount_reader.py, run 2026-12-26T02:26:22Z by CP1-END on the rows of run 125, run 126, run 122, CP-134b, CP-135b, CP-136b; numbers in brackets: 95 percent intervals
+same  C2 | gbif, last year | recipe, chosen on the other year                                              here    8.92 [7.1, 14.0]   stored    8.92 [7.1, 14.3]
+same  C2 | gbif, last year | general order, chosen on the other year                                       here   12.46 [3.5, 22.9]   stored   12.45 [4.2, 23.3]
+same  C2 | gbif, a year earlier | recipe, chosen on the other year                                         here    7.53 [6.5, 12.8]   stored    7.53 [6.5, 13.0]
+same  C2 | gbif, a year earlier | general order, chosen on the other year                                  here   45.46 [32.0, 106.6]   stored   45.46 [31.9, 112.3]
+same  C2 | stack, 2020 | recipe, chosen on 2019                                                            here   19.82 [0.5, 60.4]   stored   19.82 [0.5, 63.0]
+same  C2 | stack, 2019 | recipe, chosen on 2020                                                            here    4.99 [0.5, 77.0]   stored    4.99 [0.5, 70.1]
+same  C3 | gbif, last year | best of nine recipes, ten draws                                               here   10.57 [8.5, 13.2]   stored   10.57 [8.5, 13.2]
+same  C1 | gbif, last year | best recipe, sets of 1 to 4 attributes, ten draws                             here    8.44 [6.1, 12.0]   stored    8.44 [6.0, 11.9]
+same  C3 | gbif, a year earlier | best of nine recipes, ten draws                                          here    8.88 [7.9, 11.3]   stored    8.88 [7.9, 11.1]
+same  C1 | gbif, a year earlier | best recipe, sets of 1 to 4 attributes, ten draws                        here    6.97 [5.4, 9.4]   stored    6.97 [5.3, 9.3]
+same  C4 | gbif, 100 blocks | best of nine recipes, three draws                                            here   15.90 [11.9, 25.4]   stored   15.90 [12.2, 24.4]
+same  C4 | gbif, 100 blocks | best of 60 general orders                                                    here    7.99 [5.6, 10.8]   stored    7.99 [5.5, 11.2]
+same  C1 | stack | best recipe, sets of 1 to 4 attributes, ten draws                                       here   57.01 [25.2, 116.4]   stored   57.00 [21.4, 125.0]
+all observed values agree

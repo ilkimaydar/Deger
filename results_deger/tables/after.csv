@@ -1,0 +1,18 @@
+id,what,gbif,before,stack
+groups,"best recipe with made-up sets: each of taxon, place and date (Stack Exchange: each of four attributes) with probability one half","53 [39, 366]","34 [28, 44]","59 [31, 158]"
+groups other,"the same, its setting chosen for the queries of the other year","53 [35, 343]","34 [27, 44]",
+groups middle,the middle one of the 35 settings with made-up sets,"9.6 [8.2, 11.7]","8.8 [7.8, 10.1]",
+vary,"best recipe if every made-up query limits one to four single attributes, drawn by chance","8.4 [6.0, 11.9]","7.0 [5.3, 9.3]","57 [21, 125]"
+vary other,"the same, its setting chosen for the queries of the other year","8.4 [5.4, 11.9]","7.0 [4.9, 9.4]","2020: 64 [13.3, above 500]; 2019: 51 [12.1, 307]"
+other,"best recipe with the same four attributes in every query, its setting chosen for the queries of the other year","8.9 [7.1, 14.3]","7.5 [6.5, 13.0]","2020: 19.8 [below 1, 63]; 2019: 5.0 [below 1, 70]"
+middle,"the middle one of the 35 settings, the same four attributes in every query","below 1 [below 1, 1.83]","1.60 [below 1, 2.26]",2020: below 1; 2019: below 1
+order other,"best general order, chosen for the queries of the other year","12.5 [4.3, 23]","45 [32, 112]","2020: 3.6 [below 1, 11.1]; 2019: 6.0 [below 1, 23]"
+order middle,the middle one of the 60 general orders,below 1,"2.73 [below 1, 7.5]",2020: below 1; 2019: below 1
+ten,"best recipe with the same four attributes in every query, ten draws of every workload in place of three","10.6 [8.5, 13.2]","8.9 [7.9, 11.1]",
+coarse,"best recipe with the same four attributes in every query, blocks of 100,000 records","15.9 [12.2, 24]",,
+coarse order,"best general order, blocks of 100,000 records","8.0 [5.5, 11.2]",,
+coarse manual,"filters of the manual, blocks of 100,000 records","11.8 [9.5, 16.0]",,
+small,"best recipe with the same four attributes in every query, judged by the queries that ask for at most a tenth of the table",,,"5.5 [below 1, 113]"
+small groups,"best recipe with made-up sets, judged by these queries",,,"65 [17.4, above 500]"
+small vary,"best recipe with one to four single attributes, judged by these queries",,,"61 [16.2, above 500]"
+small order,"best general order, judged by these queries",,,"6.5 [below 1, 23]"

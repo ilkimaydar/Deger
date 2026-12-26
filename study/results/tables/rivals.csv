@@ -1,0 +1,65 @@
+study,k,what,beyond,low,high
+"gbif, asked",5,mix,113.4,101.1,129.3
+"gbif, asked",5,alone,130.5,120.9,143.5
+"gbif, asked",5,widened,124.5,114.1,137.1
+"gbif, asked",5,moved shapes,150.1,120.5,183.2
+"gbif, asked",10,mix,101.8,89.29,117.9
+"gbif, asked",10,alone,112.5,103.2,125.6
+"gbif, asked",10,widened,105.4,95.28,119.1
+"gbif, asked",10,moved shapes,126.0,98.46,157.5
+"gbif, asked",20,mix,92.82,79.59,109.6
+"gbif, asked",20,alone,96.45,86.79,109.6
+"gbif, asked",20,widened,92.29,81.54,105.6
+"gbif, asked",20,moved shapes,107.1,81.65,138.4
+"gbif, asked",50,mix,82.49,68.3,100.3
+"gbif, asked",50,alone,79.8,68.55,94.25
+"gbif, asked",100,mix,78.32,62.49,97.54
+"gbif, asked",100,alone,74.59,61.59,90.05
+"gbif, asked before",5,mix,80.83,74.29,88.22
+"gbif, asked before",5,alone,109.8,102.4,117.9
+"gbif, asked before",5,widened,96.52,88.96,104.2
+"gbif, asked before",5,moved shapes,70.14,58.22,83.45
+"gbif, asked before",10,mix,74.73,67.37,83.11
+"gbif, asked before",10,alone,87.78,80.97,95.16
+"gbif, asked before",10,widened,79.83,72.82,87.31
+"gbif, asked before",10,moved shapes,52.02,42.09,64.79
+"gbif, asked before",20,mix,65.72,59.67,72.9
+"gbif, asked before",20,alone,72.86,67.1,79.64
+"gbif, asked before",20,widened,64.54,59.12,70.17
+"gbif, asked before",20,moved shapes,49.47,40.23,60.76
+"gbif, asked before",50,mix,52.24,47.82,56.79
+"gbif, asked before",50,alone,54.86,50.08,59.84
+"gbif, asked before",100,mix,44.87,40.99,49.14
+"gbif, asked before",100,alone,46.19,42.27,50.61
+"stack, asked",5,mix,86.17,69.58,103.0
+"stack, asked",5,alone,38.32,28.06,50.21
+"stack, asked",5,widened,38.58,28.34,50.34
+"stack, asked",5,moved shapes,73.21,58.09,90.61
+"stack, asked",10,mix,77.36,62.32,93.35
+"stack, asked",10,alone,37.51,27.58,49.12
+"stack, asked",10,widened,37.81,28.06,48.69
+"stack, asked",10,moved shapes,63.73,49.56,79.45
+"stack, asked",20,mix,59.67,47.09,73.48
+"stack, asked",20,alone,36.34,27.13,46.85
+"stack, asked",20,widened,37.13,28.03,46.68
+"stack, asked",20,moved shapes,45.42,36.31,56.14
+"stack, asked",50,mix,44.78,33.71,57.47
+"stack, asked",50,alone,35.11,25.67,46.03
+"stack, asked",100,mix,34.21,24.32,45.59
+"stack, asked",100,alone,32.29,23.34,42.89
+"stack, asked with values",5,mix,78.21,62.7,94.64
+"stack, asked with values",5,alone,35.04,25.99,45.38
+"stack, asked with values",5,widened,35.35,26.28,45.62
+"stack, asked with values",5,moved shapes,63.07,48.44,79.73
+"stack, asked with values",10,mix,72.88,58.53,88.34
+"stack, asked with values",10,alone,34.5,26.06,44.55
+"stack, asked with values",10,widened,34.75,26.37,44.71
+"stack, asked with values",10,moved shapes,49.4,37.47,63.28
+"stack, asked with values",20,mix,53.61,41.38,66.83
+"stack, asked with values",20,alone,33.43,25.34,42.96
+"stack, asked with values",20,widened,33.66,25.83,42.57
+"stack, asked with values",20,moved shapes,39.41,31.46,48.43
+"stack, asked with values",50,mix,40.73,30.1,53.3
+"stack, asked with values",50,alone,33.38,24.99,43.39
+"stack, asked with values",100,mix,32.43,23.6,42.04
+"stack, asked with values",100,alone,31.04,23.18,39.89

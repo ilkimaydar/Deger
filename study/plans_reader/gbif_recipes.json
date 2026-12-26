@@ -1,0 +1,6991 @@
+{
+ "asked": {
+  "asked": [
+   "asked",
+   "2025-12-01",
+   52,
+   "logged"
+  ],
+  "asked before": [
+   "logged",
+   "2024-12-01",
+   52,
+   "logged before"
+  ]
+ },
+ "blocks": 2441,
+ "example": {
+  "draws": 12,
+  "k": 1000,
+  "pool": "example"
+ },
+ "files": [
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005657",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007874",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009968",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008037",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008090",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000591",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008592",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001701",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/009362",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000552",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004090",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008349",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003021",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/000666",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002051",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005828",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008788",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003301",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/003600",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/002402",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008325",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/005961",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008158",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/001999",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/007724",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/008917",
+  "https://gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com/occurrence/2026-12-01/occurrence.parquet/004619"
+ ],
+ "fresh": {
+  "logged": [
+   [
+    1,
+    48
+   ],
+   [
+    2,
+    48
+   ],
+   [
+    3,
+    48
+   ],
+   [
+    5,
+    48
+   ],
+   [
+    10,
+    48
+   ],
+   [
+    20,
+    48
+   ],
+   [
+    30,
+    48
+   ],
+   [
+    50,
+    48
+   ],
+   [
+    100,
+    48
+   ],
+   [
+    200,
+    24
+   ],
+   [
+    300,
+    24
+   ],
+   [
+    500,
+    12
+   ],
+   [
+    1000,
+    12
+   ],
+   [
+    2000,
+    12
+   ]
+  ],
+  "others": [
+   [
+    1,
+    24
+   ],
+   [
+    2,
+    24
+   ],
+   [
+    3,
+    24
+   ],
+   [
+    5,
+    24
+   ],
+   [
+    10,
+    24
+   ],
+   [
+    20,
+    24
+   ],
+   [
+    30,
+    24
+   ],
+   [
+    50,
+    24
+   ],
+   [
+    100,
+    24
+   ],
+   [
+    200,
+    24
+   ],
+   [
+    300,
+    24
+   ],
+   [
+    500,
+    12
+   ],
+   [
+    1000,
+    12
+   ],
+   [
+    2000,
+    12
+   ]
+  ]
+ },
+ "fresh pools": {
+  "logged": [
+   "asked"
+  ],
+  "logged before": [
+   "asked before"
+  ]
+ },
+ "in a row": [
+  100,
+  300
+ ],
+ "largest share": 0.55,
+ "log seeds": 12,
+ "made": 1000,
+ "mix draws": {
+  "logged": 48,
+  "logged before": 24
+ },
+ "mix k": [
+  5,
+  10,
+  20,
+  50,
+  100
+ ],
+ "mix recipe": "windows on records",
+ "mix setting": [
+  0.01
+ ],
+ "mix weight": 20,
+ "old": [
+  100,
+  300,
+  1000
+ ],
+ "old draws": 12,
+ "older pools": {
+  "eight to nine years": [
+   "asked"
+  ],
+  "one to two years": [
+   "asked"
+  ],
+  "three to five years": [
+   "asked"
+  ]
+ },
+ "only": [
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.02
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.1
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere",
+   [
+    0.4
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.0001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.03
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records",
+   [
+    0.1
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    -2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -4,
+    0
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "log-uniform sides",
+   [
+    -2,
+    0
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-08
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    1e-06
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.0001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed volume",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "records as corners",
+   [
+    0.5
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "nine tenths on records",
+   [
+    0.2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "Gaussian clusters",
+   [
+    0.2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "values"
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "random pairs",
+   [
+    "records"
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-06
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    1e-05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.0001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.02
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows anywhere; 1 to 4 attributes",
+   [
+    0.4
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.03
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "windows on records; 1 to 4 attributes",
+   [
+    0.1
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    -2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -4,
+    0
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -3,
+    -1
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "log-uniform sides; 1 to 4 attributes",
+   [
+    -2,
+    0
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-08
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed volume; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "records as corners; 1 to 4 attributes",
+   [
+    0.5
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "nine tenths on records; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; 1 to 4 attributes",
+   [
+    0.2
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "values"
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "random pairs; 1 to 4 attributes",
+   [
+    "records"
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-06
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    1e-05
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.0001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.001
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   3
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   4
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   5
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   6
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   7
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   8
+  ],
+  [
+   "recipe",
+   "fixed share of records; 1 to 4 attributes",
+   [
+    0.01
+   ],
+   9
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.02
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.02
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.02
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.1
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.1
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.1
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.4
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.4
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows anywhere; groups at random",
+   [
+    0.4
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.0001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.0001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.0001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.03
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.03
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.03
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.1
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.1
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "windows on records; groups at random",
+   [
+    0.1
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -4,
+    -2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -4,
+    -2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -4,
+    -2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -4,
+    0
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -4,
+    0
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -4,
+    0
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -3,
+    -1
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -3,
+    -1
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -3,
+    -1
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -2,
+    0
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -2,
+    0
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "log-uniform sides; groups at random",
+   [
+    -2,
+    0
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    1e-08
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    1e-08
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    1e-08
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    1e-06
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    1e-06
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    1e-06
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    0.0001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    0.0001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    0.0001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed volume; groups at random",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.5
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.5
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "records as corners; groups at random",
+   [
+    0.5
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "nine tenths on records; groups at random",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "nine tenths on records; groups at random",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "nine tenths on records; groups at random",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "nine tenths on records; groups at random",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "nine tenths on records; groups at random",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "nine tenths on records; groups at random",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "nine tenths on records; groups at random",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "nine tenths on records; groups at random",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "nine tenths on records; groups at random",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; groups at random",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; groups at random",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; groups at random",
+   [
+    0.01
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; groups at random",
+   [
+    0.05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; groups at random",
+   [
+    0.05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; groups at random",
+   [
+    0.05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; groups at random",
+   [
+    0.2
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; groups at random",
+   [
+    0.2
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "Gaussian clusters; groups at random",
+   [
+    0.2
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "random pairs; groups at random",
+   [
+    "values"
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "random pairs; groups at random",
+   [
+    "values"
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "random pairs; groups at random",
+   [
+    "values"
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "random pairs; groups at random",
+   [
+    "records"
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "random pairs; groups at random",
+   [
+    "records"
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "random pairs; groups at random",
+   [
+    "records"
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    1e-06
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    1e-06
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    1e-06
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    1e-05
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    1e-05
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    1e-05
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    0.0001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    0.0001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    0.0001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    0.001
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    0.001
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    0.001
+   ],
+   2
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    0.01
+   ],
+   0
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    0.01
+   ],
+   1
+  ],
+  [
+   "recipe",
+   "fixed share of records; groups at random",
+   [
+    0.01
+   ],
+   2
+  ]
+ ],
+ "pools": {
+  "eight to nine years": [
+   "eight to nine years"
+  ],
+  "example": [
+   "example"
+  ],
+  "logged": [
+   "logged"
+  ],
+  "logged before": [
+   "before"
+  ],
+  "one to two years": [
+   "before"
+  ],
+  "three to five years": [
+   "three to five years"
+  ]
+ },
+ "records": 10000000,
+ "requests": [
+  "facts/requests_1.json.xz",
+  "facts/requests_2.json.xz"
+ ],
+ "rivals up to": 20,
+ "scale blocks": 4,
+ "scale draws": 12,
+ "scale records": 2500000,
+ "second": {
+  "names": [
+   [
+    "default order",
+    "",
+    "",
+    0
+   ],
+   [
+    "recipe",
+    "Gaussian clusters",
+    [
+     0.01
+    ],
+    3
+   ],
+   [
+    "recipe",
+    "windows on records",
+    [
+     0.01
+    ],
+    5
+   ],
+   [
+    "recipe",
+    "fixed share of records; 1 to 4 attributes",
+    [
+     0.0001
+    ],
+    0
+   ],
+   [
+    "recipe",
+    "fixed volume; 1 to 4 attributes",
+    [
+     0.0001
+    ],
+    1
+   ],
+   [
+    "recipe",
+    "Gaussian clusters; 1 to 4 attributes",
+    [
+     0.01
+    ],
+    0
+   ],
+   [
+    "recipe",
+    "windows on records; groups at random",
+    [
+     0.01
+    ],
+    0
+   ]
+  ],
+  "run": "out/recipes",
+  "threads": 5
+ },
+ "second mix": [
+  "random pairs",
+  [
+   "records"
+  ],
+  10
+ ],
+ "seconds": {
+  "connections": 16,
+  "file bytes": 27000000,
+  "files": [
+   "/occurrence/2026-12-01/occurrence.parquet/000392",
+   "/occurrence/2026-12-01/occurrence.parquet/000830",
+   "/occurrence/2026-12-01/occurrence.parquet/001509",
+   "/occurrence/2026-12-01/occurrence.parquet/001829",
+   "/occurrence/2026-12-01/occurrence.parquet/002030",
+   "/occurrence/2026-12-01/occurrence.parquet/002545",
+   "/occurrence/2026-12-01/occurrence.parquet/002930",
+   "/occurrence/2026-12-01/occurrence.parquet/004497",
+   "/occurrence/2026-12-01/occurrence.parquet/004889",
+   "/occurrence/2026-12-01/occurrence.parquet/005727",
+   "/occurrence/2026-12-01/occurrence.parquet/007461",
+   "/occurrence/2026-12-01/occurrence.parquet/008115"
+  ],
+  "fresh": [
+   10,
+   30,
+   100
+  ],
+  "hosts": [
+   "gbif-open-data-eu-central-1.s3.eu-central-1.amazonaws.com",
+   "gbif-open-data-us-east-1.s3.us-east-1.amazonaws.com"
+  ],
+  "limit": 1500,
+  "orders": [],
+  "piece": 100000,
+  "queries": 100
+ },
+ "seed": 41003,
+ "seeds": 10,
+ "series": [
+  "in a row"
+ ],
+ "series logs": [
+  "asked"
+ ],
+ "shares": [
+  1e-06,
+  1e-05,
+  0.0001,
+  0.001,
+  0.01
+ ],
+ "templates": {
+  "manual": [
+   [
+    "taxon"
+   ],
+   [
+    "taxon"
+   ],
+   [
+    "taxon"
+   ],
+   [
+    "taxon"
+   ],
+   [
+    "lon",
+    "lat"
+   ],
+   [
+    "lon",
+    "lat"
+   ],
+   [
+    "lon",
+    "lat"
+   ],
+   [
+    "date"
+   ],
+   [
+    "date"
+   ],
+   [
+    "taxon",
+    "lon",
+    "lat"
+   ]
+  ]
+ },
+ "threads": 8,
+ "users": [
+  [
+   "windows anywhere",
+   [
+    0.1
+   ]
+  ],
+  [
+   "windows on records",
+   [
+    0.01
+   ]
+  ],
+  [
+   "log-uniform sides",
+   [
+    -3,
+    -1
+   ]
+  ],
+  [
+   "records as corners",
+   [
+    0.05
+   ]
+  ],
+  [
+   "nine tenths on records",
+   [
+    0.05
+   ]
+  ],
+  [
+   "Gaussian clusters",
+   [
+    0.05
+   ]
+  ]
+ ],
+ "users asked": 3000,
+ "users draws": 8,
+ "users fresh": [
+  1,
+  3,
+  10,
+  30,
+  100,
+  300,
+  1000
+ ],
+ "ways": "B",
+ "widths": [
+  0.001,
+  0.01,
+  0.03,
+  0.1
+ ],
+ "written": "facts/written.json"
+}

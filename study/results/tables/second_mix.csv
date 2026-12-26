@@ -1,0 +1,21 @@
+study,k,recipe,cost,cost_low,cost_high,worth,worth_low,worth_high,recipe_worth,recipe_low,recipe_high,sum,larger
+"gbif, asked",5,random pairs,166.3,154.2,182.9,7.831,6.803,9.517,0.5,0.5,0.5,5.5,5
+"gbif, asked",10,random pairs,154.2,142.0,171.3,12.79,11.23,14.85,0.5,0.5,0.5,10.5,10
+"gbif, asked",20,random pairs,140.7,128.2,158.2,23.04,20.88,25.62,0.5,0.5,0.5,20.5,20
+"gbif, asked",50,random pairs,123.0,109.4,140.3,87.53,67.49,1019.0,0.5,0.5,0.5,50.5,50
+"gbif, asked",100,random pairs,117.2,102.0,135.4,404.0,175.3,4000.0,0.5,0.5,0.5,100.5,100
+"gbif, asked before",5,random pairs,137.2,126.4,150.2,6.278,5.476,7.232,0.5,0.5,0.5,5.5,5
+"gbif, asked before",10,random pairs,123.1,112.4,135.9,9.791,8.66,11.55,0.5,0.5,0.5,10.5,10
+"gbif, asked before",20,random pairs,109.7,98.97,122.1,18.12,15.08,21.17,0.5,0.5,0.5,20.5,20
+"gbif, asked before",50,random pairs,88.9,79.35,100.3,52.58,46.92,60.56,0.5,0.5,0.5,50.5,50
+"gbif, asked before",100,random pairs,79.36,70.14,90.71,113.8,103.5,127.6,0.5,0.5,0.5,100.5,100
+"stack, asked",5,random pairs,837.9,783.8,890.2,10.3,3.338,41.46,3.977,0.5,20.49,9.0,5
+"stack, asked",10,random pairs,836.7,782.6,888.7,20.61,10.51,59.5,3.977,0.5,20.49,14.0,10
+"stack, asked",20,random pairs,834.9,780.5,887.0,57.37,31.95,90.47,3.977,0.5,20.49,24.0,20
+"stack, asked",50,random pairs,833.2,779.2,885.5,87.07,67.78,1000.0,3.977,0.5,20.49,54.0,50
+"stack, asked",100,random pairs,830.6,776.1,882.5,1000.0,182.9,1000.0,3.977,0.5,20.49,104.0,100
+"stack, asked with values",5,random pairs,855.1,801.9,905.1,8.727,0.5,56.18,2.792,0.5,20.59,7.8,5
+"stack, asked with values",10,random pairs,854.0,801.2,903.8,18.18,4.072,81.1,2.792,0.5,20.59,12.8,10
+"stack, asked with values",20,random pairs,852.2,799.0,902.5,79.78,35.09,154.7,2.792,0.5,20.59,22.8,20
+"stack, asked with values",50,random pairs,851.5,798.0,902.2,99.46,60.38,227.8,2.792,0.5,20.59,52.8,50
+"stack, asked with values",100,random pairs,849.4,796.5,899.5,199.6,145.7,433.7,2.792,0.5,20.59,102.8,100

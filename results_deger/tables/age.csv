@@ -1,0 +1,12 @@
+requests,k,cost,worth
+one to two years old,100,124.1,"76 [45, 99]"
+one to two years old,300,126.2,"58 [26, 123]"
+one to two years old,1000,128.1,"47 [20, 139]"
+three to five years old,100,123.1,"86 [58, 381]"
+three to five years old,300,120.6,"149 [43, 383]"
+three to five years old,1000,115.9,"479 [304, above 2,000]"
+eight to nine years old,100,126.0,"59 [36, 89]"
+eight to nine years old,300,131.8,"37 [17.2, 83]"
+eight to nine years old,1000,133.4,"33 [13.3, 95]"
+"in a row, from the year before",100,135.3,"29 [21, 46]"
+"in a row, from the year before",300,126.0,"59 [33, 324]"
