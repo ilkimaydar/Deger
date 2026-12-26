@@ -32,4 +32,8 @@ At 2026-12-26T03:17:49Z the loading was made slower (`load_sky_gently.py`, run 1
 
 ## Third log, how it ended (2026-12-26T13:10:10Z)
 Run 141c loaded the last of the 500 parts (its line at 28,620 s) and was ended by its own clock while it computed; nothing of it was read. Run 141d took over the 500 parts and computed everything again with the same hashed programs, plan and list (return code 0, 16.7 minutes). The checksums were compared before the result was opened.
-Added after the result was known, without a verdict: `sky_after.py` with two tables (costs beyond the answers for a figure; the later queries whose box stands in the log; every setting against the Hilbert curve), and `second_count_sky.py`. For this repository `sky_ways.py` came in addition: the two other ways to learn a layout, from the stored sums. Nothing sealed was changed.
+Added after the result was known, without a verdict: `sky_after.py` with two tables (costs beyond the answers for a figure; the later queries whose box stands in the log; every setting against the Hilbert curve), and `second_count_sky.py`. Nothing sealed was changed.
+
+- 2026-12-26T13:52:57Z: the third log was also counted with the two other ways of learning, which its plan did not ask for (stored costs, after the result, no verdict; `sky_ways.py`). Sealed files unchanged.
+
+- 2026-12-26T14:58:12Z: one count added after the tests, without a verdict (single samples of logged queries against the best recipe; `samples_after.py`), and one rule for the tables (no worth where the measured curve ends above its start). Sealed plans and programs unchanged: each one has its last checksum in `CHECKSUMS.txt` (older lines of that file belong to earlier states of the same programs).

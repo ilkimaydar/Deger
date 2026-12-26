@@ -2,7 +2,7 @@
  "name": "Deger",
  "package": "deger",
  "summary": "how many logged queries a made-up workload is worth when the blocks of a table are arranged after it",
- "version": "0.1.0",
+ "version": "0.1.1",
  "year": 2026,
  "license": "MIT",
  "license_texts": "CC-BY-4.0",

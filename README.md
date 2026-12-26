@@ -12,11 +12,11 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Deger-demo)
 <!-- end -->
 
-**Deger** (from Turkish *değer*, worth) is for people who cluster or partition large tables, and for people who test such methods. A query reads every block (row group, micro-partition, file) that may hold an answer, so it matters which records share a block, and that depends on the queries. Where no log is at hand, somebody writes a generator. Is this any good? Deger answers in a unit that everybody understands: a workload that is worth ten leads to blocks as good as ten logged queries do. On the download requests of a public archive a thousand made-up queries were worth about ten logged ones, as long as every one of them limited all four main attributes, as the recipes of the literature do with theirs. When taxon, place and date each stood in a query with probability one half, they were worth 53 [39, 366], and 34 [28, 44] a year earlier (95 percent intervals in brackets). On a third log, queries on a survey of the sky, the same way of learning gave a higher and less certain number: 72 [36, 234]. In all these cases we picked the best recipe afterwards, a choice that nobody has beforehand.
+**Deger** (from Turkish *değer*, worth) is for people who cluster or partition large tables, and for people who test such methods. A query reads every block (row group, micro-partition, file) that may hold an answer, so it matters which records share a block, and that depends on the queries. Where no log is at hand, somebody writes a generator. Is this any good? Deger answers in a unit that everybody understands: a workload that is worth ten leads to blocks as good as ten logged queries do. On the download requests of a public archive a thousand made-up queries were worth about ten logged ones, as long as every one of them limited all four main attributes, as the recipes of the literature do with theirs. In data read they saved about half of what a thousand logged queries save (51 percent, a year earlier 45; both counted from a Hilbert curve, which needs no query). When taxon, place and date each stood in a query with probability one half, they were worth 53 [39, 366], and 34 [28, 44] a year earlier (95 percent intervals in brackets). On a third log, queries on a survey of the sky, the same way of learning gave a higher and less certain number, 72 [36, 234], and behind it stand two opposite answers: above 2,000 for the 5,835 queries with a box that the log does not hold, about one for the 158 others. In all these cases we picked the best recipe afterwards, a choice that nobody has beforehand.
 
-<p align="center"><img src="results_deger/figures/worth.png" width="760" alt="Left: blocks that a later request to GBIF reads, by the number of logged requests after which they were cut; it falls from 201 to 113. The best recipe whose queries all limit the same four attributes lies where ten logged requests lie, the best layout without any query at 16.5, the best recipe with made-up sets of attributes at 53. Right: what a thousand queries of the best recipe are worth, by users, with 95 percent intervals: 10.0 for those of GBIF, 53 with made-up sets, 10.8 for those of Stack Exchange and 72 for those of SkyServer, both with intervals that hold the limit of 50; if the users are made up by one recipe, the best other recipe is worth 648 to more than 1,000."></p>
+<p align="center"><img src="results_deger/figures/worth.png" width="760" alt="Left: blocks that a later request to GBIF reads, by the number of logged requests after which they were cut; it falls from 201 to 113. The best recipe whose queries all limit the same four attributes lies where ten logged requests lie, the best layout without any query at 16.5, the best recipe with made-up sets of attributes at 53. Right: what a thousand queries of the best recipe are worth, by users, with 95 percent intervals: 10.0 for those of GBIF, 53 with made-up sets, 10.8 for those of Stack Exchange and 72 for those of SkyServer; all of these intervals but the first hold the limit of 50; if the users are made up by one recipe, the best other recipe is worth 648 to more than 1,000."></p>
 
-1. **A price for your workload.** Give the columns that queries limit, a log in the order of time, and one or more made-up workloads. Layouts are learned from each of them and from 1, 2, 3, 5, 10 and more logged queries; the later part of the log judges them all. You get the worth with a 95 percent interval.
+1. **A price for your workload.** Give the columns that queries limit, a log in the order of time, and one or more made-up workloads. Layouts are learned from each of them and from 1, 2, 3, 5, 10 and more logged queries; the later part of the log judges them all. You get the worth with a 95 percent interval, or the answer that none exists, because more logged queries make things worse.
 2. **The rivals beside it.** Nine recipes of the literature with 35 settings, each with queries that limit all columns and again with made-up sets that leave some of them open, the best general order (sorting, Hilbert and Z-curves), which needs no query at all, and, if you like, the arrangement that your table has today.
 3. **A workload to begin with if you have no log.** `recipe(table)` makes a thousand queries of the kind that did best among the recipes on that archive ([what speaks for it and what does not](#no-log-yet)).
 
@@ -76,7 +76,8 @@ from deger import price
 
 day = np.datetime64("2026-01-01") + np.random.default_rng(0).integers(0, 300, 5000)
 table = {"day": day, "price": np.random.default_rng(1).gamma(2, 30, 5000)}
-log = [{"day": (d - 7, d)} if i % 3 else {"price": (200, None)} for i, d in enumerate(np.sort(day)[::25])]
+week = np.timedelta64(7, "D")
+log = [{"day": (d - week, d)} if i % 3 else {"price": (100, None)} for i, d in enumerate(day[::25])]
 
 today = np.arange(5000) // 100       # number of the block in which each record lies now
 report = price(table, log, layouts={"as stored today": today}, blocks=50, recipes=False)
@@ -87,9 +88,11 @@ print(report["no query: best general order"])
 prints
 
 ```text
-Price('as stored today', worth=0.5, low=0.5, high=0.5, read=4439)
-Price('no query: best general order', worth=100, low=100, high=100, read=948)
+Price('as stored today', worth=0.5, low=0.5, high=0.5, read=4991)
+Price('no query: best general order', worth=0.5, low=0.5, high=1.12, read=1003)
 ```
+
+A worth of 0.5 stands for less than one logged query, and twice the largest sample that was tried for more than this sample. If the users ask for prices above 200 in place of 100, more logged queries make things worse here, and the report says that no worth exists.
 
 From the command line, with `NAME_from` and `NAME_to` as columns of the queries (empty: open):
 
@@ -142,7 +145,7 @@ Three public tables of ten million records in 2,441 blocks, each with the log of
 | ten example filters of the archive's manual (Stack Exchange: a filter on the kind of post; SkyServer: the attribute sets of 13 sample statements) | 27 [22, 37] | 24 [19.4, 29] | 3.3 [1.57, 5.5] | below 1 |
 | 100 queries written by a language model | 14.3 [12.1, 17.3] | 7.5 [6.4, 8.8] | below 1 [below 1, 1.99] | not run |
 
-The first line answers the main question of the plan: is the best recipe worth at most fifty logged queries? On GBIF yes. On Stack Exchange and on SkyServer fifty lies inside the interval, so both tests stayed open (SkyServer: p = 0.39).
+The first line answers the main question of the plan: is the best recipe worth at most fifty logged queries? On GBIF yes, and this yes is for recipes that limit the same four attributes in every query. With made-up sets the interval goes from 39 to 366: had the plan asked about them, its question would have stayed open there, too. On Stack Exchange and on SkyServer fifty lies inside the interval, so both tests stayed open (SkyServer: p = 0.39).
 
 * **More of the same helps little.** 100, 1,000 and 10,000 queries of the best recipe were worth 9.5, 14.5 and 18.0 requests (GBIF, the same four attributes, one draw, and a lucky one).
 * **An old log is no worse.** A hundred requests that were eight to nine years old were worth 59 [36, 89], a thousand of them 33 [13.3, 95], and a hundred requests in a row 29 [21, 46].
@@ -158,14 +161,21 @@ These counts came after the tests of the plan and have no verdict ([what each ou
 * **More draws.** With ten draws of every workload in place of three the best recipe was worth 10.6 [8.5, 13.2] and 8.9 [7.9, 11.1].
 * **Larger blocks.** With blocks of 100,000 records the best recipe was worth 15.9 [12.2, 24], the best general order 8.0 [5.5, 11.2] and the filters of the manual 11.8 [9.5, 16.0].
 * **Small answers.** On Stack Exchange, judged only by the queries that ask for at most a tenth of the table, the best recipe was worth 5.5 [below 1, 113], with made-up sets 65 [17.4, above 500], and the best general order 6.5 [below 1, 23]. The intervals are too wide to settle anything.
+* **One sample instead of the mean.** The curve is a mean over many samples of logged queries, and whoever has a log has one sample. So many single samples led to less reading than the best recipe with the same four attributes in every query ([all sizes](results_deger/tables/tables.md)). On GBIF nearly every sample of thirty did, on SkyServer most samples of fifty did not.
+
+| logged queries in one sample | GBIF, 2026 | GBIF, a year earlier | Stack Exchange | SkyServer, 2026 |
+|---|---|---|---|---|
+| 10 | 27 of 48 | 12 of 24 | 21 of 48 | 5 of 48 |
+| 30 | 48 of 48 | 23 of 24 | 33 of 48 | 6 of 48 |
+| 50 | 48 of 48 | 24 of 24 | 35 of 48 | 20 of 48 |
 
 ### The third log: queries on a survey of the sky
 
 Most queries on SkyServer ask for a tiny window of the sky, and most of these windows are new. Our plan had therefore expected the answer no, with a worth above the largest sample of 2,000 logged queries. That did not come true: the test is open, and we claim nothing from it. That the number is higher than on GBIF was seen after the result and is no test. It holds for the main way of learning; with cuts and orders together the two logs give about the same ([see below](#where-it-does-not-help)).
 
-* **Two kinds of later queries, two answers.** For the 5,835 queries whose box is not in the log the best recipe is worth more than 2,000 logged ones, and so is the best general order, whose interval begins at 1,690. For the 158 others the recipe is worth about one, 1.03 [below 1, 2.07], and the order 4.2 [2.66, 10.5]. The numbers of these others were counted after the result.
+* **Two kinds of later queries, two answers.** 5,835 queries ask for a box that the log does not hold. For them the best recipe is worth more than 2,000 logged ones, and so is the best general order, whose interval begins at 1,690. For the 158 others the recipe is worth about one, 1.03 [below 1, 2.07], and the order 4.2 [2.66, 10.5]. The numbers of these others were counted after the result.
 * **A few queries read most of the data.** The 158 have only 12 different boxes. 147 of them limit neither the place nor the run, the camera column or the field, and together they cause 82 percent of what is read under the best recipe.
-* **Other measures.** The test stays open if blocks are counted in place of data (77 [38, 240]), and also if two boxes stay in that programs send at all hours (82 [48, 381]). With both changes together the interval begins at 51.1, just above the limit. Counted in runs of neighboring blocks the best recipe is worth more than 2,000 logged queries.
+* **Other measures.** The test stays open if blocks are counted in place of data (77 [38, 240]), and also if two boxes stay in that programs send at all hours (82 [48, 381]). With both changes together the interval begins at 51.1, just above the limit. Counted in runs of neighboring blocks no worth exists, because logged queries do harm there: a later query reads 11.8 runs after one logged query, 13.3 after 2,000, and 4.3 after the best recipe.
 * **The setting matters less there.** 7 of the 35 settings read more than a plain Hilbert curve, and the middle one was worth 19.8 logged queries.
 * **For a log of this kind** a general order or wide windows made up anywhere can be the better start: for boxes that the log does not hold, both did better than every sample of up to 2,000 logged queries. The sample pays off for the broad queries that come back.
 
@@ -173,8 +183,9 @@ All tables, with the tests of the plan: [`results_deger/tables/tables.md`](resul
 
 ## Where it does not help
 
-* **One log carries the main number.** On the two others the test stayed open. On Stack Exchange the five layouts of the table above lie within one percent of each other, because its queries read a third of the table in any case; the interval of the best recipe reaches from less than one to 59. On SkyServer it reaches from 36 to 234. Where the log does not hold the box of a later query, the best recipe beat every sample of up to 2,000 logged queries there; for a few broad queries that come back it was worth about one, and these read most of the data. Your table may give another number: that is why this is a tool.
+* **One log carries the main number**, and it holds for recipes that limit the same four attributes in every query. On the two others the test stayed open. On Stack Exchange the five layouts of the table above lie within one percent of each other, because its queries read a third of the table in any case; the interval of the best recipe reaches from less than one to 59. On SkyServer it reaches from 36 to 234. Where the log does not hold the box of a later query, the best recipe beat every sample of up to 2,000 logged queries there; for a few broad queries that come back it was worth about one, and these read most of the data. Your table may give another number: that is why this is a tool.
 * **You need some logged queries to judge.** At least 40 later ones and 4 earlier ones; with fewer than some hundred the intervals are wide.
+* **Where logged queries do harm, no worth exists.** If later queries read more after the largest sample of logged queries than after a single one, no number of them is a fair price. The tables say "no worth" there, and so does the package. This was so for the 751 requests to GBIF without a taxon: 308 blocks after one logged request, 536 after 2,000, 279 after the recipe that suits them best. It was so on Stack Exchange and on SkyServer, too, if runs of neighboring blocks are counted in place of blocks.
 * **Without a log it prices nothing.** It gives you [a workload to begin with](#no-log-yet); whether that fits your users shows only when they ask.
 * **Only ranges count:** from, to, and equality on numbers and dates. Joins, text search and lists of values are out, or become the smallest range around them.
 * **Blocks are counted, not seconds.** On two public object stores the worths in seconds came close (8.9 and 9.1 for the best recipe on GBIF); on your system measure again.
@@ -182,7 +193,7 @@ All tables, with the tests of the plan: [`results_deger/tables/tables.md`](resul
 
 ## Notebooks for Google Colab
 
-[`Deger_Quickstart.ipynb`](Deger_Quickstart.ipynb) prices three workloads on an invented shop, one of them the workload to begin with, and draws the curve, in a minute. [`Deger_Benchmarks.ipynb`](Deger_Benchmarks.ipynb) counts 1,320 prices and points of our experiments, the 156 lines that were added after the tests and the 453 lines of the third log again from the stored sums, one line each, PASS or FAIL, and repeats all intervals; with `MODE = "FULL"` it downloads the table and learns the layouts of the main run again. No sign-in to any service is needed.
+[`Deger_Quickstart.ipynb`](Deger_Quickstart.ipynb) prices three workloads on an invented shop, one of them the workload to begin with, and draws the curve, in a minute. [`Deger_Benchmarks.ipynb`](Deger_Benchmarks.ipynb) counts 1,320 prices and points of our experiments, the 156 lines that were added after the tests, 54 lines on single samples and the 453 lines of the third log again from the stored sums, one line each, PASS or FAIL, and repeats all intervals; with `MODE = "FULL"` it downloads the table and learns the layouts of the main run again. No sign-in to any service is needed.
 
 ## Repeating the experiments
 
@@ -220,7 +231,7 @@ Open an issue at https://github.com/ilkimaydar/Deger/issues with the command, it
   author = {Aydar, Ilkim},
   title = {Deger: how many logged queries a made-up workload is worth when the blocks of a table are arranged after it},
   year = {2026},
-  version = {0.1.0},
+  version = {0.1.1},
   url = {https://github.com/ilkimaydar/Deger},
   note = {a manuscript that describes the method is in preparation}
 }

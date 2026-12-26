@@ -3,4 +3,4 @@ from .core import RECIPES, Data, Price, Report, price, read_queries, read_table,
 from .made_up import questions, sales, windows
 
 __all__ = ["price", "recipe", "RECIPES", "Data", "Price", "Report", "read_table", "read_queries", "sales", "questions", "windows"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"

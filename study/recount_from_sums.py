@@ -244,7 +244,7 @@ def third():
         ks, among = sorted(fresh), settings("order") if r["source"] == "best general order" else settings("recipe", (lambda a: a.endswith("; 1 to 4 attributes")) if "1 to 4" in r["source"] else (lambda a: ";" not in a), r["way"])
         c = min(map(cost, among.values()))
         even = [k for k in ks if all(abs(cost([i]) - c) <= 1e-9 * c for q in ks if q >= k for i in fresh[q])]
-        yield f"third log, way {r['way']}, {r['source']}", [(float(r["cost"]), c), (float(r["worth"]), worth(ks, falling([cost(fresh[k]) for k in ks]), c * (1 + 1e-9))), (float(r["same_from"] or 0), even[0] if even else 0)], any(cost(v) <= c * (1 + 1e-7) for k, v in among.items() if k.strip() == r["setting"].strip())
+        yield f"third log, way {r['way']}, {r['source']}", [(float(r["cost"]), c), (float(r["worth"]), worth(ks, falling([cost(fresh[k]) for k in ks]), c * (1 + 1e-9))), (float(r["same_from"] or 0), even[0] if even else 0)], cost(fresh[ks[-1]]) < cost(fresh[ks[0]]) and any(cost(v) <= c * (1 + 1e-7) for k, v in among.items() if k.strip() == r["setting"].strip())
     # what the boxes of the list limit
     with lzma.open(os.path.join(HERE, "facts", "sky_queries.json.xz")) as f:
         Q = json.loads(f.read())["queries"]

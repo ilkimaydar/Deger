@@ -82,6 +82,27 @@ def test_logged_queries_price_themselves():
     assert 10 < np.median([r[n].worth for n in made]) < 40
 
 
+def test_no_worth_where_logged_queries_do_harm():
+    """the queries to learn from limit one column and the later ones another: the more of the former, the more a later query reads, and no number of them is a fair price"""
+    g = np.random.default_rng(3)
+    T = {"a": g.random(4000), "b": g.random(4000)}
+
+    def ask(c, n):
+        return [{c: (x, x + .05)} for x in g.random(n) * .95]
+    made = {"made up": ask("b", 100)}
+    r = price(T, ask("a", 200) + ask("b", 100), made, learn=200, blocks=40, recipes=False, draws=4)
+    assert r.measured[-1] > r.measured[0] and all(math.isnan(x) for p in r.prices for x in (p.worth, p.low, p.high))
+    assert str(r).count("no worth") == len(r.prices) + 1 and "do harm" in str(r) and f"{r.measured[0]:,.0f} after one" in str(r)
+    r = price(T, ask("b", 300), made, learn=200, blocks=40, recipes=False, draws=4)
+    assert r.measured[-1] < r.measured[0] and not any(math.isnan(x) for p in r.prices for x in (p.worth, p.low, p.high)) and "no worth" not in str(r)
+    # the example of the front page, and the same with a limit that so few records meet that logged queries do harm
+    day = np.datetime64("2026-01-01") + np.random.default_rng(0).integers(0, 300, 5000)
+    for limit, harm in ((100, False), (200, True)):
+        log = [{"day": (d - np.timedelta64(7, "D"), d)} if i % 3 else {"price": (limit, None)} for i, d in enumerate(day[::25])]
+        p = price({"day": day, "price": np.random.default_rng(1).gamma(2, 30, 5000)}, log, blocks=50, recipes=False)["no query: best general order"]
+        assert math.isnan(p.worth) == harm == ("no worth" in repr(p))
+
+
 def test_own_layout_and_sample():
     T, L = sales(6000, seed=7), questions(400, seed=7)
     by_day = np.empty(6000, int)

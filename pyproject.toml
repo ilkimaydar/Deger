@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "deger"
-version = "0.1.0"
+version = "0.1.1"
 description = "how many logged queries a made-up workload is worth when the blocks of a table are arranged after it"
 readme = "README.md"
 requires-python = ">=3.10"

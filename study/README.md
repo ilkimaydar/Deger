@@ -19,6 +19,13 @@ S=results/sums; PYTHONPATH=. python evaluate_reader.py plans/design.json again g
 
 `recount_reader.py` counts the main ones by other code. `reader_unrounded.csv` holds the same lines with twelve digits; the printed tables are rounded from it.
 
+The last count after the tests asks how many single samples of logged queries did better than the best recipe ([`results/tables/samples_after.csv`](results/tables/samples_after.csv), 54 lines):
+
+```bash
+python samples_after.py samples_again.csv    # the program that made it
+python second_count_samples.py               # other code, with exact fractions; it also says whether a measured curve ends above its start
+```
+
 The third log has programs of its own:
 
 ```bash
@@ -34,7 +41,7 @@ python second_count_sky.py                                               # all n
 | folder | content |
 |---|---|
 | [`worth/`](worth) | `engine.cpp`, `engine.py` (curves, cuts, counting), `table.py` (table, general orders, layouts), `workloads.py` (recipes, statistics of a log, mixtures), `measure.py` (curve, worth, intervals), `varied.py` (recipes with made-up sets, and with single attributes drawn by chance), `likeness.py`, `gbif.py`, `stack.py`, `data.py` (the first two logs and tables), `sky.py`, `sky_data.py` (statements of SkyServer reduced to boxes; its table), `net.py` (polite downloads) |
-| programs at the top | `make_plans.py`, `pick_files.py`, `requests_gbif.py` (draws requests of GBIF by number), `count_stack.py`, `ask_model.py`, `study.py` (learns and counts all layouts), `seconds.py`, `evaluate.py`, `recount.py`, `tables.py`, `describe.py`, `explain.py`, `more_queries.py`; for the counts added after the tests: `study_reader.py`, `make_plans_reader.py`, `evaluate_reader.py`, `recount_reader.py`; for the third log: `requests_sky.py`, `load_sky_gently.py`, `make_plans_sky.py`, `study_sky.py`, `evaluate_sky.py`, `recount_sky.py`, and after its result `sky_after.py`, `sky_ways.py`, `second_count_sky.py` |
+| programs at the top | `make_plans.py`, `pick_files.py`, `requests_gbif.py` (draws requests of GBIF by number), `count_stack.py`, `ask_model.py`, `study.py` (learns and counts all layouts), `seconds.py`, `evaluate.py`, `recount.py`, `tables.py`, `describe.py`, `explain.py`, `more_queries.py`; for the counts added after the tests: `study_reader.py`, `make_plans_reader.py`, `evaluate_reader.py`, `recount_reader.py`, `samples_after.py`, `second_count_samples.py`; for the third log: `requests_sky.py`, `load_sky_gently.py`, `make_plans_sky.py`, `study_sky.py`, `evaluate_sky.py`, `recount_sky.py`, and after its result `sky_after.py`, `sky_ways.py`, `second_count_sky.py` |
 | [`second/`](second) | an independent engine that cut 57 of the layouts again |
 | [`tests/`](tests) | everything against plain loops on small tables, and the whole chain on a made-up world |
 | [`facts/`](facts) | what was frozen before the runs: the requests as boxes, the files of the snapshot, the starts of the download service, the queries of a language model, the boxes of SkyServer and the attribute sets of its sample statements |
@@ -42,7 +49,7 @@ python second_count_sky.py                                               # all n
 | [`results/`](results) | `sums/` (for every layout the records, blocks and runs of blocks that the later queries read, by week or month), `results.json` (all prices, tests and intervals), `sky.json` (the test on the third log), `tables/`; files with `sky_rehearsal` belong to a trial on queries of an earlier year |
 | `recount_from_sums.py`, `tables_from_results.py` | the prices again from the stored sums; the tables of the front page |
 
-Names in the files: *asked* are the later queries that judge, *logged* those before them. *Way B* is the main way: cuts at the ends of the queries. *Groups at random* are made-up sets: taxon, place and date (on the second log each of its four attributes) stand in a query with probability one half each; *1 to 4 attributes* draws single ones. "Default order" is a Hilbert curve over the four main attributes. On the third log *all asked* is a second line that keeps two boxes which programs send at all hours; the main line, *asked*, leaves them out. Its plan asks for way B alone; the stored sums hold the ways A and C, too.
+Names in the files: *asked* are the later queries that judge, *logged* those before them. *Way B* is the main way: cuts at the ends of the queries. *Groups at random* are made-up sets: taxon, place and date (on the second log each of its four attributes) stand in a query with probability one half each; *1 to 4 attributes* draws single ones. "Default order" is a Hilbert curve over the four main attributes. On the third log *all asked* is a second line that keeps two boxes which programs send at all hours; the main line, *asked*, leaves them out. Its plan asks for way B alone; the stored sums hold the ways A and C, too. Where a measured curve ends above its start, logged queries do harm and no worth exists: the printed tables say *no worth* there (`tables_from_results.py`), while the result files keep the number that the programs gave.
 
 ## What is stored, and what is not
 * **Requests of GBIF** stand in `facts/requests_1.json.xz` and `facts/requests_2.json.xz` as boxes: ranges of taxon, longitude, latitude, date, month and uncertainty. Number, minute and size of a request are taken out: the number is empty, the date is the first day of its week (of its window for the older ones), so that nobody finds a request beside its number here. Names of users were never read. The runs need nothing else, and the order is the one of our runs. The lists of drawn numbers are left out, too, and so is a list of 4,212 requests that another study of ours had used and that this one passes over.

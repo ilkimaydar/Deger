@@ -160,6 +160,8 @@ RECIPES = {k: [s if len(s) > 1 else s[0] for s in v[1]] for k, v in W.RECIPES.it
 
 
 def _number(x, most):
+    if x != x:
+        return "no worth"
     if x < 1:
         return "less than 1"
     if x > most:
@@ -168,17 +170,19 @@ def _number(x, most):
 
 
 class Price:
-    """One line of a report: name, setting (of the recipe or general order that did best), read (records that a later query reads), worth, low, high (logged queries with 95 percent interval)"""
+    """One line of a report: name, setting (of the recipe or general order that did best), read (records that a later query reads), worth, low, high (logged queries with 95 percent interval; NaN where no worth exists, see Report)"""
 
     def __init__(self, **k):
         self.__dict__.update(k)
 
     def __repr__(self):
-        return f"Price({self.name!r}, worth={self.worth:.3g}, low={self.low:.3g}, high={self.high:.3g}, read={self.read:.0f})"
+        said = "no worth" if self.worth != self.worth else f"worth={self.worth:.3g}, low={self.low:.3g}, high={self.high:.3g}"
+        return f"Price({self.name!r}, {said}, read={self.read:.0f})"
 
 
 class Report:
-    """ks and curve: records that a later query reads if so many logged queries were at hand; prices: list of Price; asked: records that a later query asks for"""
+    """ks and curve: records that a later query reads if so many logged queries were at hand; measured: the same before the curve is made falling; prices: list of Price; asked: records that a later query asks for.
+    If the measured curve ends above its start, logged queries do harm: no number of them is a fair price, and no worth exists."""
 
     def __init__(self, **k):
         self.__dict__.update(k)
@@ -190,18 +194,21 @@ class Report:
         raise KeyError(name)
 
     def __str__(self):
-        most = self.ks[-1]
+        most, harm = self.ks[-1], self.measured[-1] > self.measured[0]
+        curve = self.measured if harm else self.curve
         out = [f"{self.records:,} records in {self.blocks} blocks; {self.learned_from:,} logged queries to learn from, the {self.judged_by:,} after them judge.",
                f"A later query asks for {self.asked:,.0f} records. So many it reads if the blocks were cut after" if self.asked >= 10 else f"A later query asks for {self.asked:.2g} records. So many it reads if the blocks were cut after", ""]
         show = [i for i, k in enumerate(self.ks) if k in (1, 3, 10, 30, 100, 300, 1000, 3000)]
         out.append(f"  {'logged queries':<16}" + "".join(f"{self.ks[i]:>9,}" for i in show))
-        out.append(f"  {'records read':<16}" + "".join(f"{self.curve[i]:>9,.0f}" for i in show))
+        out.append(f"  {'records read':<16}" + "".join(f"{curve[i]:>9,.0f}" for i in show))
         names = [p.name + (f" ({p.setting})" if p.setting else "") for p in self.prices]
         wide = max(map(len, names)) + 2
         out += ["", f"  {'arranged after':<{wide}}{'records read':>12}   worth in logged queries"]
         for p, name in zip(self.prices, names):
             a, b, c = (_number(x, most) for x in (p.worth, p.low, p.high))
             out.append(f"  {name:<{wide}}{p.read:>12,.0f}   {a}" + ("" if a == b == c else f"  ({b} to {c})"))
+        if harm:
+            out += ["", f"More logged queries do harm here: a later query reads {self.measured[-1]:,.0f} records after {most:,} of them, {self.measured[0]:,.0f} after one.", "So no number of them is a fair price, and no worth exists. The records read still compare the workloads."]
         return "\n".join(out)
 
 
@@ -235,7 +242,8 @@ def price(columns, log, made_up=None, blocks=256, learn=0.5, recipes=True, vary=
     groups    the later queries are cut into so many stretches of time, which are drawn again for the intervals
     tell      function that is told how far the work is
 
-    The best recipe and the best general order are chosen with the later queries, so with hindsight: their worths are upper marks of what somebody can choose beforehand."""
+    The best recipe and the best general order are chosen with the later queries, so with hindsight: their worths are upper marks of what somebody can choose beforehand.
+    If later queries read more after the largest sample of logged queries than after one, logged queries do harm: then no worth exists, and worth, low and high are NaN (printed: no worth)."""
     log = list(log)
     D = Data(columns, blocks, sample, seed, threads)
     T = D.table
@@ -300,15 +308,17 @@ def price(columns, log, made_up=None, blocks=256, learn=0.5, recipes=True, vary=
         at = np.unique(of[D.rows][T.origin], return_inverse=True)[1].ravel()
         sources[n] = {"": [keep(sums(TB.Layout(T, at.astype(np.int32), np.bincount(at))))]}
     study = measure.Study(np.array(S), np.bincount(period, minlength=groups), fresh, sources, seed=seed)
+    measured = [float(study.C[0, fresh[k]].mean()) for k in ks]               # the curve before it is made falling
+    harm = measured[-1] > measured[0]                                        # then no number of logged queries is a fair price
     prices = []
     for n in sources:
         c, best = study.cost(n)
-        w, lo, hi = measure.interval(study.worths(c))
+        w, lo, hi = [float("nan")] * 3 if harm else measure.interval(study.worths(c))
         prices.append(Price(name=n, setting=best, read=float(c[0]), worth=w, low=lo, high=hi))
     order = {"best recipe": 1, NONE: 2}
     prices.sort(key=lambda p: (3 if p.name.startswith("recipe: ") else order.get(p.name, 0), p.read))
     asked = float(E.answers(T.lo, T.hi, later).mean()) * D.scale
-    return Report(ks=ks, curve=study.curve()[0].tolist(), prices=prices, asked=asked, records=D.records, blocks=blocks, learned_from=cut, judged_by=len(log) - cut, study=study)
+    return Report(ks=ks, curve=study.curve()[0].tolist(), measured=measured, prices=prices, asked=asked, records=D.records, blocks=blocks, learned_from=cut, judged_by=len(log) - cut, study=study)
 
 
 def read_table(path, columns=None):

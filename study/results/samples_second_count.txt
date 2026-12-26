@@ -1,0 +1,68 @@
+gbif: best recipe Gaussian clusters [0.01], 159.976 blocks, mean of 3 draws
+  same  k=1     0 of 48 samples read less than the best recipe, 0 less than it with made-up sets, 10 more than the Hilbert curve; nearest sample 15.780 percent away
+  same  k=2     0 of 48 samples read less than the best recipe, 0 less than it with made-up sets, 4 more than the Hilbert curve; nearest sample 11.426 percent away
+  same  k=3     0 of 48 samples read less than the best recipe, 0 less than it with made-up sets, 1 more than the Hilbert curve; nearest sample 5.107 percent away
+  same  k=5     1 of 48 samples read less than the best recipe, 0 less than it with made-up sets, 1 more than the Hilbert curve; nearest sample 0.107 percent away
+  same  k=10    27 of 48 samples read less than the best recipe, 0 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 0.351 percent away
+  same  k=20    45 of 48 samples read less than the best recipe, 0 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 1.750 percent away
+  same  k=30    48 of 48 samples read less than the best recipe, 3 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 7.426 percent away
+  same  k=50    48 of 48 samples read less than the best recipe, 20 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 15.723 percent away
+  same  k=100   48 of 48 samples read less than the best recipe, 46 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 19.899 percent away
+  same  k=200   24 of 24 samples read less than the best recipe, 24 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 22.131 percent away
+  same  k=300   24 of 24 samples read less than the best recipe, 23 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 19.925 percent away
+  same  k=500   12 of 12 samples read less than the best recipe, 12 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 22.038 percent away
+  same  k=1000  12 of 12 samples read less than the best recipe, 12 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 26.101 percent away
+  same  k=2000  12 of 12 samples read less than the best recipe, 12 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 24.697 percent away
+  C(1) = 200.63, C(2000) = 113.14: falls
+before: best recipe nine tenths on records [0.01], 124.004 blocks, mean of 3 draws
+  same  k=1     0 of 24 samples read less than the best recipe, 0 less than it with made-up sets, 3 more than the Hilbert curve; nearest sample 26.389 percent away
+  same  k=2     0 of 24 samples read less than the best recipe, 0 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 16.866 percent away
+  same  k=3     0 of 24 samples read less than the best recipe, 0 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 9.884 percent away
+  same  k=5     1 of 24 samples read less than the best recipe, 0 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 1.646 percent away
+  same  k=10    12 of 24 samples read less than the best recipe, 0 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 1.537 percent away
+  same  k=20    23 of 24 samples read less than the best recipe, 0 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 0.066 percent away
+  same  k=30    23 of 24 samples read less than the best recipe, 9 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 4.769 percent away
+  same  k=50    24 of 24 samples read less than the best recipe, 22 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 18.651 percent away
+  same  k=100   24 of 24 samples read less than the best recipe, 24 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 28.462 percent away
+  same  k=200   24 of 24 samples read less than the best recipe, 24 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 36.701 percent away
+  same  k=300   24 of 24 samples read less than the best recipe, 24 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 38.224 percent away
+  same  k=500   12 of 12 samples read less than the best recipe, 12 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 43.800 percent away
+  same  k=1000  12 of 12 samples read less than the best recipe, 12 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 47.530 percent away
+  same  k=2000  12 of 12 samples read less than the best recipe, 12 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 48.688 percent away
+  C(1) = 164.98, C(2000) = 62.07: falls
+stack: best recipe fixed share of records [0.0001], 837.771 blocks, mean of 3 draws
+  same  k=1     1 of 48 samples read less than the best recipe, 0 less than it with made-up sets, 12 more than the Hilbert curve; nearest sample 0.120 percent away
+  same  k=2     1 of 48 samples read less than the best recipe, 0 less than it with made-up sets, 4 more than the Hilbert curve; nearest sample 0.030 percent away
+  same  k=3     3 of 48 samples read less than the best recipe, 0 less than it with made-up sets, 3 more than the Hilbert curve; nearest sample 0.012 percent away
+  same  k=5     10 of 48 samples read less than the best recipe, 1 less than it with made-up sets, 2 more than the Hilbert curve; nearest sample 0.016 percent away
+  same  k=10    21 of 48 samples read less than the best recipe, 4 less than it with made-up sets, 7 more than the Hilbert curve; nearest sample 0.008 percent away
+  same  k=20    29 of 48 samples read less than the best recipe, 14 less than it with made-up sets, 8 more than the Hilbert curve; nearest sample 0.002 percent away
+  same  k=30    33 of 48 samples read less than the best recipe, 12 less than it with made-up sets, 5 more than the Hilbert curve; nearest sample 0.007 percent away
+  same  k=50    35 of 48 samples read less than the best recipe, 20 less than it with made-up sets, 3 more than the Hilbert curve; nearest sample 0.006 percent away
+  same  k=100   46 of 48 samples read less than the best recipe, 37 less than it with made-up sets, 1 more than the Hilbert curve; nearest sample 0.093 percent away
+  same  k=200   24 of 24 samples read less than the best recipe, 23 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 0.255 percent away
+  same  k=300   24 of 24 samples read less than the best recipe, 22 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 0.329 percent away
+  same  k=500   12 of 12 samples read less than the best recipe, 12 less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 0.419 percent away
+  C(1) = 839.56, C(500) = 832.20: falls
+sky: best recipe fixed volume [0.01], 72.266 blocks, mean of 3 draws
+  same  k=1     0 of 48 samples read less than the best recipe, not counted less than it with made-up sets, 9 more than the Hilbert curve; nearest sample 15.753 percent away
+  same  k=2     0 of 48 samples read less than the best recipe, not counted less than it with made-up sets, 5 more than the Hilbert curve; nearest sample 0.407 percent away
+  same  k=3     1 of 48 samples read less than the best recipe, not counted less than it with made-up sets, 9 more than the Hilbert curve; nearest sample 0.200 percent away
+  same  k=5     3 of 48 samples read less than the best recipe, not counted less than it with made-up sets, 5 more than the Hilbert curve; nearest sample 1.760 percent away
+  same  k=10    5 of 48 samples read less than the best recipe, not counted less than it with made-up sets, 6 more than the Hilbert curve; nearest sample 1.300 percent away
+  same  k=20    8 of 48 samples read less than the best recipe, not counted less than it with made-up sets, 4 more than the Hilbert curve; nearest sample 0.109 percent away
+  same  k=30    6 of 48 samples read less than the best recipe, not counted less than it with made-up sets, 6 more than the Hilbert curve; nearest sample 0.561 percent away
+  same  k=50    20 of 48 samples read less than the best recipe, not counted less than it with made-up sets, 3 more than the Hilbert curve; nearest sample 1.100 percent away
+  same  k=100   30 of 48 samples read less than the best recipe, not counted less than it with made-up sets, 1 more than the Hilbert curve; nearest sample 2.511 percent away
+  same  k=200   20 of 24 samples read less than the best recipe, not counted less than it with made-up sets, 1 more than the Hilbert curve; nearest sample 3.416 percent away
+  same  k=300   23 of 24 samples read less than the best recipe, not counted less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 3.804 percent away
+  same  k=500   12 of 12 samples read less than the best recipe, not counted less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 15.890 percent away
+  same  k=1000  12 of 12 samples read less than the best recipe, not counted less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 27.341 percent away
+  same  k=2000  12 of 12 samples read less than the best recipe, not counted less than it with made-up sets, 0 more than the Hilbert curve; nearest sample 31.606 percent away
+  C(1) = 85.54, C(2000) = 45.14: falls
+GBIF, no taxon: C(1) = 307.77, C(2000) = 536.13: ENDS ABOVE, no worth; best recipe for them random pairs ['values'] 279.4
+GBIF, 100 blocks: C(1) = 23.35, C(2000) = 11.06: falls; best recipe for them nine tenths on records [0.01] 14.7
+Stack Exchange, small answers: C(1) = 169.23, C(500) = 157.59: falls; best recipe for them fixed share of records [0.0001] 168.3
+Stack Exchange, box not in the log: C(1) = 410.73, C(500) = 399.43: falls; best recipe for them fixed share of records [0.0001] 400.6
+Stack Exchange, more than the kind: C(1) = 499.56, C(500) = 485.53: falls; best recipe for them fixed share of records [0.0001] 496.6
+0 lines differ

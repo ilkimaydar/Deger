@@ -70,13 +70,13 @@ Written by `export_deger_tables.py` from the files in this folder. "open": this 
 
 | Log | Question | Measured | Yes if | Result | Answer |
 |---|---|---|---|---|---|
-| GBIF | Is the best recipe worth at most 50 logged queries? | worth | below 50 | 10.0 [8.1, 14.7] | yes |
+| GBIF | Is the best recipe, with the same four attributes in every query, worth at most 50 logged queries? | worth | below 50 | 10.0 [8.1, 14.7] | yes |
 |  | Do limits from the log with made-up combinations cost less than the reverse? | ratio of costs | below 1 | 0.860 [0.803, 0.916] | yes |
 |  | Do requests three to five years old cost at least 5 percent more than those of the last year? | ratio of costs | above 1.05 | 1.010 [0.985, 1.036] | no |
 |  | Few logged queries with a fixed recipe: cheaper than these queries alone? | ratio of costs | below 1 | 0.935 [0.896, 0.978] | yes |
 |  | ... than these queries made wider? | ratio of costs | below 1 | 0.968 [0.935, 1.005] | open |
 |  | ... than their shapes moved to other places? | ratio of costs | below 1 | 0.857 [0.777, 0.955] | yes |
-| Stack Exchange | Is the best recipe worth at most 50 logged queries? | worth | below 50 | 10.8 [1.05, 58] | open |
+| Stack Exchange | Is the best recipe, with the same four attributes in every query, worth at most 50 logged queries? | worth | below 50 | 10.8 [1.05, 58] | open |
 |  | Do limits from the log with made-up combinations cost less than the reverse? | ratio of costs | below 1 | 0.991 [0.985, 0.997] | yes |
 |  | Few logged queries with a fixed recipe: cheaper than these queries alone? | ratio of costs | below 1 | 1.044 [1.034, 1.055] | no |
 |  | ... than these queries made wider? | ratio of costs | below 1 | 1.044 [1.033, 1.055] | no |
@@ -146,7 +146,7 @@ Written by `export_deger_tables.py` from the files in this folder. "open": this 
 |  | 1,000 | 10.9 [below 1, 58] | 838 |
 |  | 10,000 | 6.3 [below 1, 60] | 838 |
 
-**Other ways to learn a layout, and other measures of cost. On SkyServer the ways A and C were counted after the result; with way A every sample of 200 or more logged queries leads to the very order that the best recipe leads to** (`ways.csv`)
+**Other ways to learn a layout, and other measures of cost. On SkyServer the ways A and C were counted after the result; with way A every sample of 200 or more logged queries leads to the very order that the best recipe leads to. No worth: the measured curve ends above its start, that is, logged queries do harm** (`ways.csv`)
 
 | Way and measure of cost | GBIF, 2026: best recipe | no query | GBIF, a year earlier: best recipe | no query | Stack Exchange: best recipe | no query | SkyServer, 2026: best recipe | no query |
 |---|---|---|---|---|---|---|---|---|
@@ -154,7 +154,7 @@ Written by `export_deger_tables.py` from the files in this folder. "open": this 
 | way B: cuts at the ends of the queries, records counted | 10.0 [8.1, 14.7] | 16.5 [10.5, 24] | 9.5 [8.3, 13.4] | 94 [60, 142] | 10.8 [below 1, 59] | 4.9 [2.40, 10.9] | 72 [36, 234] | 57 [32, 200] |
 | way C: B with the order of A inside | 39 [16.7, 155] | 81 [40, 164] | 6.1 [1.96, 9.5] | 51 [30, 70] | 19.9 [18.1, 31] | 24 [19.1, 33] | 37 [6.6, 121] | 31 [4.9, 52] |
 | way B, blocks counted | 10.3 [8.5, 15.1] | 16.4 [10.5, 24] | 9.9 [8.6, 13.9] | 93 [59, 140] | 70 [32, 348] | 4.1 [1.23, 10.1] | 77 [38, 240] | 56 [32, 192] |
-| way B, runs of neighboring blocks counted | 8.2 [6.4, 13.9] | above 2,000 | 8.6 [7.2, 12.6] | above 2,000 | 380 [below 1, above 500] | above 500 | above 2,000 | above 2,000 |
+| way B, runs of neighboring blocks counted | 8.2 [6.4, 13.9] | above 2,000 | 8.6 [7.2, 12.6] | above 2,000 | no worth | no worth | no worth | no worth |
 
 **The same worths in seconds, from 1,000 timed reads on two public object stores (GBIF, 2026)** (`seconds.csv`)
 
@@ -169,14 +169,14 @@ Written by `export_deger_tables.py` from the files in this folder. "open": this 
 |  | no query: best of 62 layouts, chosen with hindsight | 12.1 [8.6, 16.5] |
 |  | sets and limits from the log, drawn apart | 128 [21, 632] |
 
-**Kinds of later queries** (`kinds.csv`)
+**Kinds of later queries. No worth: the measured curve ends above its start, that is, logged queries do harm** (`kinds.csv`)
 
 | Log | Later queries | Number | Best recipe is worth | Best layout without queries |
 |---|---|---|---|---|
 | GBIF | the very box is not in the log | 7,070 | 10.1 [8.3, 14.8] | 16.7 [10.6, 25] |
 |  | taxon only | 2,843 | 12.0 [10.2, 16.0] | above 2,000 |
 |  | taxon and more | 3,785 | 11.9 [10.2, 17.7] | 25 [15.3, 38] |
-|  | no taxon | 751 | above 2,000 | above 2,000 |
+|  | no taxon | 751 | no worth | no worth |
 |  | nothing but the box was asked for | 1,815 | 10.8 [8.9, 15.9] | above 2,000 [459, above 2,000] |
 | Stack Exchange | the very box is not in the log | 312 | 58 [18.6, above 500] | 8.2 [5.8, 40] |
 |  | one attribute | 608 | 13.3 [6.4, 56] | 5.8 [3.3, 11.8] |
@@ -204,6 +204,25 @@ Written by `export_deger_tables.py` from the files in this folder. "open": this 
 | best recipe with made-up sets, judged by these queries | – | – | 65 [17.4, above 500] |
 | best recipe with one to four single attributes, judged by these queries | – | – | 61 [16.2, above 500] |
 | best general order, judged by these queries | – | – | 6.5 [below 1, 23] |
+
+**Single samples of logged queries: how many led to a layout that reads less than the best recipe with the same four attributes in every query, and less than the best recipe with made-up sets (counted after the tests, no verdict)** (`samples.csv`)
+
+| Logged queries in one sample | Less than the best recipe: GBIF, 2026 | Less than the best recipe: GBIF, a year earlier | Less than the best recipe: Stack Exchange | Less than the best recipe: SkyServer, 2026 | Less than with made-up sets: GBIF, 2026 | Less than with made-up sets: GBIF, a year earlier | Less than with made-up sets: Stack Exchange |
+|---|---|---|---|---|---|---|---|
+| 1 | 0 of 48 | 0 of 24 | 1 of 48 | 0 of 48 | 0 of 48 | 0 of 24 | 0 of 48 |
+| 2 | 0 of 48 | 0 of 24 | 1 of 48 | 0 of 48 | 0 of 48 | 0 of 24 | 0 of 48 |
+| 3 | 0 of 48 | 0 of 24 | 3 of 48 | 1 of 48 | 0 of 48 | 0 of 24 | 0 of 48 |
+| 5 | 1 of 48 | 1 of 24 | 10 of 48 | 3 of 48 | 0 of 48 | 0 of 24 | 1 of 48 |
+| 10 | 27 of 48 | 12 of 24 | 21 of 48 | 5 of 48 | 0 of 48 | 0 of 24 | 4 of 48 |
+| 20 | 45 of 48 | 23 of 24 | 29 of 48 | 8 of 48 | 0 of 48 | 0 of 24 | 14 of 48 |
+| 30 | 48 of 48 | 23 of 24 | 33 of 48 | 6 of 48 | 3 of 48 | 9 of 24 | 12 of 48 |
+| 50 | 48 of 48 | 24 of 24 | 35 of 48 | 20 of 48 | 20 of 48 | 22 of 24 | 20 of 48 |
+| 100 | 48 of 48 | 24 of 24 | 46 of 48 | 30 of 48 | 46 of 48 | 24 of 24 | 37 of 48 |
+| 200 | 24 of 24 | 24 of 24 | 24 of 24 | 20 of 24 | 24 of 24 | 24 of 24 | 23 of 24 |
+| 300 | 24 of 24 | 24 of 24 | 24 of 24 | 23 of 24 | 23 of 24 | 24 of 24 | 22 of 24 |
+| 500 | 12 of 12 | 12 of 12 | 12 of 12 | 12 of 12 | 12 of 12 | 12 of 12 | 12 of 12 |
+| 1,000 | 12 of 12 | 12 of 12 | – | 12 of 12 | 12 of 12 | 12 of 12 | – |
+| 2,000 | 12 of 12 | 12 of 12 | – | 12 of 12 | 12 of 12 | 12 of 12 | – |
 
 **The nine recipes with made-up sets: taxon, place and date each stand in a query with probability one half (Stack Exchange: each of the four attributes); best setting afterwards, three draws (added after the tests)** (`made_up_sets.csv`)
 
@@ -267,13 +286,13 @@ Written by `export_deger_tables.py` from the files in this folder. "open": this 
 |  | 1,000 | – | – | 46.0 [29.8, 73.7] | – | 41.7 [28.1, 62.8] |
 |  | 2,000 | – | – | 45.1 [29.1, 73.3] | – | 39.2 [26.3, 59.0] |
 
-**The third log counted in other ways, and split by kinds of later queries: costs after one and after 2,000 logged queries, after the best recipe and along the best general order, and the worth of both (setting and order chosen for each line)** (`third_log_parts.csv`)
+**The third log counted in other ways, and split by kinds of later queries: costs after one and after 2,000 logged queries, after the best recipe and along the best general order, and the worth of both (setting and order chosen for each line). No worth: the measured curve ends above its start, that is, logged queries do harm** (`third_log_parts.csv`)
 
 | Later queries and measure of cost | Number | One logged query | 2,000 logged | Best recipe | Best general order | Best recipe is worth | Best order is worth |
 |---|---|---|---|---|---|---|---|
 | all later queries, data read (the planned test) | 5,993 | 85.5 | 45.1 | 72.3 | 74.0 | 72 [36, 234] | 57 [32, 200] |
 | the same, blocks counted | 5,993 | 85.5 | 44.8 | 71.6 | 74.0 | 77 [38, 240] | 56 [32, 192] |
-| the same, runs of neighboring blocks counted | 5,993 | 11.8 | 13.3 | 4.3 | 5.2 | above 2,000 | above 2,000 |
+| the same, runs of neighboring blocks counted | 5,993 | 11.8 | 13.3 | 4.3 | 5.2 | no worth | no worth |
 | queries whose box is not in the log, data read | 5,835 | 26.9 | 19.8 | 13.3 | 15.2 | above 2,000 | above 2,000 [1,690, above 2,000] |
 | queries whose box is in the log, data read (counted after the result) | 158 | 2,250 | 980 | 2,248 | 2,172 | 1.03 [below 1, 2.07] | 4.2 [2.66, 10.5] |
 | queries that limit the place and nothing else, data read | 3,946 | 20.4 | 13.4 | 5.9 | 2.8 | above 2,000 | above 2,000 |

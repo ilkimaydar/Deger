@@ -2,7 +2,7 @@ log,kind,queries,recipe,order
 GBIF,the very box is not in the log,7070,"10.1 [8.3, 14.8]","16.7 [10.6, 25]"
 GBIF,taxon only,2843,"12.0 [10.2, 16.0]","above 2,000"
 GBIF,taxon and more,3785,"11.9 [10.2, 17.7]","25 [15.3, 38]"
-GBIF,no taxon,751,"above 2,000","above 2,000"
+GBIF,no taxon,751,no worth,no worth
 GBIF,nothing but the box was asked for,1815,"10.8 [8.9, 15.9]","above 2,000 [459, above 2,000]"
 Stack Exchange,the very box is not in the log,312,"58 [18.6, above 500]","8.2 [5.8, 40]"
 Stack Exchange,one attribute,608,"13.3 [6.4, 56]","5.8 [3.3, 11.8]"

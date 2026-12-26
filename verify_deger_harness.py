@@ -89,6 +89,10 @@ def main():
         check("printed tables equal the stored ones", r.returncode == 0 and text("results_deger", "tables", "tables.md") == open(os.path.join(d, "tables.md"), encoding="utf-8").read(), last(r))
         r = run("plot_deger_figures.py", "--out", d)
         check("figure", r.returncode == 0 and os.path.getsize(os.path.join(d, "worth.png")) > 20000, last(r))
+        r, w = run("samples_after.py", os.path.join(d, "samples_after.csv"), cwd=study), run("second_count_samples.py", cwd=study)
+        old, new = rows("study", "results", "tables", "samples_after.csv"), rows(d, "samples_after.csv") if r.returncode == 0 else []
+        good = w.returncode == 0 and len(old) == len(new) and all(x == y or isinstance(x, float) and isinstance(y, float) and abs(x - y) <= 1.1e-3 for a, b in zip(old, new) for x, y in zip(a, b))      # numbers of samples whole, costs with three digits
+        check("single samples of logged queries beside the best recipe, by the program that counted them and by other code", good, f"{len(old) - 1} lines equal" if good else last(r) + last(w))
         if shutil.which("g++") and importlib.util.find_spec("scipy"):
             S, env = "results/sums/", dict(PYTHONPATH=study, WORTH_ENGINE=os.path.join(d, "engine.so"))
             r = run("evaluate.py", "plans/design.json", os.path.join(d, "again"), "gbif=" + ",".join(S + x for x in ("gbif_main", "gbif_before", "gbif_mixes", "gbif_more")), "stack=" + ",".join(S + x for x in ("stack_main", "stack_waiting", "stack_mixes", "stack_more")), f"recipes={S}users", f"seconds={S}seconds/seconds.json", cwd=study, **env)

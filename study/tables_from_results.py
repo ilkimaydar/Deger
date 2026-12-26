@@ -39,6 +39,19 @@ def worth(v, most):
     return a if a == b == c else f"{a} [{b}, {c}]"
 
 
+NO = "no worth"
+
+
+def rises(measured):
+    """does the measured curve (plain means, before it is made falling) end above its start? Then logged queries do harm, no number of them is a fair price, and no worth exists"""
+    return float(measured[-1]) > float(measured[0])
+
+
+def value(part, source, most):
+    """the worth of a source on one curve of results.json, if it exists"""
+    return NO if rises(part["raw"]) else worth(part["sources"][source]["worth"], most)
+
+
 def setting(s):
     return {"[-4, -2]": "10^-4 to 10^-2", "[-4, 0]": "10^-4 to 1", "[-3, -1]": "10^-3 to 10^-1", "[-2, 0]": "10^-2 to 1", "['records']": "values of records", "['values']": "values"}.get(s, s.strip("[]"))
 
@@ -61,11 +74,11 @@ def main(folder):
     ONE, TWO = "sets of 1 to 4 attributes, ten draws", "groups at random, three draws"
     # what a thousand made-up queries are worth, and what other sources are
     order = ["best recipe", "best without queries", "templates: manual", "language model: an open model", "median tree", "default order", "made-up sets, real limits", "real sets, real limits", "real sets, made-up limits", "real sets, real widths", "every group, real limits", "made-up sets, made-up limits"]
-    out = [[SAY[s], *(x for k in names for x in (B[k]["sources"][s]["cost"][0], worth(B[k]["sources"][s]["worth"], most[k])))] for s in order]
+    out = [[SAY[s], *(x for k in names for x in (B[k]["sources"][s]["cost"][0], value(B[k], s, most[k])))] for s in order]
     out.insert(1, ["the same nine recipes with made-up sets of the four attributes, chosen with hindsight (added after the tests)", *(x for _, log in logs for x in (float(X["C1", log, "best recipe, " + TWO]["cost"]), cell("C1", log, "best recipe, " + TWO))), "", ""])
     put(folder, "prices", ["source", *(f"{q}_{k}" for k in names for q in ("cost", "worth"))], out)
     recipes = sorted((s for s in B["gbif"]["sources"] if s.startswith("recipe: ")), key=lambda s: B["gbif"]["sources"][s]["cost"][0])
-    put(folder, "recipes", ["recipe", *(f"{q}_{k}" for k in names for q in ("setting", "worth"))], [[s[8:], *(x for k in names for x in (setting(B[k]["sources"][s]["setting"]), worth(B[k]["sources"][s]["worth"], most[k])))] for s in recipes])
+    put(folder, "recipes", ["recipe", *(f"{q}_{k}" for k in names for q in ("setting", "worth"))], [[s[8:], *(x for k in names for x in (setting(B[k]["sources"][s]["setting"]), value(B[k], s, most[k])))] for s in recipes])
     ks = sorted({k for b in B.values() for k in b["k"]})
     with open(os.path.join(HERE, "results", "sky.json"), encoding="utf-8") as f:
         third = json.load(f)["curve"]
@@ -86,7 +99,11 @@ def main(folder):
         return w[0] if len(w) == 1 else f"{w[0]} [{w[1]}, {w[2]}]"
 
     def price(r):
-        return worth((r["worth"], r["worth_low"], r["worth_high"]), top) if r["worth"] else ""
+        """the worth of a line of sky.csv or sky_after.csv, if it exists: the curve is that of the same later queries in the same measure"""
+        if not r["worth"]:
+            return ""
+        ends = [back["logged queries", k] if r["later queries"] == "box in the log" else sky[r["later queries"], r["unit"], "logged queries", k] for k in ("1", str(top))]
+        return NO if rises([x["cost"] for x in ends]) else worth((r["worth"], r["worth_low"], r["worth_high"]), top)
 
     def both(source, k=""):
         return [x for asked in ("asked", "all asked") for x in (blocks(sky[asked, "read", source, k]), price(sky[asked, "read", source, k]))]
@@ -132,13 +149,14 @@ def main(folder):
     # other ways to learn a layout, other units
     lists = [("way A: the general order that reads least for the workload", lambda p: p["ways"]["A"]), ("way B: cuts at the ends of the queries, records counted", lambda p: p["ways"]["B"]), ("way C: B with the order of A inside", lambda p: p["ways"]["C"]), ("way B, blocks counted", lambda p: p["measures"]["blocks"]), ("way B, runs of neighboring blocks counted", lambda p: p["measures"]["runs"])]
     S3 = {(r["way"], r["source"]): r for r in rows("tables", "sky_ways.csv")}
-    third = [[price(S3[w, s]) if len(w) == 1 else price(sky["asked", w, s, ""]) for s in ("best recipe", "best general order")] for w in ("A", "B", "C", "blocks", "runs")]
-    put(folder, "ways", ["way", *(f"{q}_{k}" for k in (*names, "sky") for q in ("recipe", "order"))], [[n, *(x for s, k in STUDIES.items() for x in (worth(f(P[s])["sources"][q]["worth"], most[k]) for q in ("best recipe", "best without queries"))), *t] for (n, f), t in zip(lists, third)])
+    # the curves of the ways A, B and C fall on the third log: recount_from_sums.py looks
+    third = [[worth([S3[w, s][c] for c in ("worth", "worth_low", "worth_high")], top) if len(w) == 1 else price(sky["asked", w, s, ""]) for s in ("best recipe", "best general order")] for w in ("A", "B", "C", "blocks", "runs")]
+    put(folder, "ways", ["way", *(f"{q}_{k}" for k in (*names, "sky") for q in ("recipe", "order"))], [[n, *(x for s, k in STUDIES.items() for x in (value(f(P[s]), q, most[k]) for q in ("best recipe", "best without queries"))), *t] for (n, f), t in zip(lists, third)])
     W = rows("tables", "seconds_worth.csv")
     host = {"eu-central-1": "copy in Frankfurt", "us-east-1": "copy in Virginia"}
     put(folder, "seconds", ["copy", "source", "worth"], [[next(v for h, v in host.items() if h in r["host"]), {"recipe: windows on records": "windows on records, 0.01"}.get(r["source"], SAY.get(r["source"], r["source"])), worth((r["worth"], r["low"], r["high"]), 2000)] for r in W])
     # the tests of the plan
-    ask = {"H1": ("Is the best recipe worth at most 50 logged queries?", "worth", "below 50"), "H2": ("Do limits from the log with made-up combinations cost less than the reverse?", "ratio of costs", "below 1"), "H3": ("Do requests three to five years old cost at least 5 percent more than those of the last year?", "ratio of costs", "above 1.05"),
+    ask = {"H1": ("Is the best recipe, with the same four attributes in every query, worth at most 50 logged queries?", "worth", "below 50"), "H2": ("Do limits from the log with made-up combinations cost less than the reverse?", "ratio of costs", "below 1"), "H3": ("Do requests three to five years old cost at least 5 percent more than those of the last year?", "ratio of costs", "above 1.05"),
            "H4a": ("Does the sum of the worths foretell a mixture better than the larger of both?", "difference of errors", "below 0"), "the real queries alone": ("Few logged queries with a fixed recipe: cheaper than these queries alone?", "ratio of costs", "below 1"),
            "widened real queries": ("... than these queries made wider?", "ratio of costs", "below 1"), "moved shapes": ("... than their shapes moved to other places?", "ratio of costs", "below 1")}
     say = {"held": "yes", "refuted": "no", "open": "open"}
@@ -172,7 +190,14 @@ def main(folder):
         with open(os.path.join(HERE, "results", "sums", run, "rows.json"), encoding="utf-8") as f:
             size[s] = {c: sum(v) for c, v in json.load(f)["classes"][s.split(", ", 1)[1]].items()}
     word = {"box not logged": "the very box is not in the log", "box says all": "nothing but the box was asked for"}
-    put(folder, "kinds", ["log", "kind", "queries", "recipe", "order"], [[where[s], word.get(c, c), size[s][c], *(worth(P[s]["classes"][c]["sources"][q]["worth"], most[STUDIES[s]]) for q in ("best recipe", "best without queries"))] for s, v in kinds.items() for c in v if c in P[s]["classes"]])
+    put(folder, "kinds", ["log", "kind", "queries", "recipe", "order"], [[where[s], word.get(c, c), size[s][c], *(value(P[s]["classes"][c], q, most[STUDIES[s]]) for q in ("best recipe", "best without queries"))] for s, v in kinds.items() for c in v if c in P[s]["classes"]])
+    # single samples of logged queries beside the best recipe, counted after the tests
+    V, four = {(r["log"], int(r["k"])): r for r in rows("tables", "samples_after.csv")}, ("gbif", "before", "stack", "sky")
+
+    def below(log, k, what):
+        r = V.get((log, k))
+        return f"{r[what]} of {r['samples']}" if r and r[what] else ""
+    put(folder, "samples", ["k", *four, *(f"{n}_made" for n in four[:3])], [[k, *(below(n, k, "below_recipe") for n in four), *(below(n, k, "below_made") for n in four[:3])] for k in sorted({k for _, k in V})])
     # the added counts, one line each
 
     def line(key, words, count, gbif, stack=None, before=None):
