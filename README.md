@@ -138,13 +138,15 @@ The sets of attributes in the example filters of a manual are worth a try, too, 
 
 Three public tables of ten million records in 2,441 blocks, each with the log of its users: records of species at GBIF with 7,379 random download requests of the twelve months to November 2026, reduced to boxes; posts of Stack Overflow with 819 queries of its public query page; and objects of the Sloan Digital Sky Survey with 5,993 queries from random slices of the log of its public service SkyServer, of the same twelve months. Layouts were learned from what came before these requests. The plan was fixed before the requests were drawn. SkyServer was added after the other tests and for the main question alone, by [a plan of its own](study/plans/PLAN_THIRD_LOG.md), fixed before any query of its two years was read. Worth in logged queries, 95 percent interval in brackets:
 
-| blocks arranged after | GBIF, 2026 | GBIF, a year earlier | Stack Exchange | SkyServer, 2026 |
+| blocks arranged after | GBIF, 2026 | GBIF, a year earlier | Stack Exchange | SkyServer, 2026 ¹ |
 |---|---|---|---|---|
 | best of nine recipes with 35 settings, the same four attributes in every query, chosen afterwards | 10.0 [8.1, 14.7] | 9.5 [8.3, 13.4] | 10.8 [below 1, 59] | 72 [36, 234] |
 | the same recipes with made-up sets (taxon, place and date each in half of the queries), chosen afterwards, added after the tests | 53 [39, 366] | 34 [28, 44] | 59 [31, 158] | not run |
 | **no query: best general order, chosen afterwards** | 16.5 [10.5, 24] | 94 [60, 142] | 4.9 [2.40, 10.9] | 57 [32, 200] |
 | ten example filters of the archive's manual (Stack Exchange: a filter on the kind of post; SkyServer: the attribute sets of 13 sample statements) | 27 [22, 37] | 24 [19.4, 29] | 3.3 [1.57, 5.5] | below 1 |
 | 100 queries written by a language model | 14.3 [12.1, 17.3] | 7.5 [6.4, 8.8] | below 1 [below 1, 1.99] | not run |
+
+¹ The SkyServer column leaves out two very frequent queries, boxes that programs send at all hours. With them kept, its first line reads 82 [48, 381].
 
 The first line answers the main question of the plan: is the best recipe worth at most fifty logged queries? On GBIF yes, and this yes is for recipes that limit the same four attributes in every query. With made-up sets the interval goes from 39 to 366: had the plan asked about them, its question would have stayed open there, too. On Stack Exchange and on SkyServer fifty lies inside the interval, so both tests stayed open (SkyServer: p = 0.39).
 
