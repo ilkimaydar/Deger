@@ -253,7 +253,7 @@ def third():
     def key(box):
         return tuple((c, *(None if x is None else round(float(x), 5) for x in box[c])) for c in sorted(box))
     number = {w: collections.Counter(key(q[3]) for q in Q if q[0] == w) for w in ("asked", "logged")}
-    often = {b for v in number.values() for b, n in v.items() if n > .05 * sum(v.values())}                      # boxes that programs send at all hours
+    often = {b for v in number.values() for b, n in v.items() if n > .05 * sum(v.values())}                      # the very frequent boxes, left out of the main line
     asked, logged = ([{c: v for c, v in q[3].items() if c in names} for q in Q if q[0] == w and key(q[3]) not in often and names & set(q[3])] for w in ("asked", "logged"))
     seen = {key(b) for b in logged}
     back, fresh = [b for b in asked if key(b) in seen], [b for b in asked if key(b) not in seen]

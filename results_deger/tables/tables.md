@@ -1,11 +1,11 @@
 # Our tables
 Written by `export_deger_tables.py` from the files in this folder. "open": this run was not finished when the version was made.
 
-**What each source of queries is worth, in logged queries [95 percent interval], and what a later query reads after it (cost, in blocks of mean size; the table has 2,441)** (`prices.csv`)
+**What each source of queries is worth, in logged queries [95 percent interval], and what a later query reads after it (cost, in blocks of mean size; the table has 2,441). For the best recipe with the same four attributes in every query the interval is that of the planned test; the price list, which draws the random samples in another order, gives [8.3, 13.4] for GBIF a year earlier and [below 1, 59] for Stack Exchange (study/results/results.json)** (`prices.csv`)
 
 | Blocks arranged after | GBIF, 2026 | cost | GBIF, a year earlier | cost | Stack Exchange | cost | Stack Exchange, with waiting queries | cost |
 |---|---|---|---|---|---|---|---|---|
-| best of nine recipes with 35 settings, every query limits the same four attributes, chosen with hindsight | 10.0 [8.1, 14.7] | 160 | 9.5 [8.3, 13.4] | 124 | 10.8 [below 1, 59] | 838 | 10.8 [below 1, 75] | 855 |
+| best of nine recipes with 35 settings, every query limits the same four attributes, chosen with hindsight | 10.0 [8.1, 14.7] | 160 | 9.5 [8.2, 13.4] | 124 | 10.8 [1.05, 58] | 838 | 10.8 [below 1, 75] | 855 |
 | the same nine recipes with made-up sets of the four attributes, chosen with hindsight (added after the tests) | 53 [39, 366] | 127 | 34 [28, 44] | 96 | 59 [31, 158] | 835 | – | – |
 | no query: best of 62 layouts, chosen with hindsight | 16.5 [10.5, 24] | 148 | 94 [60, 142] | 82 | 4.9 [2.40, 10.9] | 839 | 5.1 [2.77, 17.6] | 856 |
 | ten example filters of the manual, values from records | 27 [22, 37] | 138 | 24 [19.4, 29] | 103 | 3.3 [1.57, 5.5] | 839 | 3.6 [2.76, 10.8] | 856 |
@@ -146,12 +146,12 @@ Written by `export_deger_tables.py` from the files in this folder. "open": this 
 |  | 1,000 | 10.9 [below 1, 58] | 838 |
 |  | 10,000 | 6.3 [below 1, 60] | 838 |
 
-**Other ways to learn a layout, and other measures of cost. On SkyServer the ways A and C were counted after the result; with way A every sample of 200 or more logged queries leads to the very order that the best recipe leads to. No worth: the measured curve ends above its start, that is, logged queries do harm** (`ways.csv`)
+**Other ways to learn a layout, and other measures of cost. On SkyServer the ways A and C were counted after the result; with way A every sample of 200 or more logged queries leads to the very order that the best recipe leads to. No worth: the measured curve ends above its start, that is, logged queries do harm. For the best recipe with the same four attributes in every query the interval is that of the planned test; the price list, which draws the random samples in another order, gives [8.3, 13.4] for GBIF a year earlier and [below 1, 59] for Stack Exchange (study/results/results.json)** (`ways.csv`)
 
 | Way and measure of cost | GBIF, 2026: best recipe | no query | GBIF, a year earlier: best recipe | no query | Stack Exchange: best recipe | no query | SkyServer, 2026: best recipe | no query |
 |---|---|---|---|---|---|---|---|---|
 | way A: the general order that reads least for the workload | 12.3 [8.5, 31] | above 2,000 | 7.3 [4.5, 15.9] | above 2,000 [1,000, above 2,000] | 38 [21, above 500] | above 500 | 200 [30, 200] | 200 [100, above 2,000] |
-| way B: cuts at the ends of the queries, records counted | 10.0 [8.1, 14.7] | 16.5 [10.5, 24] | 9.5 [8.3, 13.4] | 94 [60, 142] | 10.8 [below 1, 59] | 4.9 [2.40, 10.9] | 72 [36, 234] | 57 [32, 200] |
+| way B: cuts at the ends of the queries, records counted | 10.0 [8.1, 14.7] | 16.5 [10.5, 24] | 9.5 [8.2, 13.4] | 94 [60, 142] | 10.8 [1.05, 58] | 4.9 [2.40, 10.9] | 72 [36, 234] | 57 [32, 200] |
 | way C: B with the order of A inside | 39 [16.7, 155] | 81 [40, 164] | 6.1 [1.96, 9.5] | 51 [30, 70] | 19.9 [18.1, 31] | 24 [19.1, 33] | 37 [6.6, 121] | 31 [4.9, 52] |
 | way B, blocks counted | 10.3 [8.5, 15.1] | 16.4 [10.5, 24] | 9.9 [8.6, 13.9] | 93 [59, 140] | 70 [32, 348] | 4.1 [1.23, 10.1] | 77 [38, 240] | 56 [32, 192] |
 | way B, runs of neighboring blocks counted | 8.2 [6.4, 13.9] | above 2,000 | 8.6 [7.2, 12.6] | above 2,000 | no worth | no worth | no worth | no worth |
@@ -252,7 +252,7 @@ Written by `export_deger_tables.py` from the files in this folder. "open": this 
 | fixed share of records | 1e-05 | below 1 [below 1, 1.19] | 1e-05 | below 1 [below 1, 1.07] | 1e-05 | 57 [21, 116] |
 | random pairs | values of records | below 1 [below 1, 1.52] | values of records | below 1 [below 1, 1.05] | values of records | 37 [10.5, 73] |
 
-**The third log, SkyServer: what a later query reads (cost, in blocks of mean size; the table has 2,441) and the worth in logged queries, with 95 percent intervals. One test was planned, on the best recipe; it stayed open. Right: with two boxes that programs send at all hours** (`third_log.csv`)
+**The third log, SkyServer: what a later query reads (cost, in blocks of mean size; the table has 2,441) and the worth in logged queries, with 95 percent intervals. One test was planned, on the best recipe; it stayed open. Right: with the two very frequent queries kept** (`third_log.csv`)
 
 | Blocks arranged after | Source | Best setting | Worth | Cost | Worth, all boxes | Cost, all boxes |
 |---|---|---|---|---|---|---|
@@ -296,7 +296,7 @@ Written by `export_deger_tables.py` from the files in this folder. "open": this 
 | queries whose box is not in the log, data read | 5,835 | 26.9 | 19.8 | 13.3 | 15.2 | above 2,000 | above 2,000 [1,690, above 2,000] |
 | queries whose box is in the log, data read (counted after the result) | 158 | 2,250 | 980 | 2,248 | 2,172 | 1.03 [below 1, 2.07] | 4.2 [2.66, 10.5] |
 | queries that limit the place and nothing else, data read | 3,946 | 20.4 | 13.4 | 5.9 | 2.8 | above 2,000 | above 2,000 |
-| with the two boxes that programs send at all hours, data read | 7,211 | 75.5 | 39.2 | 61.0 | 63.1 | 82 [48, 381] | 70 [26, 207] |
+| with the two very frequent queries kept, data read | 7,211 | 75.5 | 39.2 | 61.0 | 63.1 | 82 [48, 381] | 70 [26, 207] |
 
 **Where the recipes come from (our words)** (`literature.csv`)
 

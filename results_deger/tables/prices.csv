@@ -1,5 +1,5 @@
 source,cost_gbif,worth_gbif,cost_before,worth_before,cost_stack,worth_stack,cost_waiting,worth_waiting
-"best of nine recipes with 35 settings, every query limits the same four attributes, chosen with hindsight",160.0,"10.0 [8.1, 14.7]",124.0,"9.5 [8.3, 13.4]",837.8,"10.8 [below 1, 59]",854.8,"10.8 [below 1, 75]"
+"best of nine recipes with 35 settings, every query limits the same four attributes, chosen with hindsight",160.0,"10.0 [8.1, 14.7]",124.0,"9.5 [8.2, 13.4]",837.8,"10.8 [1.05, 58]",854.8,"10.8 [below 1, 75]"
 "the same nine recipes with made-up sets of the four attributes, chosen with hindsight (added after the tests)",126.8,"53 [39, 366]",95.896,"34 [28, 44]",834.8,"59 [31, 158]",,
 "no query: best of 62 layouts, chosen with hindsight",148.4,"16.5 [10.5, 24]",81.58,"94 [60, 142]",838.7,"4.9 [2.40, 10.9]",855.5,"5.1 [2.77, 17.6]"
 "ten example filters of the manual, values from records",137.5,"27 [22, 37]",103.4,"24 [19.4, 29]",839.1,"3.3 [1.57, 5.5]",855.7,"3.6 [2.76, 10.8]"

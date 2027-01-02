@@ -62,6 +62,11 @@ def main(folder):
         R = json.load(f)
     P, T = R["prices"], R["tests"]
     B = {k: P[s]["ways"]["B"] for s, k in STUDIES.items()}
+    # The best recipe with the same four attributes carries the interval of the planned test. The price list draws the same weeks again, but the random samples and
+    # draws in another order, so the ends of its intervals differ a little (results.json holds both; the observed value is the same).
+    for s, k in STUDIES.items():
+        assert B[k]["sources"]["best recipe"]["worth"][0] == T[s]["H1"]["value"][0], s
+        B[k]["sources"]["best recipe"]["worth"] = T[s]["H1"]["value"]
     most = {k: b["k"][-1] for k, b in B.items()}
     names = list(STUDIES.values())
     # counts that were added after the tests (reader.csv with all digits, so that a number is rounded once)
@@ -123,7 +128,7 @@ def main(folder):
     out += [[f"k {k}", "logged queries", f"{k:,}", "", *both("logged queries", str(k))] for k in ks]
     put(folder, "third_log", ["id", "group", "source", "setting", "cost", "worth", "cost_all", "worth_all"], out)
     parts = [("read", "all later queries, data read (the planned test)", "asked", "read"), ("blocks", "the same, blocks counted", "asked", "blocks"), ("runs", "the same, runs of neighboring blocks counted", "asked", "runs"), ("new", "queries whose box is not in the log, data read", "asked", "read, box not logged"), ("back", "queries whose box is in the log, data read (counted after the result)", "asked", "box in the log"),
-             ("place", "queries that limit the place and nothing else, data read", "asked", "read, place only"), ("all", "with the two boxes that programs send at all hours, data read", "all asked", "read")]
+             ("place", "queries that limit the place and nothing else, data read", "asked", "read, place only"), ("all", "with the two very frequent queries kept, data read", "all asked", "read")]
     out = []
     for key, words, asked, unit in parts:
         def at(source, k=""):

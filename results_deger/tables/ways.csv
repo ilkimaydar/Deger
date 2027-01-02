@@ -1,6 +1,6 @@
 way,recipe_gbif,order_gbif,recipe_before,order_before,recipe_stack,order_stack,recipe_waiting,order_waiting,recipe_sky,order_sky
 way A: the general order that reads least for the workload,"12.3 [8.5, 31]","above 2,000","7.3 [4.5, 15.9]","above 2,000 [1,000, above 2,000]","38 [21, above 500]",above 500,"44 [19.2, above 500]",above 500,"200 [30, 200]","200 [100, above 2,000]"
-"way B: cuts at the ends of the queries, records counted","10.0 [8.1, 14.7]","16.5 [10.5, 24]","9.5 [8.3, 13.4]","94 [60, 142]","10.8 [below 1, 59]","4.9 [2.40, 10.9]","10.8 [below 1, 75]","5.1 [2.77, 17.6]","72 [36, 234]","57 [32, 200]"
+"way B: cuts at the ends of the queries, records counted","10.0 [8.1, 14.7]","16.5 [10.5, 24]","9.5 [8.2, 13.4]","94 [60, 142]","10.8 [1.05, 58]","4.9 [2.40, 10.9]","10.8 [below 1, 75]","5.1 [2.77, 17.6]","72 [36, 234]","57 [32, 200]"
 way C: B with the order of A inside,"39 [16.7, 155]","81 [40, 164]","6.1 [1.96, 9.5]","51 [30, 70]","19.9 [18.1, 31]","24 [19.1, 33]","31 [16.1, 45]","41 [19.3, 51]","37 [6.6, 121]","31 [4.9, 52]"
 "way B, blocks counted","10.3 [8.5, 15.1]","16.4 [10.5, 24]","9.9 [8.6, 13.9]","93 [59, 140]","70 [32, 348]","4.1 [1.23, 10.1]","91 [40, 186]","4.3 [2.32, 12.8]","77 [38, 240]","56 [32, 192]"
 "way B, runs of neighboring blocks counted","8.2 [6.4, 13.9]","above 2,000","8.6 [7.2, 12.6]","above 2,000",no worth,no worth,no worth,no worth,no worth,no worth
