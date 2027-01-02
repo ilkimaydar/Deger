@@ -1,0 +1,34 @@
+{
+ "what": "counted again from the sealed plan; not the result file of the run that drew the requests",
+ "plan_sha256": "b9c3b056e338401039f3ac540c9a5b7c93c559d308cf42b9a2558e5385b9094a",
+ "frozen_list_sha256": "3bff50716cd0679a87a025a6d64d4a9e19f6340b613e5c7afe3559c7f871ed76",
+ "numpy": "2.5.3",
+ "drawn": {
+  "asked": 8000,
+  "logged": 8000
+ },
+ "left_out": {
+  "asked": 14,
+  "logged": 14
+ },
+ "asked_for": {
+  "asked": 7986,
+  "logged": 7986
+ },
+ "total_asked_for": 15972,
+ "usable": {
+  "asked": 7379,
+  "logged": 7595
+ },
+ "usable_not_among_drawn": {
+  "asked": 0,
+  "logged": 0
+ },
+ "share_usable_percent": {
+  "asked": 92.3991985975457,
+  "logged": 95.10393188079138
+ },
+ "example_request_read": 1,
+ "total_read": 15973,
+ "runner_log_total": 15973
+}

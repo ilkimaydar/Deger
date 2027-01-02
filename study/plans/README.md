@@ -6,6 +6,7 @@
 | `CHANGES.md` | the changes after the plan was fixed, as far as they concern files of this repository, with time and reason |
 | `PLAN_AFTER_READER.md` | counts that were added after the tests were decided, with the meaning of each outcome, written before the first of them was made |
 | `PLAN_THIRD_LOG.md` | the plan of the third log, SkyServer: one test, what we expected, what each outcome would mean; fixed before any query of its two years was read |
+| `PLAN_CHECKS.md` | checks added after all results, on estimators, periods and the cost of pricing, written before they were run; cleaned copy, with what was changed after the first run |
 | `REHEARSAL.md` | rehearsals of the first plan on development data, before it was fixed |
 | `CHECKSUMS.txt` | SHA-256 of the plans, of the settings and of every program, before a request was drawn |
 | `design.json`, `study_gbif.json`, `study_stack.json` | the settings of the runs |

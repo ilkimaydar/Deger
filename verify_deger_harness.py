@@ -60,6 +60,17 @@ def alike(a, b):
     return a == b
 
 
+def close(a, b):
+    """equal, but for the last of the four digits with which the checks are stored"""
+    if isinstance(b, dict):
+        return isinstance(a, dict) and a.keys() == b.keys() and all(close(a[k], b[k]) for k in b)
+    if isinstance(b, list):
+        return isinstance(a, list) and len(a) == len(b) and all(map(close, a, b))
+    if isinstance(b, float) and isinstance(a, (int, float)):
+        return abs(a - b) <= max(2e-4, 1e-6 * abs(b))
+    return a == b
+
+
 def main():
     study = os.path.join(ROOT, "study")
     r = run("-m", "deger.selftest")
@@ -73,6 +84,12 @@ def main():
     check("every module of the package can be loaded", all(importlib.import_module(n) for n in names), f"{len(names)} modules")
     r = run("recount_from_sums.py", "--quiet", cwd=study)
     check("our prices again from the stored sums, by a second program", r.returncode == 0, last(r))
+    with tempfile.TemporaryDirectory() as d:
+        for program, folder in (("robust.py", "checks"), ("robust_sealed_draws.py", "checks_sealed_draws")):
+            r = run(program, "results/sums", ".", os.path.join(d, folder), cwd=study)
+            names = sorted(f for f in os.listdir(os.path.join(ROOT, "study", "results", folder)) if f.startswith("r") and f.endswith(".json"))
+            off = [f for f in names if not os.path.isfile(os.path.join(d, folder, f)) or not close(json.loads(text(d, folder, f)), json.loads(text("study", "results", folder, f)))]
+            check(f"checks added after the results, made again: {program}", r.returncode == 0 and names and not off, f"{len(names)} files {off or 'equal'}" if r.returncode == 0 else last(r))
     import lzma
     lists = [json.loads(lzma.open(os.path.join(study, "facts", f"requests_{i}.json.xz")).read())["requests"] for i in (1, 2)]
     check("the stored requests carry no number and no minute", all(q[1] == "" and q[3].endswith("T00:00") and q[4] is None for x in lists for q in x) and not re.search(r"\d{7}-\d{12}", json.dumps(lists)), f"{sum(map(len, lists)):,} boxes")

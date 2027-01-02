@@ -1,0 +1,986 @@
+{
+ "gbif": {
+  "year_setting": {
+   "best recipe": "Gaussian clusters [0.01]",
+   "best order": "weave 3 taxon, 0 lon+lat, 0 date"
+  },
+  "quarters": {
+   "Q1": {
+    "best recipe": {
+     "within": [
+      10.7486,
+      9.2155,
+      15.2136
+     ],
+     "setting": "nine tenths on records [0.01]",
+     "fixed": [
+      10.0708,
+      6.8322,
+      14.5003
+     ]
+    },
+    "best order": {
+     "within": [
+      36.1399,
+      22.7086,
+      51.1161
+     ],
+     "setting": "weave 6 taxon, 3 lon+lat, 6 date",
+     "fixed": [
+      25.7536,
+      17.4712,
+      34.28
+     ]
+    },
+    "queries": 1754
+   },
+   "Q2": {
+    "best recipe": {
+     "within": [
+      8.8156,
+      7.6752,
+      13.8843
+     ],
+     "setting": "nine tenths on records [0.01]",
+     "fixed": [
+      8.6372,
+      5.5317,
+      13.3772
+     ]
+    },
+    "best order": {
+     "within": [
+      29.0768,
+      15.7877,
+      47.8286
+     ],
+     "setting": "weave 6 taxon, 3 lon+lat, 3 date",
+     "fixed": [
+      22.1466,
+      12.6569,
+      30.2384
+     ]
+    },
+    "queries": 2437
+   },
+   "Q3": {
+    "best recipe": {
+     "within": [
+      14.2052,
+      9.7434,
+      4000.0
+     ],
+     "setting": "Gaussian clusters [0.01]",
+     "fixed": [
+      14.2052,
+      8.3075,
+      4000.0
+     ]
+    },
+    "best order": {
+     "within": [
+      8.5034,
+      2.7554,
+      18.9044
+     ],
+     "setting": "weave 3 taxon, 0 lon+lat, 0 date",
+     "fixed": [
+      8.5034,
+      2.66,
+      18.6401
+     ]
+    },
+    "queries": 1648
+   },
+   "Q4": {
+    "best recipe": {
+     "within": [
+      9.6317,
+      6.5563,
+      4000.0
+     ],
+     "setting": "Gaussian clusters [0.01]",
+     "fixed": [
+      9.6317,
+      6.4156,
+      17.888
+     ]
+    },
+    "best order": {
+     "within": [
+      9.0,
+      3.1927,
+      23.2383
+     ],
+     "setting": "weave 3 taxon, 0 lon+lat, 0 date",
+     "fixed": [
+      9.0,
+      1.7701,
+      21.9947
+     ]
+    },
+    "queries": 1540
+   }
+  },
+  "held_out": {
+   "first then second": {
+    "best recipe": {
+     "chosen_on_other_part": "nine tenths on records [0.01]",
+     "held_out": [
+      7.8733,
+      4.6489,
+      11.8338
+     ],
+     "best_on_this_part": "Gaussian clusters [0.01]",
+     "with_hindsight": [
+      11.7819,
+      8.0323,
+      18.4943
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "held_out": [
+      2.3646,
+      0.5,
+      10.6997
+     ],
+     "best_on_this_part": "weave 3 taxon, 0 lon+lat, 0 date",
+     "with_hindsight": [
+      8.7433,
+      3.7203,
+      16.2344
+     ]
+    }
+   },
+   "second then first": {
+    "best recipe": {
+     "chosen_on_other_part": "Gaussian clusters [0.01]",
+     "held_out": [
+      9.2121,
+      6.1589,
+      13.4878
+     ],
+     "best_on_this_part": "nine tenths on records [0.01]",
+     "with_hindsight": [
+      9.5772,
+      8.4383,
+      13.9673
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 3 taxon, 0 lon+lat, 0 date",
+     "held_out": [
+      23.5064,
+      16.5477,
+      29.7104
+     ],
+     "best_on_this_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "with_hindsight": [
+      31.5936,
+      20.4401,
+      44.1852
+     ]
+    }
+   },
+   "odd then even": {
+    "best recipe": {
+     "chosen_on_other_part": "Gaussian clusters [0.01]",
+     "held_out": [
+      10.3137,
+      6.7254,
+      15.7308
+     ],
+     "best_on_this_part": "Gaussian clusters [0.01]",
+     "with_hindsight": [
+      10.3137,
+      8.2823,
+      15.4786
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 3 taxon, 0 lon+lat, 0 date",
+     "held_out": [
+      13.5129,
+      6.92,
+      22.19
+     ],
+     "best_on_this_part": "weave 3 taxon, 0 lon+lat, 0 date",
+     "with_hindsight": [
+      13.5129,
+      6.92,
+      25.0099
+     ]
+    }
+   },
+   "even then odd": {
+    "best recipe": {
+     "chosen_on_other_part": "Gaussian clusters [0.01]",
+     "held_out": [
+      9.7406,
+      6.5556,
+      14.2096
+     ],
+     "best_on_this_part": "Gaussian clusters [0.01]",
+     "with_hindsight": [
+      9.7406,
+      7.7432,
+      14.4539
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 3 taxon, 0 lon+lat, 0 date",
+     "held_out": [
+      19.4392,
+      12.2067,
+      26.3377
+     ],
+     "best_on_this_part": "weave 3 taxon, 0 lon+lat, 0 date",
+     "with_hindsight": [
+      19.4392,
+      12.2067,
+      31.6906
+     ]
+    }
+   }
+  }
+ },
+ "before": {
+  "year_setting": {
+   "best recipe": "nine tenths on records [0.01]",
+   "best order": "weave 6 taxon, 3 lon+lat, 3 date"
+  },
+  "quarters": {
+   "Q1": {
+    "best recipe": {
+     "within": [
+      8.8791,
+      7.512,
+      12.8325
+     ],
+     "setting": "nine tenths on records [0.01]",
+     "fixed": [
+      8.8791,
+      7.1627,
+      11.5247
+     ]
+    },
+    "best order": {
+     "within": [
+      65.1742,
+      42.0355,
+      106.335
+     ],
+     "setting": "weave 6 taxon, 3 lon+lat, 3 date",
+     "fixed": [
+      65.1742,
+      42.0355,
+      100.3713
+     ]
+    },
+    "queries": 1031
+   },
+   "Q2": {
+    "best recipe": {
+     "within": [
+      8.5529,
+      7.4164,
+      13.2257
+     ],
+     "setting": "records as corners [0.01]",
+     "fixed": [
+      8.3568,
+      6.7329,
+      10.6644
+     ]
+    },
+    "best order": {
+     "within": [
+      54.1291,
+      37.8217,
+      80.9164
+     ],
+     "setting": "weave 6 taxon, 3 lon+lat, 3 date",
+     "fixed": [
+      54.1291,
+      37.8217,
+      80.0059
+     ]
+    },
+    "queries": 1317
+   },
+   "Q3": {
+    "best recipe": {
+     "within": [
+      12.3962,
+      9.4905,
+      23.0
+     ],
+     "setting": "records as corners [0.01]",
+     "fixed": [
+      12.1848,
+      8.8887,
+      18.4105
+     ]
+    },
+    "best order": {
+     "within": [
+      216.0467,
+      109.454,
+      374.0737
+     ],
+     "setting": "weave 6 taxon, 3 lon+lat, 0 date",
+     "fixed": [
+      193.9783,
+      107.4303,
+      319.4992
+     ]
+    },
+    "queries": 2945
+   },
+   "Q4": {
+    "best recipe": {
+     "within": [
+      8.4478,
+      7.4601,
+      11.0854
+     ],
+     "setting": "nine tenths on records [0.01]",
+     "fixed": [
+      8.4478,
+      7.1615,
+      10.046
+     ]
+    },
+    "best order": {
+     "within": [
+      39.6831,
+      28.4858,
+      49.7476
+     ],
+     "setting": "weave 6 taxon, 3 lon+lat, 3 date",
+     "fixed": [
+      39.6831,
+      28.271,
+      49.7476
+     ]
+    },
+    "queries": 2302
+   }
+  },
+  "held_out": {
+   "first then second": {
+    "best recipe": {
+     "chosen_on_other_part": "nine tenths on records [0.01]",
+     "held_out": [
+      10.1207,
+      8.1737,
+      14.0137
+     ],
+     "best_on_this_part": "nine tenths on records [0.01]",
+     "with_hindsight": [
+      10.1207,
+      8.476,
+      14.9425
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "held_out": [
+      118.8759,
+      60.5113,
+      182.5919
+     ],
+     "best_on_this_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "with_hindsight": [
+      118.8759,
+      60.5113,
+      189.0869
+     ]
+    }
+   },
+   "second then first": {
+    "best recipe": {
+     "chosen_on_other_part": "nine tenths on records [0.01]",
+     "held_out": [
+      8.5713,
+      7.0014,
+      10.7342
+     ],
+     "best_on_this_part": "nine tenths on records [0.01]",
+     "with_hindsight": [
+      8.5713,
+      7.5334,
+      12.5595
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "held_out": [
+      58.7133,
+      43.8081,
+      79.8232
+     ],
+     "best_on_this_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "with_hindsight": [
+      58.7133,
+      43.8081,
+      80.448
+     ]
+    }
+   },
+   "odd then even": {
+    "best recipe": {
+     "chosen_on_other_part": "nine tenths on records [0.01]",
+     "held_out": [
+      9.7511,
+      7.6341,
+      13.946
+     ],
+     "best_on_this_part": "nine tenths on records [0.01]",
+     "with_hindsight": [
+      9.7511,
+      8.0548,
+      15.1091
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "held_out": [
+      94.0361,
+      46.327,
+      163.118
+     ],
+     "best_on_this_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "with_hindsight": [
+      94.0361,
+      46.4555,
+      164.1644
+     ]
+    }
+   },
+   "even then odd": {
+    "best recipe": {
+     "chosen_on_other_part": "nine tenths on records [0.01]",
+     "held_out": [
+      9.3157,
+      7.7805,
+      11.7427
+     ],
+     "best_on_this_part": "nine tenths on records [0.01]",
+     "with_hindsight": [
+      9.3157,
+      8.2262,
+      13.0018
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "held_out": [
+      94.714,
+      54.5235,
+      150.6348
+     ],
+     "best_on_this_part": "weave 6 taxon, 3 lon+lat, 3 date",
+     "with_hindsight": [
+      94.714,
+      54.5235,
+      158.1572
+     ]
+    }
+   }
+  }
+ },
+ "stack": {
+  "year_setting": {
+   "best recipe": "fixed share of records [0.0001]",
+   "best order": "weave 3 posttypeid"
+  },
+  "quarters": {
+   "Q1": {
+    "best recipe": {
+     "within": [
+      53.448,
+      0.5,
+      407.5284
+     ],
+     "setting": "fixed share of records [0.0001]",
+     "fixed": [
+      53.448,
+      0.5,
+      286.033
+     ]
+    },
+    "best order": {
+     "within": [
+      4.5256,
+      0.5,
+      155.5939
+     ],
+     "setting": "weave 3 posttypeid",
+     "fixed": [
+      4.5256,
+      0.5,
+      84.6566
+     ]
+    },
+    "queries": 209
+   },
+   "Q2": {
+    "best recipe": {
+     "within": [
+      4.9517,
+      0.5,
+      73.2149
+     ],
+     "setting": "fixed share of records [0.01]",
+     "fixed": [
+      0.5,
+      0.5,
+      72.9991
+     ]
+    },
+    "best order": {
+     "within": [
+      6.8639,
+      4.447,
+      23.7407
+     ],
+     "setting": "weave 3 posttypeid",
+     "fixed": [
+      6.8639,
+      4.4395,
+      23.7407
+     ]
+    },
+    "queries": 210
+   },
+   "Q3": {
+    "best recipe": {
+     "within": [
+      56.7756,
+      21.0487,
+      174.1528
+     ],
+     "setting": "fixed share of records [0.0001]",
+     "fixed": [
+      56.7756,
+      0.5,
+      133.5199
+     ]
+    },
+    "best order": {
+     "within": [
+      5.0225,
+      0.5,
+      48.1725
+     ],
+     "setting": "weave 3 posttypeid",
+     "fixed": [
+      5.0225,
+      0.5,
+      40.9417
+     ]
+    },
+    "queries": 222
+   },
+   "Q4": {
+    "best recipe": {
+     "within": [
+      9.5591,
+      4.9971,
+      49.6883
+     ],
+     "setting": "fixed share of records [0.0001]",
+     "fixed": [
+      9.5591,
+      0.5,
+      30.5326
+     ]
+    },
+    "best order": {
+     "within": [
+      3.0939,
+      1.4149,
+      5.8044
+     ],
+     "setting": "hilbert creationdate+score+answercount",
+     "fixed": [
+      1.6332,
+      0.5,
+      4.8815
+     ]
+    },
+    "queries": 178
+   }
+  },
+  "held_out": {
+   "first then second": {
+    "best recipe": {
+     "chosen_on_other_part": "fixed share of records [0.0001]",
+     "held_out": [
+      19.8224,
+      0.5,
+      69.4882
+     ],
+     "best_on_this_part": "fixed share of records [0.0001]",
+     "with_hindsight": [
+      19.8224,
+      5.7783,
+      69.6148
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 3 posttypeid",
+     "held_out": [
+      3.6166,
+      0.5,
+      11.1893
+     ],
+     "best_on_this_part": "weave 3 posttypeid",
+     "with_hindsight": [
+      3.6166,
+      0.5,
+      11.1893
+     ]
+    }
+   },
+   "second then first": {
+    "best recipe": {
+     "chosen_on_other_part": "fixed share of records [0.0001]",
+     "held_out": [
+      4.9876,
+      0.5,
+      75.9062
+     ],
+     "best_on_this_part": "fixed share of records [0.0001]",
+     "with_hindsight": [
+      4.9876,
+      0.5,
+      82.1395
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 3 posttypeid",
+     "held_out": [
+      5.9767,
+      3.5793,
+      23.1884
+     ],
+     "best_on_this_part": "weave 3 posttypeid",
+     "with_hindsight": [
+      5.9767,
+      3.5993,
+      23.4
+     ]
+    }
+   },
+   "odd then even": {
+    "best recipe": {
+     "chosen_on_other_part": "fixed share of records [0.0001]",
+     "held_out": [
+      40.488,
+      0.5,
+      213.0216
+     ],
+     "best_on_this_part": "fixed share of records [0.0001]",
+     "with_hindsight": [
+      40.488,
+      0.5,
+      336.1961
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 3 posttypeid",
+     "held_out": [
+      7.901,
+      0.5,
+      55.9387
+     ],
+     "best_on_this_part": "weave 3 posttypeid",
+     "with_hindsight": [
+      7.901,
+      1.8621,
+      56.9832
+     ]
+    }
+   },
+   "even then odd": {
+    "best recipe": {
+     "chosen_on_other_part": "fixed share of records [0.0001]",
+     "held_out": [
+      6.3539,
+      0.5,
+      52.0737
+     ],
+     "best_on_this_part": "fixed share of records [0.0001]",
+     "with_hindsight": [
+      6.3539,
+      1.3206,
+      52.1709
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "weave 3 posttypeid",
+     "held_out": [
+      4.1032,
+      1.4176,
+      6.3404
+     ],
+     "best_on_this_part": "weave 3 posttypeid",
+     "with_hindsight": [
+      4.1032,
+      1.4514,
+      6.4935
+     ]
+    }
+   }
+  }
+ },
+ "sky": {
+  "year_setting": {
+   "best recipe": "fixed volume [0.01]",
+   "best order": "hilbert ra+dec+run"
+  },
+  "quarters": {
+   "Q1": {
+    "best recipe": {
+     "within": [
+      22.6523,
+      2.0509,
+      360.2575
+     ],
+     "setting": "windows anywhere [0.4]",
+     "fixed": [
+      20.7257,
+      1.9778,
+      264.6168
+     ]
+    },
+    "best order": {
+     "within": [
+      21.7326,
+      1.6814,
+      287.0967
+     ],
+     "setting": "hilbert ra+dec+run",
+     "fixed": [
+      21.7326,
+      1.6796,
+      287.0967
+     ]
+    },
+    "queries": 1293
+   },
+   "Q2": {
+    "best recipe": {
+     "within": [
+      61.1618,
+      8.1563,
+      566.266
+     ],
+     "setting": "fixed volume [0.01]",
+     "fixed": [
+      61.1618,
+      8.2732,
+      553.9162
+     ]
+    },
+    "best order": {
+     "within": [
+      36.8334,
+      3.6931,
+      235.9903
+     ],
+     "setting": "hilbert ra+dec+run",
+     "fixed": [
+      36.8334,
+      0.5,
+      201.3894
+     ]
+    },
+    "queries": 1792
+   },
+   "Q3": {
+    "best recipe": {
+     "within": [
+      94.4906,
+      32.9548,
+      339.5039
+     ],
+     "setting": "fixed volume [0.01]",
+     "fixed": [
+      94.4906,
+      32.5579,
+      350.4083
+     ]
+    },
+    "best order": {
+     "within": [
+      85.9622,
+      32.6238,
+      345.634
+     ],
+     "setting": "hilbert ra+dec+run",
+     "fixed": [
+      85.9622,
+      32.5999,
+      293.4466
+     ]
+    },
+    "queries": 1361
+   },
+   "Q4": {
+    "best recipe": {
+     "within": [
+      267.465,
+      54.719,
+      4000.0
+     ],
+     "setting": "fixed volume [0.01]",
+     "fixed": [
+      267.465,
+      53.7181,
+      4000.0
+     ]
+    },
+    "best order": {
+     "within": [
+      251.3606,
+      58.1408,
+      4000.0
+     ],
+     "setting": "hilbert ra+dec+run",
+     "fixed": [
+      251.3606,
+      49.5937,
+      4000.0
+     ]
+    },
+    "queries": 1547
+   }
+  },
+  "held_out": {
+   "first then second": {
+    "best recipe": {
+     "chosen_on_other_part": "fixed volume [0.01]",
+     "held_out": [
+      181.1094,
+      49.4474,
+      519.1373
+     ],
+     "best_on_this_part": "fixed volume [0.01]",
+     "with_hindsight": [
+      181.1094,
+      49.2432,
+      514.3797
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "hilbert ra+dec+run",
+     "held_out": [
+      157.3942,
+      47.5134,
+      390.8807
+     ],
+     "best_on_this_part": "hilbert ra+dec+run",
+     "with_hindsight": [
+      157.3942,
+      48.2765,
+      525.2905
+     ]
+    }
+   },
+   "second then first": {
+    "best recipe": {
+     "chosen_on_other_part": "fixed volume [0.01]",
+     "held_out": [
+      42.1162,
+      7.7867,
+      232.5808
+     ],
+     "best_on_this_part": "fixed volume [0.01]",
+     "with_hindsight": [
+      42.1162,
+      7.933,
+      232.3883
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "hilbert ra+dec+run",
+     "held_out": [
+      32.9998,
+      1.2014,
+      102.333
+     ],
+     "best_on_this_part": "hilbert ra+dec+run",
+     "with_hindsight": [
+      32.9998,
+      3.9886,
+      106.9934
+     ]
+    }
+   },
+   "odd then even": {
+    "best recipe": {
+     "chosen_on_other_part": "fixed volume [0.01]",
+     "held_out": [
+      46.5168,
+      17.0254,
+      194.1158
+     ],
+     "best_on_this_part": "fixed volume [0.01]",
+     "with_hindsight": [
+      46.5168,
+      17.1258,
+      190.948
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "hilbert ra+dec+run",
+     "held_out": [
+      45.4494,
+      14.9232,
+      167.6172
+     ],
+     "best_on_this_part": "hilbert ra+dec+run",
+     "with_hindsight": [
+      45.4494,
+      15.7217,
+      198.7451
+     ]
+    }
+   },
+   "even then odd": {
+    "best recipe": {
+     "chosen_on_other_part": "fixed volume [0.01]",
+     "held_out": [
+      204.0393,
+      42.4672,
+      806.8136
+     ],
+     "best_on_this_part": "fixed volume [0.01]",
+     "with_hindsight": [
+      204.0393,
+      42.538,
+      823.7189
+     ]
+    },
+    "best order": {
+     "chosen_on_other_part": "hilbert ra+dec+run",
+     "held_out": [
+      105.94,
+      31.5786,
+      422.3059
+     ],
+     "best_on_this_part": "hilbert ra+dec+run",
+     "with_hindsight": [
+      105.94,
+      34.0206,
+      462.0796
+     ]
+    }
+   }
+  }
+ }
+}

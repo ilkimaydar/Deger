@@ -1,0 +1,724 @@
+{
+ "gbif": {
+  "k": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   20,
+   30,
+   50,
+   100,
+   200,
+   300,
+   500,
+   1000,
+   2000
+  ],
+  "sources": {
+   "best recipe": {
+    "source": "best recipe",
+    "setting": "Gaussian clusters [0.01]",
+    "cost": [
+     159.9761,
+     144.6074,
+     175.8328
+    ],
+    "variants": {
+     "E0 paper": [
+      9.9859,
+      8.1424,
+      14.6655
+     ],
+     "E1 linear in k": [
+      9.9898,
+      8.5176,
+      15.5242
+     ],
+     "E2 no monotone fit": [
+      9.9859,
+      8.1424,
+      14.6655
+     ],
+     "E3 median sample": [
+      8.9736,
+      7.4318,
+      13.4873
+     ],
+     "E4 power law": [
+      8.2846,
+      6.3225,
+      13.7362
+     ],
+     "B1 blocks of 4 weeks": [
+      9.9859,
+      8.1856,
+      14.6635
+     ],
+     "B2 blocks of 13 weeks": [
+      9.9859,
+      8.2737,
+      14.7434
+     ]
+    }
+   },
+   "best order": {
+    "source": "best of 60 orders",
+    "setting": "weave 3 taxon, 0 lon+lat, 0 date",
+    "cost": [
+     148.3721,
+     130.0534,
+     168.6114
+    ],
+    "variants": {
+     "E0 paper": [
+      16.4657,
+      10.5088,
+      24.3547
+     ],
+     "E1 linear in k": [
+      17.1946,
+      10.716,
+      24.8584
+     ],
+     "E2 no monotone fit": [
+      16.4657,
+      10.5088,
+      24.3547
+     ],
+     "E3 median sample": [
+      14.6821,
+      9.6194,
+      22.9446
+     ],
+     "E4 power law": [
+      16.9896,
+      9.7686,
+      29.4531
+     ],
+     "B1 blocks of 4 weeks": [
+      16.4657,
+      9.6297,
+      25.9052
+     ],
+     "B2 blocks of 13 weeks": [
+      16.4657,
+      9.4558,
+      30.056
+     ]
+    }
+   },
+   "templates": {
+    "source": "templates: manual",
+    "setting": "0.01",
+    "cost": [
+     137.4812,
+     126.2373,
+     153.4211
+    ],
+    "variants": {
+     "E0 paper": [
+      26.5759,
+      21.695,
+      37.0924
+     ],
+     "E1 linear in k": [
+      27.0111,
+      22.0063,
+      38.3087
+     ],
+     "E2 no monotone fit": [
+      26.5759,
+      21.695,
+      37.0924
+     ],
+     "E3 median sample": [
+      24.513,
+      19.3935,
+      34.7673
+     ],
+     "E4 power law": [
+      38.7012,
+      25.8122,
+      89.2006
+     ],
+     "B1 blocks of 4 weeks": [
+      26.5759,
+      20.8756,
+      40.6462
+     ],
+     "B2 blocks of 13 weeks": [
+      26.5759,
+      20.4796,
+      304.6397
+     ]
+    }
+   },
+   "language model": {
+    "source": "language model: an open model",
+    "setting": "one",
+    "cost": [
+     151.6318,
+     140.4667,
+     167.3538
+    ],
+    "variants": {
+     "E0 paper": [
+      14.307,
+      12.0729,
+      17.2748
+     ],
+     "E1 linear in k": [
+      15.1672,
+      12.7177,
+      17.8867
+     ],
+     "E2 no monotone fit": [
+      14.307,
+      12.0729,
+      17.2748
+     ],
+     "E3 median sample": [
+      12.7189,
+      10.3286,
+      15.9928
+     ],
+     "E4 power law": [
+      13.6938,
+      10.9232,
+      18.7071
+     ],
+     "B1 blocks of 4 weeks": [
+      14.307,
+      11.6405,
+      18.2604
+     ],
+     "B2 blocks of 13 weeks": [
+      14.307,
+      11.7848,
+      19.4052
+     ]
+    }
+   }
+  }
+ },
+ "before": {
+  "k": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   20,
+   30,
+   50,
+   100,
+   200,
+   300,
+   500,
+   1000,
+   2000
+  ],
+  "sources": {
+   "best recipe": {
+    "source": "best recipe",
+    "setting": "nine tenths on records [0.01]",
+    "cost": [
+     124.0042,
+     112.0035,
+     134.7819
+    ],
+    "variants": {
+     "E0 paper": [
+      9.5215,
+      8.2455,
+      13.4294
+     ],
+     "E1 linear in k": [
+      9.6463,
+      8.6084,
+      14.254
+     ],
+     "E2 no monotone fit": [
+      9.5215,
+      8.2455,
+      13.4294
+     ],
+     "E3 median sample": [
+      9.5801,
+      7.9274,
+      13.562
+     ],
+     "E4 power law": [
+      8.2841,
+      6.8826,
+      12.205
+     ],
+     "B1 blocks of 4 weeks": [
+      9.5215,
+      8.1087,
+      13.5069
+     ],
+     "B2 blocks of 13 weeks": [
+      9.5215,
+      8.1603,
+      13.5384
+     ]
+    }
+   },
+   "best order": {
+    "source": "best of 60 orders",
+    "setting": "weave 6 taxon, 3 lon+lat, 3 date",
+    "cost": [
+     81.5818,
+     69.8296,
+     95.2435
+    ],
+    "variants": {
+     "E0 paper": [
+      94.3865,
+      59.7545,
+      141.7389
+     ],
+     "E1 linear in k": [
+      95.8326,
+      62.856,
+      150.3235
+     ],
+     "E2 no monotone fit": [
+      94.3865,
+      59.7545,
+      141.7389
+     ],
+     "E3 median sample": [
+      87.6911,
+      55.7741,
+      138.1239
+     ],
+     "E4 power law": [
+      131.1279,
+      88.3889,
+      194.4128
+     ],
+     "B1 blocks of 4 weeks": [
+      94.3865,
+      47.4637,
+      165.6716
+     ],
+     "B2 blocks of 13 weeks": [
+      94.3865,
+      45.6371,
+      161.4878
+     ]
+    }
+   },
+   "templates": {
+    "source": "templates: manual",
+    "setting": "0.01",
+    "cost": [
+     103.3821,
+     93.7686,
+     115.2843
+    ],
+    "variants": {
+     "E0 paper": [
+      23.7808,
+      19.4292,
+      29.1244
+     ],
+     "E1 linear in k": [
+      24.2703,
+      19.5823,
+      29.2695
+     ],
+     "E2 no monotone fit": [
+      23.7808,
+      19.4292,
+      29.1244
+     ],
+     "E3 median sample": [
+      22.0723,
+      18.0451,
+      26.9267
+     ],
+     "E4 power law": [
+      26.787,
+      21.8407,
+      33.092
+     ],
+     "B1 blocks of 4 weeks": [
+      23.7808,
+      18.3668,
+      30.1923
+     ],
+     "B2 blocks of 13 weeks": [
+      23.7808,
+      18.2873,
+      29.4974
+     ]
+    }
+   },
+   "language model": {
+    "source": "language model: an open model",
+    "setting": "one",
+    "cost": [
+     131.6534,
+     121.7816,
+     143.1241
+    ],
+    "variants": {
+     "E0 paper": [
+      7.4822,
+      6.4216,
+      8.848
+     ],
+     "E1 linear in k": [
+      7.9077,
+      6.805,
+      9.1171
+     ],
+     "E2 no monotone fit": [
+      7.4822,
+      6.4216,
+      8.848
+     ],
+     "E3 median sample": [
+      7.6416,
+      6.3961,
+      9.6583
+     ],
+     "E4 power law": [
+      5.67,
+      4.7163,
+      6.989
+     ],
+     "B1 blocks of 4 weeks": [
+      7.4822,
+      5.9667,
+      9.4319
+     ],
+     "B2 blocks of 13 weeks": [
+      7.4822,
+      5.9563,
+      9.8484
+     ]
+    }
+   }
+  }
+ },
+ "stack": {
+  "k": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   20,
+   30,
+   50,
+   100,
+   200,
+   300,
+   500
+  ],
+  "sources": {
+   "best recipe": {
+    "source": "best recipe",
+    "setting": "fixed share of records [0.0001]",
+    "cost": [
+     837.7714,
+     782.8725,
+     890.2563
+    ],
+    "variants": {
+     "E0 paper": [
+      10.8142,
+      1.0549,
+      57.8444
+     ],
+     "E1 linear in k": [
+      11.1293,
+      1.077,
+      60.5125
+     ],
+     "E2 no monotone fit": [
+      10.8142,
+      1.0466,
+      57.8951
+     ],
+     "E3 median sample": [
+      14.2212,
+      0.5,
+      56.6836
+     ],
+     "E4 power law": [
+      6.7484,
+      1.9882,
+      33.1789
+     ],
+     "B1 blocks of 4 weeks": [
+      10.8142,
+      2.887,
+      58.8565
+     ],
+     "B2 blocks of 13 weeks": [
+      10.8142,
+      3.2325,
+      47.2155
+     ]
+    }
+   },
+   "best order": {
+    "source": "best of 60 orders",
+    "setting": "weave 3 posttypeid",
+    "cost": [
+     838.7265,
+     784.4644,
+     890.9968
+    ],
+    "variants": {
+     "E0 paper": [
+      4.9108,
+      2.3974,
+      10.8859
+     ],
+     "E1 linear in k": [
+      4.9295,
+      2.447,
+      11.2246
+     ],
+     "E2 no monotone fit": [
+      4.9108,
+      1.9486,
+      10.7066
+     ],
+     "E3 median sample": [
+      6.939,
+      1.9991,
+      12.1415
+     ],
+     "E4 power law": [
+      3.5924,
+      2.6336,
+      5.3146
+     ],
+     "B1 blocks of 4 weeks": [
+      4.9108,
+      2.7451,
+      10.3422
+     ],
+     "B2 blocks of 13 weeks": [
+      4.9108,
+      2.89,
+      10.3573
+     ]
+    }
+   },
+   "templates": {
+    "source": "templates: manual",
+    "setting": "0.0001",
+    "cost": [
+     839.1302,
+     784.6852,
+     891.3858
+    ],
+    "variants": {
+     "E0 paper": [
+      3.2526,
+      1.5693,
+      5.4893
+     ],
+     "E1 linear in k": [
+      3.3165,
+      1.6501,
+      5.6735
+     ],
+     "E2 no monotone fit": [
+      3.2526,
+      1.4827,
+      5.4593
+     ],
+     "E3 median sample": [
+      3.0049,
+      2.0,
+      6.0161
+     ],
+     "E4 power law": [
+      2.7585,
+      2.2049,
+      3.8582
+     ],
+     "B1 blocks of 4 weeks": [
+      3.2526,
+      1.5749,
+      5.438
+     ],
+     "B2 blocks of 13 weeks": [
+      3.2526,
+      1.7483,
+      5.2152
+     ]
+    }
+   },
+   "language model": {
+    "source": "language model: an open model",
+    "setting": "one",
+    "cost": [
+     840.3824,
+     786.5046,
+     891.5934
+    ],
+    "variants": {
+     "E0 paper": [
+      0.5,
+      0.5,
+      1.9861
+     ],
+     "E1 linear in k": [
+      0.5,
+      0.5,
+      1.9901
+     ],
+     "E2 no monotone fit": [
+      0.5,
+      0.5,
+      1.9322
+     ],
+     "E3 median sample": [
+      0.5,
+      0.5,
+      1.7098
+     ],
+     "E4 power law": [
+      1.2266,
+      0.5,
+      2.4749
+     ],
+     "B1 blocks of 4 weeks": [
+      0.5,
+      0.5,
+      1.9162
+     ],
+     "B2 blocks of 13 weeks": [
+      0.5,
+      0.5,
+      0.5
+     ]
+    }
+   }
+  }
+ },
+ "sky": {
+  "k": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   20,
+   30,
+   50,
+   100,
+   200,
+   300,
+   500,
+   1000,
+   2000
+  ],
+  "sources": {
+   "best recipe": {
+    "source": "best recipe",
+    "setting": "fixed volume [0.01]",
+    "cost": [
+     72.2659,
+     42.6241,
+     128.8353
+    ],
+    "variants": {
+     "E0 paper": [
+      72.0321,
+      36.1926,
+      234.0416
+     ],
+     "E1 linear in k": [
+      76.3356,
+      37.3472,
+      238.7657
+     ],
+     "E2 no monotone fit": [
+      72.0321,
+      36.4475,
+      236.5884
+     ],
+     "E3 median sample": [
+      72.1425,
+      37.9011,
+      210.1864
+     ],
+     "E4 power law": [
+      31.2673,
+      11.9853,
+      146.1935
+     ],
+     "B1 blocks of 4 weeks": [
+      72.0321,
+      37.8933,
+      225.2298
+     ],
+     "B2 blocks of 13 weeks": [
+      72.0321,
+      37.674,
+      211.4915
+     ]
+    }
+   },
+   "best order": {
+    "source": "best general order",
+    "setting": "hilbert ra+dec+run",
+    "cost": [
+     74.0414,
+     44.0956,
+     129.6947
+    ],
+    "variants": {
+     "E0 paper": [
+      57.0274,
+      32.3112,
+      200.041
+     ],
+     "E1 linear in k": [
+      59.4863,
+      32.9057,
+      200.0505
+     ],
+     "E2 no monotone fit": [
+      57.0274,
+      31.5889,
+      197.7781
+     ],
+     "E3 median sample": [
+      63.582,
+      35.7686,
+      151.3625
+     ],
+     "E4 power law": [
+      23.0538,
+      9.7622,
+      80.7841
+     ],
+     "B1 blocks of 4 weeks": [
+      57.0274,
+      31.5174,
+      202.1287
+     ],
+     "B2 blocks of 13 weeks": [
+      57.0274,
+      19.209,
+      204.3065
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "gbif_100": {
+  "layouts": 37,
+  "seconds": 160.1,
+  "peak_GB": 6.7,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "gbif_10000": {
+  "layouts": 37,
+  "seconds": 316.4,
+  "peak_GB": 6.6,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "gbif_before": {
+  "layouts": 1929,
+  "seconds": 822.5,
+  "peak_GB": 11.4,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "gbif_main": {
+  "layouts": 2726,
+  "seconds": 967.7,
+  "peak_GB": 11.6,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "gbif_mixes": {
+  "layouts": 1200,
+  "seconds": 614.1,
+  "peak_GB": 8.0,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "gbif_more": {
+  "layouts": 346,
+  "seconds": 922.4,
+  "peak_GB": 9.2,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "reader_coarse": {
+  "layouts": 1325,
+  "seconds": 617.3,
+  "peak_GB": 11.1,
+  "records": 10000000,
+  "blocks": 100
+ },
+ "reader_gbif": {
+  "layouts": 807,
+  "seconds": 1027.3,
+  "peak_GB": 8.8,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "reader_stack": {
+  "layouts": 2615,
+  "seconds": 2158.8,
+  "peak_GB": 11.6,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "sky": {
+  "layouts": 2788,
+  "seconds": 980.7,
+  "peak_GB": 18.3,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "stack_100": {
+  "layouts": 37,
+  "seconds": 922.4,
+  "peak_GB": 7.1,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "stack_10000": {
+  "layouts": 37,
+  "seconds": 1280.1,
+  "peak_GB": 7.1,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "stack_main": {
+  "layouts": 3542,
+  "seconds": 3085.0,
+  "peak_GB": 14.2,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "stack_mixes": {
+  "layouts": 600,
+  "seconds": 1444.9,
+  "peak_GB": 12.6,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "stack_more": {
+  "layouts": 298,
+  "seconds": 1573.5,
+  "peak_GB": 10.1,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "stack_waiting": {
+  "layouts": 1257,
+  "seconds": 1864.2,
+  "peak_GB": 14.4,
+  "records": 10000000,
+  "blocks": 2441
+ },
+ "users": {
+  "layouts": 373,
+  "seconds": 329.1,
+  "peak_GB": 4.4,
+  "records": 2500000,
+  "blocks": 2441
+ }
+}
