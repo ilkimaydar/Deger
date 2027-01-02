@@ -206,7 +206,7 @@ python robust_sealed_draws.py results/sums . out/checks_sealed_draws     # R1 an
 | R2, one sample | how many logged queries a single sample needs so that half, or nine tenths, of such samples do as well as a source | GBIF, best recipe: about 9 and 19 |
 | R3, quarters | the worth in each quarter of the later period (on Stack Exchange, six months) | GBIF: 8.8 to 14; in two quarters the interval reaches above 2,000. SkyServer: 23 to 267 |
 | R4, halves | the setting chosen on one half of the later year and priced on the other | GBIF: best recipe 7.9 to 10.3, best general order 2.4 to 24 |
-| R5, cost of pricing | the worth from fewer random samples, and the stored time and memory of the runs | GBIF: three samples of each size (42 layouts instead of 516) come within a factor of 1.5 in 97 percent of random choices; Stack Exchange and SkyServer need more |
+| R5, cost of pricing | the worth from fewer random samples, and the stored time and memory of the runs | GBIF: three samples of each size (42 layouts instead of 516) give a worth at most 1.5 times off in 97 of 100 random draws; Stack Exchange and SkyServer need more |
 | R6, known answer | a workload that is itself a sample of logged queries should be worth its size | GBIF: the median estimate is within 4 percent of the size, for every size tested, in both years |
 
 `study/draw_count.py` counts again how many of the drawn request numbers of GBIF gave a usable box: 7,379 and 7,595 of 7,986 asked for in each of the two years ([`study/results/checks/draw_count.json`](study/results/checks/draw_count.json)). **It cannot be run from the public files**: it needs the plan with the drawn request numbers and the list of requests with their numbers, and the repository holds the requests without them.
